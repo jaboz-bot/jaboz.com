@@ -1,8 +1,8 @@
 {
-  "versionCode": 184,
-  "versionName": "1.3.53",
-  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=184",
-  "sha256": "180fcc1c8d98815124574de29006aaf55f6a7222bb15c31391baf2d693ca023d",
-  "size": 30871116,
-  "notes": "Hiện nhiệt độ máy đối phương; cảnh báo khi nóng. Máy cô ấy hiện cảnh báo trên màn hình từ 44°C (nêu tên app đang chạy, trừ You & Me và Trợ lý). Live camera tự tắt ở 45°C."
+  "versionCode": 185,
+  "versionName": "1.3.54",
+  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=185",
+  "sha256": "825cf995417b31bc76a619aadfe5f977f476b766955171ffc42789259b48bcdd",
+  "size": 30887500,
+  "notes": "Khung trạng thái: nhiệt độ máy đối phương theo tên đã đặt; nhiệt độ và thanh bộ nhớ máy bạn. Cảnh báo trên máy cô ấy từ 43°C, nút OK mở You & Me. Live camera tự tắt ở 45°C."
 }
