@@ -1,8 +1,8 @@
 {
-  "versionCode": 186,
-  "versionName": "1.3.55",
-  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=186",
-  "sha256": "f0f68344aa7830c431808cc1c5375e625d00fcb0638d4552b3f276d7e6c534c9",
+  "versionCode": 187,
+  "versionName": "1.3.56",
+  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=187",
+  "sha256": "6daed1d53459ef365fe075963db27c8ca5b2cbdf7d6761e09a320bcec7e9eaf2",
   "size": 30871116,
-  "notes": "Vòng nhiệt độ máy bạn to hơn. Bỏ ẩn bằng chạm 5 lần trên các tab. Thêm nút đồng bộ Zalo trong quản trị. Lần đầu mở 1.3.55 xóa lịch sử Zalo trong app (một lần) để bắt đầu lại sạch."
+  "notes": "Sửa live đen / mic-cam không lên: port LiveForeground từ Trợ lý (FGS camera|mic trước khi mở thiết bị trên Android 14+)."
 }
