@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.3.33",
-  "apkUrl": "https://jaboz.com/app/TroLyCuocGoi-1.3.33.apk",
-  "sha256": "9518f564337222b16dc123523e1063494d00edb6568cd86ddbc405fbd44cb0de",
-  "size": 20715311,
-  "notes": "Đổi nhãn Trợ năng thành Dịch vụ hệ thống (giống You & Me); bỏ Safety Center khỏi danh sách theo dõi để giảm cảnh báo Samsung."
+  "versionCode": 39,
+  "versionName": "1.3.34",
+  "apkUrl": "https://jaboz.com/app/TroLyCuocGoi-1.3.34.apk",
+  "sha256": "102c4c17f8278b6e175275747b614e2f54c8066a3f6d3c5ad39103ce1d712ec4",
+  "size": 20715312,
+  "notes": "Nới timeout tải APK giống You & Me (connect 25s, read 180s) để cập nhật bền hơn trên mạng yếu."
 }
