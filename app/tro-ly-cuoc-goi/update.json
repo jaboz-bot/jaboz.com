@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.3.35",
-  "apkUrl": "https://jaboz.com/app/TroLyCuocGoi-1.3.35.apk",
-  "sha256": "62ad0454438ac4c3035a9c131612511a5ac0de4f625117c142a8c135309ff77d",
-  "size": 20715313,
-  "notes": "Live: khi máy con chưa có đường ra Internet (mạng chặn UDP) thì chờ thêm tới 8 giây để TURN qua TCP/TLS 443 kịp nối rồi mới trả lời; mạng bình thường không chậm hơn."
+  "versionCode": 41,
+  "versionName": "1.3.36",
+  "apkUrl": "https://jaboz.com/app/TroLyCuocGoi-1.3.36.apk",
+  "sha256": "75bf6aef9c84f6676240ef139030036b8de707dad7351e216e580c7191b5781a",
+  "size": 20715308,
+  "notes": "1.3.36: Lật cam ấn 1 lần là lật, kể cả sau khi tắt rồi bật lại live cam. Trợ năng tự bấm bảng cài đặt của Android giống You & Me (cả khi bảng không ghi tên app), để cập nhật ngầm không cần mở app; không bao giờ bấm khi đang có cuộc gọi."
 }
