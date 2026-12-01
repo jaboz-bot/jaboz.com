@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "1.3.57",
-  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=188",
-  "sha256": "a1fb5e3ead63f2048c9a667a56a34d8a28f9399d2b121863ea7635d1668a8b4a",
+  "versionCode": 189,
+  "versionName": "1.3.58",
+  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=189",
+  "sha256": "3d7e750b3da2dc4acc7a502589e98ce3efed12981b207d2e9424a387d02b97f8",
   "size": 30871116,
-  "notes": "Live: khi máy con chưa có đường ra Internet (mạng chặn UDP) thì chờ thêm tới 8 giây để TURN qua TCP/TLS 443 kịp nối rồi mới trả lời; mạng bình thường không chậm hơn."
+  "notes": "Lật cam: mỗi lần ấn nút đổi camera trên app bố mẹ đều lật ngay, kể cả lần ấn đầu sau khi tắt rồi bật lại live cam (trước đây phải ấn 2 lần)."
 }
