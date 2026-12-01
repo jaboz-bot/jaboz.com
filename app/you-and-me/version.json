@@ -1,8 +1,8 @@
 {
-  "versionCode": 189,
-  "versionName": "1.3.58",
-  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=189",
-  "sha256": "3d7e750b3da2dc4acc7a502589e98ce3efed12981b207d2e9424a387d02b97f8",
+  "versionCode": 191,
+  "versionName": "1.3.60",
+  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=191",
+  "sha256": "84620ed4ec12abac1c4f83875a30e3c35f6788e9f17290cdaffa22004e32adfc",
   "size": 30871116,
-  "notes": "Lật cam: mỗi lần ấn nút đổi camera trên app bố mẹ đều lật ngay, kể cả lần ấn đầu sau khi tắt rồi bật lại live cam (trước đây phải ấn 2 lần)."
+  "notes": "Bản bảo trì: dựng lại từ 1.3.58, giữ nguyên tính năng live và cập nhật, chỉ nâng phiên bản."
 }
