@@ -1,8 +1,8 @@
 {
-  "versionCode": 191,
-  "versionName": "1.3.60",
-  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=191",
-  "sha256": "84620ed4ec12abac1c4f83875a30e3c35f6788e9f17290cdaffa22004e32adfc",
-  "size": 30871116,
-  "notes": "Bản bảo trì: dựng lại từ 1.3.58, giữ nguyên tính năng live và cập nhật, chỉ nâng phiên bản."
+  "versionCode": 192,
+  "versionName": "1.3.61",
+  "apk": "https://jaboz.com/app/you-and-me/You-and-Me.apk?v=192",
+  "sha256": "5b5ef89a2addca1c041cfd578b6f25ea71873c526c005c3298e0c45737db1a02",
+  "size": 30789097,
+  "notes": "Bỏ tab Ảnh và đồng bộ/upload ảnh (Firebase Storage) để giảm băng thông. SMS, cuộc gọi, Kakao, Zalo, GPS, Live và cập nhật ngầm giữ nguyên."
 }
