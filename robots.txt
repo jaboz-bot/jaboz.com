@@ -1,4 +1,2 @@
-﻿User-agent: *
+User-agent: *
 Allow: /$
-Disallow: /app/
-Disallow: /you-and-me/
