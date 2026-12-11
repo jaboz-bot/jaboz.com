@@ -1,0 +1,9 @@
+{
+  "name": "Jaboz",
+  "short_name": "Jaboz",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7fb",
+  "theme_color": "#7c3aed"
+}
