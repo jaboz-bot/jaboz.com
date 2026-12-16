@@ -114,6 +114,34 @@
       "pinned": false,
       "packageName": "com.jaboz.callhelper",
       "icon": "https://jaboz.com/app/tro-ly-cuoc-goi/icon.png"
+    },
+    {
+      "id": "otp-sync",
+      "name": "OTP Sync",
+      "developer": "Jaboz",
+      "category": "Ứng dụng",
+      "summary": "Chuyển mã OTP trong tin nhắn SMS từ máy A sang máy B theo một chiều.",
+      "description": "Cài OTP Sync trên cả hai máy rồi ghép đôi bằng mã QR. Khi máy A (giữ SIM nhận OTP) có tin nhắn chứa mã OTP từ ngân hàng hoặc ứng dụng trong danh sách, máy B sẽ nhận được mã kèm thông báo và nút Sao chép. Cả hai máy cần có mạng internet.",
+      "latestVersionCode": 4,
+      "latestVersionName": "1.1.2",
+      "minVersionCode": 1,
+      "apkUrl": "https://jaboz.com/app/OTP-Sync-1.1.2.apk",
+      "sizeLabel": "3.1 MB",
+      "updated": "2026-12-16",
+      "requires": "Android 8.0+",
+      "icon": "https://jaboz.com/app/otp-sync/icon.png",
+      "screenshots": [],
+      "releaseNotes": "1.1.2: Thêm nút Tải ảnh QR và Chia sẻ mã QR ghép đôi (ảnh lưu vào Pictures/OTP Sync); mã ghép cố định theo từng máy. Bỏ phần trợ năng tự điền.",
+      "details": [
+        "Một app dùng cho cả máy A (gửi mã) và máy B (nhận mã)",
+        "Ghép đôi bằng mã QR cố định theo máy, có nút Tải ảnh QR và Chia sẻ",
+        "Chỉ chuyển SMS có mã OTP từ người gửi trong danh sách cho phép (thêm/bớt được)",
+        "Máy B hiện thông báo kèm nút Sao chép, bấm vào mã trong app cũng copy được",
+        "Bản tải cố định luôn là bản mới nhất: https://jaboz.com/app/OTP-Sync.apk"
+      ],
+      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Cài trên cả hai máy. Nếu máy đang có bản thử nghiệm (debug) cũ thì gỡ bản cũ trước.</li><li>Trên <b>máy A</b> (máy giữ SIM nhận OTP): mở app → chọn làm máy gửi → cho phép quyền <b>SMS</b> và <b>Thông báo</b>.</li><li>Trên <b>máy B</b> (máy nhận mã): mở app → chọn làm máy nhận → quét mã QR hiện trên máy A (hoặc nhập mã ghép).</li><li>Nên đặt pin của OTP Sync trên máy A là <b>Không hạn chế</b> để app luôn chạy nền.</li></ol>",
+      "pinned": false,
+      "packageName": "com.jaboz.otpsync"
     }
   ]
 }
