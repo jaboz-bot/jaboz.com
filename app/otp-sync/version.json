@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.3",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=5",
-  "sha256": "8ab5c9924b6aafeccd69c7fc969401763c613421c650feb36a1f5a3a45c6ae5c",
-  "size": 3282781,
-  "notes": "1.1.3: Tự cập nhật ngầm giống You & Me — tự kiểm tra, tự tải và tự cài bản mới, không cần bấm. Trong Cài đặt có mục Tự cập nhật ngầm để bật một lần Cài ứng dụng không xác định và Trợ năng tự cập nhật."
+  "versionCode": 6,
+  "versionName": "1.1.4",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=6",
+  "sha256": "ecfacb7c4ace9e1f80671ec265bf3e2c39af54754f831d36206f73d3e30d1ef3",
+  "size": 3281109,
+  "notes": "1.1.4: Bỏ hẳn trợ năng của bản 1.1.3. Tự cập nhật ngầm bằng cơ chế gốc của Android 12 trở lên: tự kiểm tra, tự tải, kiểm tra SHA-256 và tự cài khi hệ thống cho phép. Trong Cài đặt chỉ cần bật một lần Cài ứng dụng không xác định."
 }
