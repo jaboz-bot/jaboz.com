@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=7",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=7",
-  "sha256": "43ab0e0d5a2ffc3d40efa951c57826243615b0469dfe852a02056c0eb733eeb2",
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=8",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=8",
+  "sha256": "a880345981af4904a89b5caa7bba829fba0d4f7eec7c28992891c225ce417da4",
   "size": 12908610,
-  "notes": "Mimi AI 1.1.5: sửa lỗi văng app khi mở (màn hình kích hoạt trên Trang chủ bị lồng cuộn dọc) và lỗi văng khi chụp ảnh camera. Ký cùng khóa release cố định nên cài đè trực tiếp lên 1.1.3/1.1.4 không cần gỡ."
+  "notes": "Mimi AI 1.1.6: phát giọng trả lời mượt hơn (đệm trước 240 ms, tự đệm lại khi mạng chậm, không cắt đầu câu khi máy chủ báo bắt đầu nói) và micro bắt trọn câu tiếng Việt hơn (giữ đầu câu 480 ms, chờ im lặng 900 ms mới kết thúc câu, không cắt âm nhỏ). Cài đè trực tiếp lên bản trước, không cần gỡ."
 }
