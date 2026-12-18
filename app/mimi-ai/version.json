@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=8",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=8",
-  "sha256": "a880345981af4904a89b5caa7bba829fba0d4f7eec7c28992891c225ce417da4",
+  "versionCode": 9,
+  "versionName": "1.1.7",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=9",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=9",
+  "sha256": "7e2ba6f6c958040e12a60288cf63996ac49b77549e1fe39f9c08665cff19a9cd",
   "size": 12908610,
-  "notes": "Mimi AI 1.1.6: phát giọng trả lời mượt hơn (đệm trước 240 ms, tự đệm lại khi mạng chậm, không cắt đầu câu khi máy chủ báo bắt đầu nói) và micro bắt trọn câu tiếng Việt hơn (giữ đầu câu 480 ms, chờ im lặng 900 ms mới kết thúc câu, không cắt âm nhỏ). Cài đè trực tiếp lên bản trước, không cần gỡ."
+  "notes": "Mimi AI 1.1.7: sửa dứt điểm lỗi giọng trả lời bị giật/underrun trên Samsung (bỏ legacy STREAM_MUSIC deep-buffer, nạp sẵn pre-buffer trước khi play(), bỏ sleep 40 ms giữa các gói, pause() gọn khi phát xong câu) và micro truyền liên tục sang Silero VAD của máy chủ để nhận diện tiếng Việt trọn câu không bị cắt âm nhỏ. Cài đè trực tiếp lên bản trước, không cần gỡ."
 }
