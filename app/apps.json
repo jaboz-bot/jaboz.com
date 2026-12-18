@@ -145,6 +145,36 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Cài trên cả hai máy. Nếu máy đang có bản thử nghiệm (debug) cũ thì gỡ bản cũ trước.</li><li>Trên <b>máy A</b> (máy giữ SIM nhận OTP): mở app → chọn làm máy gửi → cho phép quyền <b>SMS</b> và <b>Thông báo</b>.</li><li>Trên <b>máy B</b> (máy nhận mã): mở app → chọn làm máy nhận → quét mã QR hiện trên máy A (hoặc nhập mã ghép).</li><li>Nên đặt pin của OTP Sync trên máy A là <b>Không hạn chế</b> để app luôn chạy nền.</li><li>Để tự cập nhật ngầm: trên mỗi máy mở OTP Sync → <b>Cài đặt</b> → mục <b>Tự cập nhật ngầm</b> → bật <b>Cài ứng dụng không xác định</b>.</li></ol>",
       "pinned": false,
       "packageName": "com.jaboz.otpsync"
+    },
+    {
+      "id": "mimi-ai",
+      "name": "Mimi AI",
+      "developer": "Jaboz",
+      "category": "Ứng dụng",
+      "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
+      "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ kết nối xiaozhi.me, trò chuyện rảnh tay chạy nền và nhận diện camera.",
+      "latestVersionCode": 3,
+      "latestVersionName": "1.1.1",
+      "minVersionCode": 1,
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.1.apk",
+      "sizeLabel": "18.5 MB",
+      "updated": "2026-12-18",
+      "requires": "Android 8.0+",
+      "icon": "https://jaboz.com/app/mimi-ai/icon.png",
+      "screenshots": [],
+      "releaseNotes": "Trợ lý giọng nói Mimi AI bản 1.1.1: tối ưu giọng nói tiếng Việt mượt hơn, hỗ trợ camera nhận diện hình ảnh, bong bóng nổi chạy nền và tự động cập nhật.",
+      "details": [
+        "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
+        "Kết nối xiaozhi.me",
+        "Trò chuyện rảnh tay, chạy nền",
+        "Camera nhận diện hình ảnh",
+        "Bong bóng nổi trên màn hình",
+        "Tự động cập nhật khi có bản mới",
+        "Bản tải cố định luôn là bản mới nhất: https://jaboz.com/app/Mimi-AI.apk"
+      ],
+      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
+      "pinned": false,
+      "packageName": "me.xiaozhi.phone"
     }
   ]
 }
