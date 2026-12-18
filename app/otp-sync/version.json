@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=8",
-  "sha256": "4ebcf3db554fded65a89c4bfc769c817b9dbea509d81925ca1b633cfe1bdffd1",
-  "size": 3313881,
-  "notes": "1.1.6: Nhận tất cả SMS (mặc định bật) — máy A chuyển SMS từ mọi người gửi và mọi app (ví dụ Topi) sang máy B, kèm nội dung tin. Tắt công tắc Nhận tất cả SMS trong Cài đặt để lọc lại theo danh sách người gửi."
+  "versionCode": 9,
+  "versionName": "1.1.7",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=9",
+  "sha256": "134b835a553007a4f49f876c6e5aa99215a53b48d8010b4a58bba20cdab9b48e",
+  "size": 3330265,
+  "notes": "1.1.7: Hiện phiên bản của máy bên kia. Máy xem OTP (máy B) có mục \"Cài đặt máy nhận SMS\" là bản sao giống hệt cài đặt SMS của máy nhận SMS (máy A), chỉnh từ xa được và đồng bộ hai chiều."
 }
