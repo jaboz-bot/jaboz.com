@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=3",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=3",
-  "sha256": "a3e81ea246537c1713d42d4ffe4e136bc2cd234e9bda69629053189614945abf",
-  "size": 19368839,
-  "notes": "Trợ lý giọng nói Mimi AI bản 1.1.1: tối ưu giọng nói tiếng Việt mượt hơn, hỗ trợ camera nhận diện hình ảnh, bong bóng nổi chạy nền và tự động cập nhật."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=4",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=4",
+  "sha256": "7b723d4de9220fd254d1aa8de3c06ab50d92dea9a924c6c48ba382e3b3a25da4",
+  "size": 19454709,
+  "notes": "Mimi AI 1.1.2: giao diện 4 tab xanh sáng thân thiện mới, sửa triệt để lỗi giật/đứt giọng sau vài câu, sửa nút micro tắt bật dứt khoát (hỗ trợ nói 'thôi chào' tự dừng) và sửa lỗi buộc đóng khi thoát app."
 }
