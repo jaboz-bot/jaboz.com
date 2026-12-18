@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=7",
-  "sha256": "4b0d45c963b8e3605d69ecafefe32024a1162443c11df6e95b7a10051ad9e9a9",
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=8",
+  "sha256": "4ebcf3db554fded65a89c4bfc769c817b9dbea509d81925ca1b633cfe1bdffd1",
   "size": 3313881,
-  "notes": "1.1.5: Sửa lỗi văng app khi mở ở bản 1.1.4 (giữ đủ hàm khởi tạo WorkManager/RoomDatabase khi nén bản release). Vẫn bỏ hẳn trợ năng; tự cập nhật ngầm bằng cơ chế gốc Android 12+."
+  "notes": "1.1.6: Nhận tất cả SMS (mặc định bật) — máy A chuyển SMS từ mọi người gửi và mọi app (ví dụ Topi) sang máy B, kèm nội dung tin. Tắt công tắc Nhận tất cả SMS trong Cài đặt để lọc lại theo danh sách người gửi."
 }
