@@ -162,7 +162,7 @@
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=13",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.12: chỉnh lại icon thu gọn vừa khung an toàn (hiện trọn mầm cây xanh trên đầu, không bị cắt góc), làm mới giao diện Mimi Purple Dream tím đậm sang trọng với thanh tab tương phản cao, đổi tab Trang chủ thành Mimi kèm Sức sống = % pin thật + mục Huấn luyện cá nhân hóa (cách gọi chủ nhân, câu chào tạm biệt thoát nghe về im lặng, câu gọi lại Mimi), làm gọn header Trò chuyện + nút nói hình trái tim tím phát sáng có 5 cột sóng âm đập theo giọng nói thật, và thay nút chụp ảnh thủ công bằng Camera trước (Mimi nhìn thấy) trả lời hoàn toàn bằng tiếng Việt (bật/tắt trong Tính năng → Camera).",
+      "releaseNotes": "Mimi AI 1.1.12: chỉnh lại icon thu gọn vừa khung an toàn (hiện trọn mầm cây xanh trên đầu, không bị cắt góc), làm mới giao diện Mimi Purple Dream tím đậm sang trọng với thanh tab tương phản cao, đổi tab Trang chủ thành Mimi kèm Sức sống = % pin thật + mục Huấn luyện cá nhân hóa (cách gọi chủ nhân, câu chào tạm biệt thoát nghe về im lặng, câu gọi lại Mimi), làm gọn header Trò chuyện + nút nói hình trái tim tím phát sáng có 5 cột sóng âm đập theo giọng nói thật, kéo bong bóng nổi xuống nút ✕ giữa đáy màn hình để tắt hẳn, và thay nút chụp ảnh thủ công bằng Camera trước (Mimi nhìn thấy) trả lời hoàn toàn bằng tiếng Việt (bật/tắt trong Tính năng → Camera).",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",
