@@ -3,7 +3,7 @@
   "versionName": "1.1.14",
   "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=16",
   "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=16",
-  "sha256": "4b6239de26612db508f46a248b42c196a5b64fc7bcaf0e1f73a20eb3e0d204a3",
-  "size": 13291850,
-  "notes": "Mimi AI 1.1.14: icon sáng rực nổi bật hơn; sửa camera hết bị xoay ngang và bật chế độ góc siêu rộng (ultra-wide 4:3) hoạt động cả khi dùng bong bóng nổi; ẩn hoàn toàn chữ Trung Quốc và dòng trạng thái chụp ảnh khỏi khung chat; thêm rung phản hồi khi chạm nút trái tim tím 3D; hỗ trợ bật Pin nền không hạn chế; tự động chào tạm biệt và tắt mic sau 90 giây im lặng; bật sẵn toàn bộ cảm biến & tính năng ở cả khung chat lẫn bong bóng nổi; và đồng bộ cách gọi chủ nhân trực tiếp vào bộ nhớ Mimi khi lưu huấn luyện."
+  "sha256": "696c556bdac1db14ef3828f187ce5745c9e90336c59c7275fcd49e4d2dced142",
+  "size": 13308234,
+  "notes": "Mimi AI 1.1.14: icon sáng rực nổi bật hơn; sửa camera hết bị xoay ngang và bật chế độ góc siêu rộng (ultra-wide 4:3) hoạt động cả khi dùng bong bóng nổi; ẩn hoàn toàn chữ Trung Quốc và dòng trạng thái chụp ảnh khỏi khung chat; thêm rung phản hồi khi chạm nút trái tim tím 3D; hỗ trợ bật Pin nền không hạn chế; tự động chào tạm biệt và tắt mic sau 90 giây im lặng; bật sẵn toàn bộ cảm biến & tính năng ở cả khung chat lẫn bong bóng nổi; gộp Ngôn ngữ & Tính cách vào tab Mimi, thêm mục 'Trí nhớ của Mimi' với nút '+ Ghi nhớ thêm' đồng bộ trực tiếp với Mimi, và sửa lỗi thanh trạng thái đè chữ trong Cài đặt."
 }
