@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.1.21",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=23",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=23",
-  "sha256": "377f61123e0814fa261a5a9c93c91d516b0e2f77f59d8961d82e6ba7e09872d3",
-  "size": 14930097,
-  "notes": "Mimi AI 1.1.21: Kết bạn Mimi bằng mã QR cố định (quét QR hoặc dán mã mời, đặt biệt danh, công tắc quyền riêng, hủy kết đôi tức thì) và truyền tin tự nhiên ưu tiên cao giữa 2 bot Mimi qua kênh riêng siêu tiết kiệm băng thông (0 byte khi chưa kết đôi, tự xóa sau khi nhận, tự đánh thức khi đang ngủ rồi ngủ lại sau 25 giây, hoặc ưu tiên phát ngay khi vừa dứt câu)."
+  "versionCode": 24,
+  "versionName": "1.1.22",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=24",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=24",
+  "sha256": "6696d53f183cf857d2e73696b82d0b289914934dfef4ff6b9acb6c697298a181",
+  "size": 4320167,
+  "notes": "Mimi AI 1.1.22: Tăng cường bảo vệ APK chống dịch ngược & chống đóng gói lại với R8 + shrinkResources (làm rối mã nguồn, rút gọn APK từ 14.2 MB xuống 4.1 MB), che chuỗi cấu hình nhạy cảm lúc biên dịch và kiểm tra toàn vẹn chữ ký số keystore + tên gói chính thức."
 }
