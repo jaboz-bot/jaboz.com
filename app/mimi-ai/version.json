@@ -3,7 +3,7 @@
   "versionName": "1.1.17",
   "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=19",
   "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=19",
-  "sha256": "7d27b8fff9980519aa50fca25d432002c615ba923ec3ad07764ed1b4f78aa264",
+  "sha256": "d4d0a08adaf3a1a2819762315d0d43acc937ae378be1d26dcc907058900e655c",
   "size": 13664499,
-  "notes": "Mimi AI 1.1.17: phóng to linh vật bên trong icon rõ đẹp mà vẫn giữ trọn vẹn nhánh cây xanh trên đầu, sửa lỗi chạm vào bong bóng nổi bị biến mất (giữ bong bóng luôn hiển thị khi tạm dừng, chỉ ẩn khi kéo xuống ✕), bỏ nút bong bóng trùng lặp trên tab Tính năng, lưu bền vững lịch sử trò chuyện (tối đa 500 tin nhắn, ghi nguyên tử), và siết chặt mặc định camera trước (chỉ dùng camera sau khi yêu cầu rõ)."
+  "notes": "Mimi AI 1.1.17: phóng to linh vật bên trong icon rõ đẹp mà vẫn giữ trọn vẹn nhánh cây xanh trên đầu, sửa lỗi chạm vào bong bóng nổi bị biến mất (giữ bong bóng luôn hiển thị khi tạm dừng, chỉ ẩn khi kéo xuống ✕), bỏ nút bong bóng trùng lặp trên tab Tính năng, lưu bền vững lịch sử trò chuyện (tối đa 500 tin nhắn, ghi nguyên tử), siết chặt mặc định camera trước và coi camera như đôi mắt tự nhiên của Mimi (nhìn ngay lập tức không hỏi xin phép)."
 }
