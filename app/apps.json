@@ -153,16 +153,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ kết nối xiaozhi.me, trò chuyện rảnh tay chạy nền và nhận diện camera.",
-      "latestVersionCode": 23,
-      "latestVersionName": "1.1.21",
+      "latestVersionCode": 24,
+      "latestVersionName": "1.1.22",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=23",
-      "sizeLabel": "14.2 MB",
+      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=24",
+      "sizeLabel": "4.1 MB",
       "updated": "2026-12-20",
       "requires": "Android 8.0+",
-      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=23",
+      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=24",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.21: Kết bạn Mimi bằng mã QR cố định (quét QR hoặc dán mã mời, đặt biệt danh, công tắc quyền riêng, hủy kết đôi tức thì) và truyền tin tự nhiên ưu tiên cao giữa 2 bot Mimi qua kênh riêng siêu tiết kiệm băng thông (0 byte khi chưa kết đôi, tự xóa sau khi nhận, tự đánh thức khi đang ngủ rồi ngủ lại sau 25 giây, hoặc ưu tiên phát ngay khi vừa dứt câu).",
+      "releaseNotes": "Mimi AI 1.1.22: Tăng cường bảo vệ APK chống dịch ngược & chống đóng gói lại với R8 + shrinkResources (làm rối mã nguồn, rút gọn APK từ 14.2 MB xuống 4.1 MB), che chuỗi cấu hình nhạy cảm lúc biên dịch và kiểm tra toàn vẹn chữ ký số keystore + tên gói chính thức.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",
@@ -175,11 +175,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.21",
-      "versionCode": 23,
-      "sha256": "377f61123e0814fa261a5a9c93c91d516b0e2f77f59d8961d82e6ba7e09872d3",
-      "size": 14930097,
-      "notes": "Mimi AI 1.1.21: Kết bạn Mimi bằng mã QR cố định (quét QR hoặc dán mã mời, đặt biệt danh, công tắc quyền riêng, hủy kết đôi tức thì) và truyền tin tự nhiên ưu tiên cao giữa 2 bot Mimi qua kênh riêng siêu tiết kiệm băng thông (0 byte khi chưa kết đôi, tự xóa sau khi nhận, tự đánh thức khi đang ngủ rồi ngủ lại sau 25 giây, hoặc ưu tiên phát ngay khi vừa dứt câu)."
+      "version": "1.1.22",
+      "versionCode": 24,
+      "sha256": "6696d53f183cf857d2e73696b82d0b289914934dfef4ff6b9acb6c697298a181",
+      "size": 4320167,
+      "notes": "Mimi AI 1.1.22: Tăng cường bảo vệ APK chống dịch ngược & chống đóng gói lại với R8 + shrinkResources (làm rối mã nguồn, rút gọn APK từ 14.2 MB xuống 4.1 MB), che chuỗi cấu hình nhạy cảm lúc biên dịch và kiểm tra toàn vẹn chữ ký số keystore + tên gói chính thức."
     }
   ]
 }
