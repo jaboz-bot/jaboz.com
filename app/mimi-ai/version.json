@@ -3,7 +3,7 @@
   "versionName": "1.1.15",
   "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=16",
   "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk",
-  "sha256": "eca9351fcefeba5e6d9c5c1890fb273f390ad4f7cd3501fdf1f6fec2bd9b36a4",
+  "sha256": "1e63961863889a6b6d35cf90607b1d71952c60112f93912c3fc028988da0743d",
   "size": 13626455,
-  "notes": "Sửa triệt để lỗi đang nghe nhưng không trả lời (giọng nói & camera), thêm hướng dẫn kết nối 12 bước bằng hình ảnh, bật sẵn Trò chuyện nền & Bong bóng linh vật, sửa chọn ngôn ngữ Việt/Hàn/Anh, sửa icon app vừa vặn không mất chi tiết, cố định mã thiết bị theo máy + Sao lưu & Khôi phục, và tự động cập nhật cấu hình mới khi nâng cấp."
+  "notes": "Sửa triệt để lỗi đang nghe nhưng không trả lời (giọng nói & camera), tắt hoàn toàn micro khi tự chào hết phiên, xin đầy đủ quyền Micro/Camera/Thông báo ngay lần đầu mở app, thêm hướng dẫn kết nối 12 bước bằng hình ảnh, bật sẵn Trò chuyện nền & Bong bóng linh vật, sửa chọn ngôn ngữ Việt/Hàn/Anh, sửa icon app vừa vặn không mất chi tiết, cố định mã thiết bị theo máy + Sao lưu & Khôi phục, và tự động cập nhật cấu hình mới khi nâng cấp."
 }
