@@ -153,16 +153,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ kết nối xiaozhi.me, trò chuyện rảnh tay chạy nền và nhận diện camera.",
-      "latestVersionCode": 20,
-      "latestVersionName": "1.1.18",
+      "latestVersionCode": 21,
+      "latestVersionName": "1.1.19",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=20",
+      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=21",
       "sizeLabel": "13.0 MB",
       "updated": "2026-12-20",
       "requires": "Android 8.0+",
-      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=20",
+      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=21",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.18: sửa lỗi bong bóng nổi hiện đè lên khi đang mở app (bong bóng chỉ hiện khi thoát app ra ngoài; ở ngoài màn hình vẫn giữ bong bóng khi chạm để nói hoặc tạm dừng), sau khi Mimi chào tạm biệt do im lặng thì tắt và giải phóng hẳn micro, không tự mở lại cho đến khi chạm trái tim tím hoặc chạm bong bóng, tăng cường nhận diện chủ nhân và xưng hô đúng \"Cách gọi chủ nhân\" (Mimi tự xưng em, không gọi bạn/ông/tôi).",
+      "releaseNotes": "Mimi AI 1.1.19: mỗi phiên mới app âm thầm gửi quy tắc xưng hô theo \"Cách gọi chủ nhân\", tính cách, ngôn ngữ và Ghi nhớ thêm (câu xác nhận không phát loa, không hiện chat); khi im lặng lâu Mimi chào đúng 1 lần rồi ngủ hẳn, tắt hẳn micro và phiên nghe, bong bóng chuyển sang trạng thái ngủ, chạm trái tim tím hoặc bong bóng để đánh thức.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",
@@ -175,11 +175,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.18",
-      "versionCode": 20,
-      "sha256": "de4ab2935dddc0502469d0869fe3c34d605c2b1080d68405b379c24a7a5218bf",
+      "version": "1.1.19",
+      "versionCode": 21,
+      "sha256": "3199de7079d1f65b3618cebef75d2c14b28c84ca2da7c6e5dceb1f0bfc256ff5",
       "size": 13664499,
-      "notes": "Mimi AI 1.1.18: sửa lỗi bong bóng nổi hiện đè lên khi đang mở app (bong bóng chỉ hiện khi thoát app ra ngoài; ở ngoài màn hình vẫn giữ bong bóng khi chạm để nói hoặc tạm dừng), sau khi Mimi chào tạm biệt do im lặng thì tắt và giải phóng hẳn micro, không tự mở lại cho đến khi chạm trái tim tím hoặc chạm bong bóng, tăng cường nhận diện chủ nhân và xưng hô đúng \"Cách gọi chủ nhân\" (Mimi tự xưng em, không gọi bạn/ông/tôi)."
+      "notes": "Mimi AI 1.1.19: mỗi phiên mới app âm thầm gửi quy tắc xưng hô theo \"Cách gọi chủ nhân\", tính cách, ngôn ngữ và Ghi nhớ thêm (câu xác nhận không phát loa, không hiện chat); khi im lặng lâu Mimi chào đúng 1 lần rồi ngủ hẳn, tắt hẳn micro và phiên nghe, bong bóng chuyển sang trạng thái ngủ, chạm trái tim tím hoặc bong bóng để đánh thức."
     }
   ]
 }
