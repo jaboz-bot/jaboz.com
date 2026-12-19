@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=10",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=10",
-  "sha256": "840f051b1e458b87f1e595a81718adfb64fef26d6577d3771bb4037829f96560",
+  "versionCode": 11,
+  "versionName": "1.1.9",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=11",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=11",
+  "sha256": "c1f22983f1cc483556fee0dc3710def9e204315b6a77cf253c923e1f2962aa8f",
   "size": 12908610,
-  "notes": "Mimi AI 1.1.8: sửa cụt đầu câu khi hỏi (tăng âm lượng micro 5.5x + soft-limiter ngay từ âm tiết đầu tiên cho nguồn VOICE_RECOGNITION vốn quá nhỏ trên Samsung) và hết giật tiếng khi trả lời (chuyển AudioTrack sang LOW_LATENCY tránh FLAG_DEEP_BUFFER, đệm sẵn 480 ms đầu câu và 360 ms khi mạng chập chờn để hấp thụ độ trễ Hàn–Trung). Cài đè trực tiếp lên bản trước, không cần gỡ."
+  "notes": "Mimi AI 1.1.9: sửa dứt điểm lỗi giật/đứt câu khi trả lời qua mạng quốc tế — ưu tiên WebSocket (TCP) tin cậy trong chế độ tự động (không mất/lệch gói UDP), bổ sung bộ sắp xếp lại gói UDP + Opus PLC cho chế độ MQTT, tăng hàng đợi Opus từ 48 lên 512 gói (~30 giây) tránh tràn hàng đợi khi câu trả lời dài, và sửa bộ đếm playbackHeadPosition để không cắt đuôi từ câu trả lời thứ 2 trở đi. Cài đè trực tiếp lên bản trước, không cần gỡ."
 }
