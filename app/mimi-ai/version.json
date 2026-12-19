@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.11",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=13",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=13",
-  "sha256": "f4f25207117f67ee9ad8f6b383b74ba37f0e7a96561e64b77f3bb447be2c52c0",
-  "size": 13342546,
-  "notes": "Mimi AI 1.1.11: đổi icon linh vật mới siêu dễ thương (full nền tím liền mạch không góc đen) và nâng cấp bong bóng nổi lên hoạt hình 60–120fps (Choreographer) với 12 biểu cảm & chuyển động mượt như phim hoạt hình: bay lượn chờ, lén thò đầu mép màn hình, xoay vòng vui (double-tap), lắng nghe, suy nghĩ, nói nhún nhịp, nhảy vui nháy mắt thả tim, giận dỗi dễ thương (chọc nhanh 4 lần), giật mình ngạc nhiên, kéo bay lượn theo đà, đung đưa nghe nhạc (♪♫) và lim dim buồn ngủ (Zzz). Cài đè trực tiếp lên bản trước, không cần gỡ."
+  "versionCode": 14,
+  "versionName": "1.1.12",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=14",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=14",
+  "sha256": "1d95d0df48c7a043bdc9c7b510a5ba715dedfd72fa6c6449a95a6ca9ac9f6e2d",
+  "size": 13388594,
+  "notes": "Mimi AI 1.1.12: chỉnh lại icon thu gọn vừa khung an toàn (hiện trọn mầm cây xanh trên đầu, không bị cắt góc), làm mới giao diện Mimi Purple Dream tím đậm sang trọng với thanh tab tương phản cao, đổi tab Trang chủ thành Mimi kèm Sức sống = % pin thật + mục Huấn luyện cá nhân hóa (cách gọi chủ nhân, câu chào tạm biệt thoát nghe về im lặng, câu gọi lại Mimi), làm gọn header Trò chuyện + nút nói hình trái tim tím phát sáng có 5 cột sóng âm đập theo giọng nói thật, và thay nút chụp ảnh thủ công bằng Camera trước (Mimi nhìn thấy) trả lời hoàn toàn bằng tiếng Việt (bật/tắt trong Tính năng → Camera)."
 }
