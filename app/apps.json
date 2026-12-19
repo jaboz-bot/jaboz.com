@@ -162,7 +162,7 @@
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=13",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.14: icon sáng rực nổi bật hơn; sửa camera hết bị xoay ngang và bật chế độ góc siêu rộng (ultra-wide 4:3) hoạt động cả khi dùng bong bóng nổi; ẩn hoàn toàn chữ Trung Quốc và dòng trạng thái chụp ảnh khỏi khung chat; thêm rung phản hồi khi chạm nút trái tim tím 3D; hỗ trợ bật Pin nền không hạn chế; tự động chào tạm biệt và tắt mic sau 90 giây im lặng; bật sẵn toàn bộ cảm biến & tính năng ở cả khung chat lẫn bong bóng nổi; và đồng bộ cách gọi chủ nhân trực tiếp vào bộ nhớ Mimi khi lưu huấn luyện.",
+      "releaseNotes": "Mimi AI 1.1.14: icon sáng rực nổi bật hơn; sửa camera hết bị xoay ngang và bật chế độ góc siêu rộng (ultra-wide 4:3) hoạt động cả khi dùng bong bóng nổi; ẩn hoàn toàn chữ Trung Quốc và dòng trạng thái chụp ảnh khỏi khung chat; thêm rung phản hồi khi chạm nút trái tim tím 3D; hỗ trợ bật Pin nền không hạn chế; tự động chào tạm biệt và tắt mic sau 90 giây im lặng; bật sẵn toàn bộ cảm biến & tính năng ở cả khung chat lẫn bong bóng nổi; gộp Ngôn ngữ & Tính cách vào tab Mimi, thêm mục 'Trí nhớ của Mimi' với nút '+ Ghi nhớ thêm' đồng bộ trực tiếp với Mimi, và sửa lỗi thanh trạng thái đè chữ trong Cài đặt.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",
