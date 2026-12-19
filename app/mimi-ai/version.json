@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.1.19",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=21",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=21",
-  "sha256": "3199de7079d1f65b3618cebef75d2c14b28c84ca2da7c6e5dceb1f0bfc256ff5",
-  "size": 13664499,
-  "notes": "Mimi AI 1.1.19: mỗi phiên mới app âm thầm gửi quy tắc xưng hô theo \"Cách gọi chủ nhân\", tính cách, ngôn ngữ và Ghi nhớ thêm (câu xác nhận không phát loa, không hiện chat); khi im lặng lâu Mimi chào đúng 1 lần rồi ngủ hẳn, tắt hẳn micro và phiên nghe, bong bóng chuyển sang trạng thái ngủ, chạm trái tim tím hoặc bong bóng để đánh thức."
+  "versionCode": 22,
+  "versionName": "1.1.20",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=22",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=22",
+  "sha256": "310396d944c845da8a95a55e2e32d01cc0720d2d318e9d19698146b02c170cf2",
+  "size": 13713739,
+  "notes": "Mimi AI 1.1.20: trí nhớ dài hạn SQLite vô hạn (lưu vĩnh viễn toàn bộ lịch sử trò chuyện, không còn giới hạn 500 tin), tự tổng hợp theo ngày và tự học hiểu chủ nhân, cho phép Mimi tự tìm kiếm (self.memory.search), lưu thêm (self.memory.save) và tìm đúng để xóa (self.memory.delete) theo lời chủ nhân, kèm giao diện quản lý trí nhớ và sao lưu đầy đủ không mất dữ liệu."
 }
