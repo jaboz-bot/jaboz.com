@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.9",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=11",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=11",
-  "sha256": "c1f22983f1cc483556fee0dc3710def9e204315b6a77cf253c923e1f2962aa8f",
-  "size": 12908610,
-  "notes": "Mimi AI 1.1.9: sửa dứt điểm lỗi giật/đứt câu khi trả lời qua mạng quốc tế — ưu tiên WebSocket (TCP) tin cậy trong chế độ tự động (không mất/lệch gói UDP), bổ sung bộ sắp xếp lại gói UDP + Opus PLC cho chế độ MQTT, tăng hàng đợi Opus từ 48 lên 512 gói (~30 giây) tránh tràn hàng đợi khi câu trả lời dài, và sửa bộ đếm playbackHeadPosition để không cắt đuôi từ câu trả lời thứ 2 trở đi. Cài đè trực tiếp lên bản trước, không cần gỡ."
+  "versionCode": 12,
+  "versionName": "1.1.10",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=12",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=12",
+  "sha256": "e4c6e28597a6f674e6f88a2b3be5c880d13d304c6bdd8dfd25fd6fb8088aac24",
+  "size": 12908614,
+  "notes": "Mimi AI 1.1.10: nâng cấp tự cập nhật nền hoàn chỉnh — xin quyền thông báo ngay lần mở đầu, tự tải sẵn & kiểm tra APK trong nền vào thư mục bền vững (filesDir/updates) ngay cả khi không mở app, gửi thông báo chạm 1 lần để cài ngay (và tự hiện hộp thoại cài khi mở lại app nếu đã tải sẵn), tự cài im lặng khi Mimi là installer of record, bỏ vòng lặp thử lại 5 phút gây treo phiên cài và bổ sung log MimiUpdate. Cài đè trực tiếp lên bản trước, không cần gỡ."
 }
