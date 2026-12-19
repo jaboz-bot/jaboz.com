@@ -61,8 +61,8 @@ test("other store entries are not switched onto their own version files", () => 
   assert.equal(byId["jaboz-manager"].latestVersionName, "1.0.3");
   assert.equal(byId["jaboz-manager"].apkUrl, "https://jaboz.com/app/jaboz-manager/Jaboz-Manager.apk?v=4");
   assert.equal(versionText(byId["jaboz-manager"]), "1.0.3");
-  assert.equal(byId["you-and-me"].versionUrl, "./you-and-me/version.json");
-  assert.equal(isCatalogVersionUrl(byId["you-and-me"].versionUrl), true);
+  assert.equal(byId["you-and-me"], undefined);
+  assert.equal(isCatalogVersionUrl("./you-and-me/version.json"), true);
   assert.equal(isCatalogVersionUrl("https://example.invalid/version.json"), false);
 });
 
