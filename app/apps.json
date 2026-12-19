@@ -175,11 +175,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.16",
-      "versionCode": 18,
-      "sha256": "27ea218aa2787ad4b7a5da77f90fae60647cee9f22dc156c7c095036ddb7de7e",
-      "size": 13613835,
-      "notes": "Mimi AI 1.1.16: sửa icon app thu nhỏ vừa vặn (nhánh cây xanh trên đầu hoàn toàn không bị cắt trên Samsung), sửa thứ tự xin quyền lần đầu (Micro → Camera → Thông báo trước rồi mới tới Pin nền), thêm Trợ lý điện thoại (mở app, tìm Google/YouTube, Maps, báo thức/hẹn giờ, gọi điện, đọc & trả lời thông báo, 0 AccessibilityService), sắp xếp lại tab Tính năng (đưa Cài đặt Mimi AI lên đầu, bỏ Chế độ rảnh tay, cập nhật mô tả Camera trước/sau, chuyển Tính năng nâng cao vào tab Tính năng), và bỏ mục trùng lặp ở tab Của tôi."
+      "version": "1.1.17",
+      "versionCode": 19,
+      "sha256": "7d27b8fff9980519aa50fca25d432002c615ba923ec3ad07764ed1b4f78aa264",
+      "size": 13664499,
+      "notes": "Mimi AI 1.1.17: phóng to linh vật bên trong icon rõ đẹp mà vẫn giữ trọn vẹn nhánh cây xanh trên đầu, sửa lỗi chạm vào bong bóng nổi bị biến mất (giữ bong bóng luôn hiển thị khi tạm dừng, chỉ ẩn khi kéo xuống ✕), bỏ nút bong bóng trùng lặp trên tab Tính năng, lưu bền vững lịch sử trò chuyện (tối đa 500 tin nhắn, ghi nguyên tử), và siết chặt mặc định camera trước (chỉ dùng camera sau khi yêu cầu rõ)."
     }
   ]
 }
