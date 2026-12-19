@@ -175,11 +175,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.15",
-      "versionCode": 17,
-      "sha256": "1e63961863889a6b6d35cf90607b1d71952c60112f93912c3fc028988da0743d",
-      "size": 13626455,
-      "notes": "Sửa triệt để lỗi đang nghe nhưng không trả lời (giọng nói & camera), tắt hoàn toàn micro khi tự chào hết phiên, xin đầy đủ quyền Micro/Camera/Thông báo ngay lần đầu mở app, thêm hướng dẫn kết nối 12 bước bằng hình ảnh, bật sẵn Trò chuyện nền & Bong bóng linh vật, sửa chọn ngôn ngữ Việt/Hàn/Anh, sửa icon app vừa vặn không mất chi tiết, cố định mã thiết bị theo máy + Sao lưu & Khôi phục, và tự động cập nhật cấu hình mới khi nâng cấp."
+      "version": "1.1.16",
+      "versionCode": 18,
+      "sha256": "27ea218aa2787ad4b7a5da77f90fae60647cee9f22dc156c7c095036ddb7de7e",
+      "size": 13613835,
+      "notes": "Mimi AI 1.1.16: sửa icon app thu nhỏ vừa vặn (nhánh cây xanh trên đầu hoàn toàn không bị cắt trên Samsung), sửa thứ tự xin quyền lần đầu (Micro → Camera → Thông báo trước rồi mới tới Pin nền), thêm Trợ lý điện thoại (mở app, tìm Google/YouTube, Maps, báo thức/hẹn giờ, gọi điện, đọc & trả lời thông báo, 0 AccessibilityService), sắp xếp lại tab Tính năng (đưa Cài đặt Mimi AI lên đầu, bỏ Chế độ rảnh tay, cập nhật mô tả Camera trước/sau, chuyển Tính năng nâng cao vào tab Tính năng), và bỏ mục trùng lặp ở tab Của tôi."
     }
   ]
 }
