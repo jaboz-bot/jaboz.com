@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.12",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=14",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=14",
-  "sha256": "28f7151e83972111c1790f8fd4eb64f1c901dc179cfc35b4889a48cb90893530",
+  "versionCode": 15,
+  "versionName": "1.1.13",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=15",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=15",
+  "sha256": "4d893191e69262e8c2b90b1eea37ad1ff3d55955c02b28829f0798b9cd911ca9",
   "size": 13388594,
-  "notes": "Mimi AI 1.1.12: chỉnh lại icon thu gọn vừa khung an toàn (hiện trọn mầm cây xanh trên đầu, không bị cắt góc), làm mới giao diện Mimi Purple Dream tím đậm sang trọng với thanh tab tương phản cao, đổi tab Trang chủ thành Mimi kèm Sức sống = % pin thật + mục Huấn luyện cá nhân hóa (cách gọi chủ nhân, câu chào tạm biệt thoát nghe về im lặng, câu gọi lại Mimi), làm gọn header Trò chuyện + nút nói hình trái tim tím phát sáng có 5 cột sóng âm đập theo giọng nói thật, kéo bong bóng nổi xuống nút ✕ giữa đáy màn hình để tắt hẳn, và thay nút chụp ảnh thủ công bằng Camera trước (Mimi nhìn thấy) trả lời hoàn toàn bằng tiếng Việt (bật/tắt trong Tính năng → Camera)."
+  "notes": "Mimi AI 1.1.13: làm gọn header Trò chuyện thành Mimi AI kèm chấm trạng thái trực tiếp và xóa khung robot xanh bị thừa; thiết kế lại nút trái tim tím dạng 3D bóng đẹp có hiệu ứng phập phồng theo giọng nói; căn chuẩn khẩu hình bong bóng nổi chỉ mấp máy miệng đúng lúc loa phát giọng nói thật (hết lệch 1 giây); và hỗ trợ mặc định camera trước nhưng tự động chuyển camera sau khi bạn yêu cầu Mimi nhìn phía sau / ra ngoài bằng tiếng Việt."
 }
