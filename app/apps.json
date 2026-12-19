@@ -162,7 +162,7 @@
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=13",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.13: gỡ bỏ hoàn toàn vòng lặp nghe chờ SpeechRecognizer (hết hẳn tiếng bíp thông báo khi không nói chuyện, giữ nguyên câu chào tạm biệt & tên gọi chủ nhân); làm gọn header Trò chuyện thành Mimi AI kèm chấm trạng thái trực tiếp và xóa khung robot xanh bị thừa; thiết kế lại nút trái tim tím 3D bóng đẹp có hiệu ứng phập phồng theo giọng nói; căn chuẩn khẩu hình bong bóng nổi chỉ mấp máy miệng đúng lúc loa phát giọng nói thật; và hỗ trợ mặc định camera trước nhưng tự động chuyển camera sau khi yêu cầu Mimi nhìn phía sau / ra ngoài.",
+      "releaseNotes": "Mimi AI 1.1.13: gỡ bỏ hoàn toàn vòng lặp nghe chờ SpeechRecognizer (hết hẳn tiếng bíp thông báo khi không nói chuyện, giữ nguyên câu chào tạm biệt & tên gọi chủ nhân); làm gọn header Trò chuyện thành Mimi AI kèm chấm trạng thái trực tiếp và xóa khung robot xanh bị thừa; gộp 2 mục trùng trong Của tôi thành 1 mục duy nhất 'Cài đặt Mimi AI' và làm gọn mục Hướng dẫn kết nối; thiết kế lại nút trái tim tím 3D bóng đẹp có hiệu ứng phập phồng theo giọng nói; căn chuẩn khẩu hình bong bóng nổi chỉ mấp máy miệng đúng lúc loa phát giọng nói thật; và hỗ trợ mặc định camera trước nhưng tự động chuyển camera sau khi yêu cầu Mimi nhìn phía sau / ra ngoài.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",

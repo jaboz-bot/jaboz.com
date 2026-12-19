@@ -3,7 +3,7 @@
   "versionName": "1.1.13",
   "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=15",
   "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=15",
-  "sha256": "6731c0c655b6bd9e9559f43285cfceb1919c4e4a71990c49592f6283fd5de1a1",
+  "sha256": "b68d644df75e34de6c18a7683212c302048f93b2cf6bb4440d654d1d3002daa8",
   "size": 13388594,
-  "notes": "Mimi AI 1.1.13: gỡ bỏ hoàn toàn vòng lặp nghe chờ SpeechRecognizer (hết hẳn tiếng bíp thông báo khi không nói chuyện, giữ nguyên câu chào tạm biệt & tên gọi chủ nhân); làm gọn header Trò chuyện thành Mimi AI kèm chấm trạng thái trực tiếp và xóa khung robot xanh bị thừa; thiết kế lại nút trái tim tím 3D bóng đẹp có hiệu ứng phập phồng theo giọng nói; căn chuẩn khẩu hình bong bóng nổi chỉ mấp máy miệng đúng lúc loa phát giọng nói thật; và hỗ trợ mặc định camera trước nhưng tự động chuyển camera sau khi yêu cầu Mimi nhìn phía sau / ra ngoài."
+  "notes": "Mimi AI 1.1.13: gỡ bỏ hoàn toàn vòng lặp nghe chờ SpeechRecognizer (hết hẳn tiếng bíp thông báo khi không nói chuyện, giữ nguyên câu chào tạm biệt & tên gọi chủ nhân); làm gọn header Trò chuyện thành Mimi AI kèm chấm trạng thái trực tiếp và xóa khung robot xanh bị thừa; gộp 2 mục trùng trong Của tôi thành 1 mục duy nhất 'Cài đặt Mimi AI' và làm gọn mục Hướng dẫn kết nối; thiết kế lại nút trái tim tím 3D bóng đẹp có hiệu ứng phập phồng theo giọng nói; căn chuẩn khẩu hình bong bóng nổi chỉ mấp máy miệng đúng lúc loa phát giọng nói thật; và hỗ trợ mặc định camera trước nhưng tự động chuyển camera sau khi yêu cầu Mimi nhìn phía sau / ra ngoài."
 }
