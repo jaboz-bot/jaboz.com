@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.1.29",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=31",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=31",
-  "sha256": "56cbe3bb6d0b9c795bfdc57fb472b6c9e8db4b5da4ecf07296f568afbb0a036d",
-  "size": 4440666,
-  "notes": "Mimi AI 1.1.29: Khi chủ nhân nói tạm biệt, Mimi chờ nói xong câu chào rồi mới đi ngủ; khi máy chủ tự ngắt do im lặng, Mimi đọc thành tiếng câu chào ngắn theo ngôn ngữ đã chọn và hiện dòng chào."
+  "versionCode": 32,
+  "versionName": "1.1.30",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=32",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=32",
+  "sha256": "f9ae128d7339f43973dce5d44c978e89cfe01690f398e128bbb99223cfc40102",
+  "size": 4424282,
+  "notes": "Mimi AI 1.1.30: Nút \"Mở cài đặt Mimi AI\" mở ngay trong app, không hiện thanh địa chỉ; bỏ giọng đọc của máy khi chào tạm biệt, vẫn chờ Mimi nói xong câu chào bằng giọng máy chủ khi chủ nhân nói tạm biệt."
 }

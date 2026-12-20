@@ -130,16 +130,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ trò chuyện rảnh tay chạy nền, nhận diện camera và trí nhớ cá nhân hóa.",
-      "latestVersionCode": 31,
-      "latestVersionName": "1.1.29",
+      "latestVersionCode": 32,
+      "latestVersionName": "1.1.30",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.29.apk",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.30.apk",
       "sizeLabel": "4.2 MB",
       "updated": "2026-12-20",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=25",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.29: Khi chủ nhân nói tạm biệt, Mimi chờ nói xong câu chào rồi mới đi ngủ; khi máy chủ tự ngắt do im lặng, Mimi đọc thành tiếng câu chào ngắn theo ngôn ngữ đã chọn và hiện dòng chào.",
+      "releaseNotes": "Mimi AI 1.1.30: Nút \"Mở cài đặt Mimi AI\" mở ngay trong app, không hiện thanh địa chỉ; bỏ giọng đọc của máy khi chào tạm biệt, vẫn chờ Mimi nói xong câu chào bằng giọng máy chủ khi chủ nhân nói tạm biệt.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Trợ lý giọng nói rảnh tay & nhận diện camera thông minh",
@@ -149,13 +149,13 @@
         "Tự động cập nhật khi có bản mới",
         "Bản tải cố định luôn là bản mới nhất: https://jaboz.com/app/Mimi-AI.apk"
       ],
-      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
+      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
       "version": "1.1.23",
       "versionCode": 25,
-      "sha256": "56cbe3bb6d0b9c795bfdc57fb472b6c9e8db4b5da4ecf07296f568afbb0a036d",
-      "size": 4440666,
+      "sha256": "f9ae128d7339f43973dce5d44c978e89cfe01690f398e128bbb99223cfc40102",
+      "size": 4424282,
       "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
     }
   ]
