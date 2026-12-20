@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.1.28",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=30",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=30",
-  "sha256": "ee06d8306717cbc1bb63b3fcfe8a064251503ba5ac22e4bffe10c8feb5b61c5e",
-  "size": 4424282,
-  "notes": "Mimi AI 1.1.28: Mặc định gọi chủ nhân là \"bạn\"; chỉ đổi cách xưng hô khi chủ nhân tự cài trong Huấn luyện hoặc yêu cầu rõ ràng (vd \"gọi tôi là anh\"); tự đưa chữ \"em\" bị bản cũ lưu nhầm về mặc định \"bạn\"."
+  "versionCode": 31,
+  "versionName": "1.1.29",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=31",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=31",
+  "sha256": "56cbe3bb6d0b9c795bfdc57fb472b6c9e8db4b5da4ecf07296f568afbb0a036d",
+  "size": 4440666,
+  "notes": "Mimi AI 1.1.29: Khi chủ nhân nói tạm biệt, Mimi chờ nói xong câu chào rồi mới đi ngủ; khi máy chủ tự ngắt do im lặng, Mimi đọc thành tiếng câu chào ngắn theo ngôn ngữ đã chọn và hiện dòng chào."
 }
