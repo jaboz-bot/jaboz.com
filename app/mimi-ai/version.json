@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "1.1.41",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=43",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=43",
-  "sha256": "59163b7f2b55748eab8398633b80d219f8ac019e47f27bf06c32bf471cffcb27",
+  "versionCode": 44,
+  "versionName": "1.1.42",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=44",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=44",
+  "sha256": "b7fec30db1529b466e8759fc9d64964c55338498ed07a4e63a6da3ec95e8bdb5",
   "size": 4480786,
-  "notes": "Gỡ bỏ tùy chọn \"Nghe âm thanh từ điện thoại\" khỏi mục Tính năng nâng cao; Mimi vẫn luôn bỏ qua tiếng nhạc, YouTube, TikTok từ app khác khi không giữ nút nhấn-để-nói.",
+  "notes": "Mimi tự bay lượn trên màn hình theo đường cong mềm, tự ngó đầu từ mép màn hình (PEEK), tự phản ứng theo câu nói của chủ nhân và bổ sung 9 biểu cảm mới dễ thương (FLYING, LOVE, SHY, WAVE, LAUGH, CURIOUS, YAWN, SPARKLE, DANCE).",
   "releasedAt": "2026-12-21",
-  "changelog": "Mimi AI 1.1.41: Gỡ bỏ tùy chọn \"Nghe âm thanh từ điện thoại\" (công tắc, dòng quyền lợi và mô tả gói Premium); luôn giữ hành vi an toàn mặc định là bỏ qua âm thanh từ app khác khi không giữ PTT."
+  "changelog": "Mimi AI 1.1.42: Mimi tự bay lượn trên màn hình theo đường cong mềm, tự ngó đầu từ mép màn hình (PEEK), tự phản ứng theo câu nói của chủ nhân và bổ sung 9 biểu cảm mới dễ thương (FLYING, LOVE, SHY, WAVE, LAUGH, CURIOUS, YAWN, SPARKLE, DANCE)."
 }
