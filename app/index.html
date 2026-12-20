@@ -265,6 +265,37 @@
   <script type="module">
     import { applyVersionManifest, isCatalogVersionUrl, versionText } from "./catalog.js";
 
+    // Bộ đếm lượt tải APK (gửi ngầm, không chặn việc tải file)
+    const DL_HIT_URL = "https://mimi-premium-api.jaboz-bot.workers.dev/api/downloads/hit";
+    function trackApkDownload(app, apkUrl) {
+      try {
+        const url = String(apkUrl || (app && app.apkUrl) || "");
+        if (!/\.apk(\?|#|$)/i.test(url)) return;
+        let appId = (app && app.id) || "";
+        if (!appId) appId = /mimi-ai/i.test(url) ? "mimi-ai" : "other";
+        let version = "";
+        try { version = (app && (versionText(app) || app.version)) || ""; } catch (e) {}
+        if (!version) {
+          const m = url.match(/-(\d+\.\d+(?:\.\d+)?)\.apk/i);
+          if (m) version = m[1];
+        }
+        const body = JSON.stringify({ app_id: appId, version: String(version || ""), source: "jaboz-web" });
+        let sent = false;
+        try {
+          if (navigator.sendBeacon) sent = navigator.sendBeacon(DL_HIT_URL, new Blob([body], { type: "text/plain;charset=UTF-8" }));
+        } catch (e) { sent = false; }
+        if (!sent) {
+          fetch(DL_HIT_URL, { method: "POST", keepalive: true, mode: "cors", headers: { "Content-Type": "text/plain;charset=UTF-8" }, body }).catch(() => {});
+        }
+      } catch (e) {}
+    }
+    document.addEventListener("click", (e) => {
+      try {
+        const a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (a && /\.apk(\?|#|$)/i.test(a.getAttribute("href") || "")) trackApkDownload(null, a.href);
+      } catch (err) {}
+    }, true);
+
     const grid = document.getElementById("grid");
     const sheet = document.getElementById("sheet");
     const sheetBody = document.getElementById("sheetBody");
@@ -322,7 +353,7 @@
       sheetDl.disabled = !app.apkUrl;
       sheetDl.dataset.apk = app.apkUrl || "";
       sheetDl.textContent = app.apkUrl ? "Tải về" : "Chưa có bản tải";
-      sheetDl.onclick = () => { if (app.apkUrl) window.location.href = app.apkUrl; };
+      sheetDl.onclick = () => { if (app.apkUrl) { trackApkDownload(app, app.apkUrl); window.location.href = app.apkUrl; } };
       sheet.classList.add("open");
       document.body.style.overflow = "hidden";
       if (!history.state || !history.state.jabozDetail) {
@@ -368,7 +399,7 @@
         const bdl = document.getElementById("bannerDl");
         bdl.onclick = (e) => {
           e.stopPropagation();
-          if (featured.apkUrl) window.location.href = featured.apkUrl;
+          if (featured.apkUrl) { trackApkDownload(featured, featured.apkUrl); window.location.href = featured.apkUrl; }
         };
         banner.onclick = () => openDetail(featured);
       }
