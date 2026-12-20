@@ -1,11 +1,11 @@
 {
   "versionCode": 39,
   "versionName": "1.1.37",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=38",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI-1.1.37.apk",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=39",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=39",
   "sha256": "1d9ab99d300a270e39bb1d85a672f396e73f7976bd88d10d1bd76cc6af0f6746",
   "size": 4440666,
   "notes": "Hội thoại rảnh tay thông minh hơn: dừng ngay khi bạn nói tiếp, tự tăng +1s chờ mỗi lần ngắt nhịp, nhận diện tiếng ậm ờ, gom nối trọn ý từ câu đầu và lịch sự hỏi lại đúng xưng hô nếu ngắt quá 3 lần.",
   "releasedAt": "2026-12-20",
-  "changelog": "v1.1.37: Sửa lỗi Mimi tự ngắt lời chính mình giữa chừng khi phát loa máy; sửa lỗi nút Kiểm tra cập nhật lặp thông báo & cài lại liên tục; thêm tùy chọn chống nghe nhầm âm thanh từ app khác trên điện thoại (mặc định tắt)."
+  "changelog": "Mimi AI 1.1.37: Sửa lỗi Mimi tự ngắt lời chính mình giữa chừng khi phát loa máy; sửa lỗi nút Kiểm tra cập nhật lặp thông báo & cài lại liên tục; thêm tùy chọn chống nghe nhầm âm thanh từ app khác trên điện thoại (mặc định tắt)."
 }
