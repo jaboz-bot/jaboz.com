@@ -130,16 +130,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ kết nối xiaozhi.me, trò chuyện rảnh tay chạy nền và nhận diện camera.",
-      "latestVersionCode": 26,
-      "latestVersionName": "1.1.24",
+      "latestVersionCode": 27,
+      "latestVersionName": "1.1.25",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.24.apk",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.25.apk",
       "sizeLabel": "4.2 MB",
       "updated": "2026-12-20",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=25",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.24: Sửa nhận mic tai nghe Bluetooth (BLE/SCO) đồng bộ, gom Trí nhớ dài hạn & Tự học cá nhân hóa + Cảm biến vào Tính năng nâng cao (không xóa dữ liệu cũ khi hết hạn), giao diện Sáng/Tối thật sự + sửa 2 thanh hệ thống, ẩn Pin nền khi đã bật, tối ưu Popup VietQR (Lưu mã QR / Mở app ngân hàng), tự động gửi báo cáo lỗi crash & nút Báo cáo lỗi / Góp ý.",
+      "releaseNotes": "Mimi AI 1.1.25: Kích hoạt bằng Google ngay trong app qua Chrome Custom Tabs (tự sao chép mã 6 số), hướng dẫn chọn giọng tiếng Việt 3 bước gọn, ẩn 100% thương hiệu kỹ thuật khỏi giao diện và DEX, giữ nguyên cơ chế tự cập nhật ngầm.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",
@@ -154,8 +154,8 @@
       "packageName": "me.xiaozhi.phone",
       "version": "1.1.23",
       "versionCode": 25,
-      "sha256": "d39a797227f57e4cbc43403781d7b39f7976be02f5baec4cadb9ed1cd6c5efe3",
-      "size": 4386155,
+      "sha256": "2669681bfab9c3e62adf2e0c0dfc185986349531b27674821372fe217df211bb",
+      "size": 4407774,
       "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
     }
   ]
