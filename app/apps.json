@@ -130,16 +130,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ kết nối xiaozhi.me, trò chuyện rảnh tay chạy nền và nhận diện camera.",
-      "latestVersionCode": 24,
-      "latestVersionName": "1.1.22",
+      "latestVersionCode": 25,
+      "latestVersionName": "1.1.23",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=24",
-      "sizeLabel": "4.1 MB",
+      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=25",
+      "sizeLabel": "4.2 MB",
       "updated": "2026-12-20",
       "requires": "Android 8.0+",
-      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=24",
+      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=25",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.22: Tăng cường bảo vệ APK chống dịch ngược & chống đóng gói lại với R8 + shrinkResources (làm rối mã nguồn, rút gọn APK từ 14.2 MB xuống 4.1 MB), che chuỗi cấu hình nhạy cảm lúc biên dịch và kiểm tra toàn vẹn chữ ký số keystore + tên gói chính thức.",
+      "releaseNotes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Kết nối xiaozhi.me",
@@ -152,11 +152,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Kết nối <b>xiaozhi.me</b> trong app để trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.22",
-      "versionCode": 24,
-      "sha256": "6696d53f183cf857d2e73696b82d0b289914934dfef4ff6b9acb6c697298a181",
-      "size": 4320167,
-      "notes": "Mimi AI 1.1.22: Tăng cường bảo vệ APK chống dịch ngược & chống đóng gói lại với R8 + shrinkResources (làm rối mã nguồn, rút gọn APK từ 14.2 MB xuống 4.1 MB), che chuỗi cấu hình nhạy cảm lúc biên dịch và kiểm tra toàn vẹn chữ ký số keystore + tên gói chính thức."
+      "version": "1.1.23",
+      "versionCode": 25,
+      "sha256": "317b290bc2148fbcb9db3be253a9ac33deb6e7f5468a33417246c6f467cfaed0",
+      "size": 4369743,
+      "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
     }
   ]
 }
