@@ -1,9 +1,10 @@
 {
-  "versionCode": 34,
-  "versionName": "1.1.32",
+  "versionCode": 35,
+  "versionName": "1.1.33",
   "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=34",
   "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=34",
-  "sha256": "82defab9e1794fb2476f92fe61ce0689bf9cb144cefed77f10f7c30acd658262",
-  "size": 4440666,
-  "notes": "Mimi AI 1.1.32: Chống ồn & triệt tiêu giọng nói xa ở nơi ồn (sân bay, quán xá) cho cả mic điện thoại lẫn tai nghe Bluetooth mà vẫn nhạy khi nói gần; chặn dứt điểm câu ảo YouTube/Whisper và hủy phản hồi ảo."
+  "sha256": "9473fb62bfb5613eb31dfe65d91b498e04ce34871733349f16761048ceae44bf",
+  "size": 4440662,
+  "notes": "Đăng nhập Google trực tiếp trong app (nhớ phiên, không lộ web ngoài), bỏ mục Cài đặt Mimi AI trùng, mặc định bật tính năng nâng cao khi mở khóa, tối ưu thu âm nhanh & không cụt câu khi thức dậy.",
+  "releasedAt": "2026-12-20"
 }
