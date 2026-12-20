@@ -1,10 +1,10 @@
 {
-  "versionCode": 36,
-  "versionName": "1.1.34",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=36",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=36",
-  "sha256": "80f4b900157639e57214e84dda44d1e87e87a729be9d4f8fb4db8ee92fd7fc26",
+  "versionCode": 37,
+  "versionName": "1.1.35",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=37",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=37",
+  "sha256": "61f7410ce42448a60867daaba38ef013744ae9232bd03ede49e3914dbcb28b58",
   "size": 4440666,
-  "notes": "Sửa lỗi nói xong phải chờ 8–10 giây mới được trả lời (mic điện thoại và Bluetooth): gửi 1,2 giây im lặng thuần để máy chủ chốt câu ngay.",
+  "notes": "Thêm mục \"Mimi tự xưng là gì\" tự ghép theo vai vế chủ nhân (ông/bà/cô/chú → cháu, bố/mẹ → con, anh/chị → em...) và cho sửa tay.",
   "releasedAt": "2026-12-20"
 }
