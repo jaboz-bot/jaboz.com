@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.1.27",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=29",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=29",
-  "sha256": "a41ba74c8c056de6e29fd76e8f84f59c2ae711328889c4d283a22db3605f5014",
+  "versionCode": 30,
+  "versionName": "1.1.28",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=30",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=30",
+  "sha256": "ee06d8306717cbc1bb63b3fcfe8a064251503ba5ac22e4bffe10c8feb5b61c5e",
   "size": 4424282,
-  "notes": "Mimi AI 1.1.27: Tab Trò chuyện mở ngay ở tin mới nhất không bị lướt; sửa tự học xưng hô bị ngược và dọn ký ức xưng hô mâu thuẫn; Lưu huấn luyện lưu đủ và báo thành công; thêm ngôn ngữ tùy chọn; sửa tương phản giao diện Sáng."
+  "notes": "Mimi AI 1.1.28: Mặc định gọi chủ nhân là \"bạn\"; chỉ đổi cách xưng hô khi chủ nhân tự cài trong Huấn luyện hoặc yêu cầu rõ ràng (vd \"gọi tôi là anh\"); tự đưa chữ \"em\" bị bản cũ lưu nhầm về mặc định \"bạn\"."
 }
