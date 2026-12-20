@@ -157,6 +157,40 @@
       "sha256": "b7fec30db1529b466e8759fc9d64964c55338498ed07a4e63a6da3ec95e8bdb5",
       "size": 4480786,
       "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
+    },
+    {
+      "id": "khai-nguyen",
+      "name": "Khai Nguyên",
+      "developer": "Jaboz",
+      "category": "Trò chơi",
+      "summary": "Game sinh tồn, khai phá vùng đất và xây dựng xã hội 2.5D Low-Poly thuần Việt cổ xưa.",
+      "description": "Khai Nguyên là game Android sinh tồn, khai phá vùng đất và xây dựng xã hội trong thế giới 2.5D Low-Poly mang bản sắc Việt Nam cổ xưa. Xoay camera 360°, chơi trực tuyến thời gian thực cùng người chơi khác.",
+      "latestVersionCode": 1,
+      "latestVersionName": "0.1.0",
+      "minVersionCode": 1,
+      "apkUrl": "https://jaboz.com/app/Khai-Nguyen-0.1.0.apk",
+      "sizeLabel": "5.0 MB",
+      "updated": "2026-12-21",
+      "requires": "Android 8.0+",
+      "icon": "https://jaboz.com/app/khai-nguyen/icon.png",
+      "screenshots": [
+        "https://jaboz.com/app/khai-nguyen/map-style-reference.jpg",
+        "https://jaboz.com/app/khai-nguyen/characters-style-reference.jpg"
+      ],
+      "releaseNotes": "0.1.0 (MVP): Bản thử nghiệm đầu tiên — bản đồ 2.5D Low-Poly xoay 360°, chơi trực tuyến thời gian thực, sinh tồn Đói/Khát/Thể lực, nhặt tài nguyên, xây Lều lá/Nhà tranh/Bếp lửa/Sạp chợ và mở vùng đất mới.",
+      "details": [
+        "Bản đồ 2.5D Low-Poly thuần Việt: sông, cầu gỗ, ruộng lúa, cây đa, lũy tre, nhà tranh mái thẳng",
+        "Xoay camera 360° và chụm 2 ngón để phóng to, thu nhỏ",
+        "Chơi trực tuyến thời gian thực: thấy người chơi khác đi lại và trò chuyện",
+        "Sinh tồn với chỉ số Đói, Khát, Thể lực; người mới được bảo hộ Tân Thủ",
+        "Nhặt tài nguyên và xây Lều lá, Nhà tranh, Bếp lửa, Sạp chợ lưu vĩnh viễn",
+        "Đi tới sát rìa bản đồ để mở vùng đất mới",
+        "Bản tải cố định luôn là bản mới nhất: https://jaboz.com/app/Khai-Nguyen.apk",
+        "Trang giới thiệu: https://jaboz.com/app/khai-nguyen/"
+      ],
+      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Nếu máy hỏi, cho phép <b>Cài ứng dụng không xác định</b> cho trình duyệt đang dùng.</li><li>Mở <b>Khai Nguyên</b>, đăng nhập nhanh và đặt tên nhân vật để vào làng.</li><li>Cần kết nối mạng internet để chơi cùng người khác.</li></ol>",
+      "pinned": false,
+      "packageName": "com.jaboz.khainguyen"
     }
   ]
 }
