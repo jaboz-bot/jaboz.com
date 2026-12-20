@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "1.1.25",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=27",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=27",
-  "sha256": "2669681bfab9c3e62adf2e0c0dfc185986349531b27674821372fe217df211bb",
-  "size": 4407774,
-  "notes": "Mimi AI 1.1.25: Kích hoạt bằng Google ngay trong app qua Chrome Custom Tabs (tự sao chép mã 6 số), hướng dẫn chọn giọng tiếng Việt 3 bước gọn, ẩn 100% thương hiệu kỹ thuật khỏi giao diện và DEX, giữ nguyên cơ chế tự cập nhật ngầm."
+  "versionCode": 28,
+  "versionName": "1.1.26",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=28",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=28",
+  "sha256": "4ccda987fa08e142ba0424368931286f3244e0c034da12199ece566c4c421895",
+  "size": 4424282,
+  "notes": "Mimi AI 1.1.26: Đưa Cài đặt Mimi AI vào Tính năng nâng cao, mở ngay trong app bằng WebView không thanh địa chỉ; sửa nhãn ô số điện thoại; sửa tương phản chế độ Tối cho Gói Tháng / Gói Năm; giữ nguyên cơ chế tự cập nhật ngầm."
 }
