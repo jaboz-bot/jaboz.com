@@ -1,10 +1,10 @@
 {
-  "versionCode": 37,
-  "versionName": "1.1.35",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=37",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=37",
-  "sha256": "61f7410ce42448a60867daaba38ef013744ae9232bd03ede49e3914dbcb28b58",
+  "versionCode": 38,
+  "versionName": "1.1.36",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=38",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=38",
+  "sha256": "b2fe989248a1cbaef708df914582874fb6f18fa4816b5a67d72bebb38b174419",
   "size": 4440666,
-  "notes": "Thêm mục \"Mimi tự xưng là gì\" tự ghép theo vai vế chủ nhân (ông/bà/cô/chú → cháu, bố/mẹ → con, anh/chị → em...) và cho sửa tay.",
+  "notes": "Hội thoại rảnh tay thông minh hơn: dừng ngay khi bạn nói tiếp, tự tăng +1s chờ mỗi lần ngắt nhịp, nhận diện tiếng ậm ờ, gom nối trọn ý từ câu đầu và lịch sự hỏi lại đúng xưng hô nếu ngắt quá 3 lần.",
   "releasedAt": "2026-12-20"
 }
