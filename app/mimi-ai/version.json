@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.1.26",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=28",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=28",
-  "sha256": "4ccda987fa08e142ba0424368931286f3244e0c034da12199ece566c4c421895",
+  "versionCode": 29,
+  "versionName": "1.1.27",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=29",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=29",
+  "sha256": "a41ba74c8c056de6e29fd76e8f84f59c2ae711328889c4d283a22db3605f5014",
   "size": 4424282,
-  "notes": "Mimi AI 1.1.26: Đưa Cài đặt Mimi AI vào Tính năng nâng cao, mở ngay trong app bằng WebView không thanh địa chỉ; sửa nhãn ô số điện thoại; sửa tương phản chế độ Tối cho Gói Tháng / Gói Năm; giữ nguyên cơ chế tự cập nhật ngầm."
+  "notes": "Mimi AI 1.1.27: Tab Trò chuyện mở ngay ở tin mới nhất không bị lướt; sửa tự học xưng hô bị ngược và dọn ký ức xưng hô mâu thuẫn; Lưu huấn luyện lưu đủ và báo thành công; thêm ngôn ngữ tùy chọn; sửa tương phản giao diện Sáng."
 }
