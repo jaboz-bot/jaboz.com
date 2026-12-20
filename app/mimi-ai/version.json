@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "1.1.42",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=44",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=44",
-  "sha256": "b7fec30db1529b466e8759fc9d64964c55338498ed07a4e63a6da3ec95e8bdb5",
-  "size": 4480786,
-  "notes": "Mimi tự bay lượn trên màn hình theo đường cong mềm, tự ngó đầu từ mép màn hình (PEEK), tự phản ứng theo câu nói của chủ nhân và bổ sung 9 biểu cảm mới dễ thương (FLYING, LOVE, SHY, WAVE, LAUGH, CURIOUS, YAWN, SPARKLE, DANCE).",
+  "versionCode": 45,
+  "versionName": "1.1.43",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=45",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=45",
+  "sha256": "fffdc55c5d70774f635638f957e77f7c00eae98fe840e6b8681b52afcc0e0a5c",
+  "size": 4497170,
+  "notes": "Mimi AI 1.1.43: Tương tác cảm biến & gia tốc (lắc hoa mắt @ @, nghiêng trượt nhẹ, úp máy ngủ & lật lên vẫy chào, ú òa tiệm cận, đèn ngủ phòng tối, cắm sạc & pin yếu), cảm ứng trực tiếp (xoa đầu thả tim, cù lét khúc khích, búng nảy mép màn hình), thay xoay cứng 360° bằng nhún nhảy đàn hồi mềm, thêm âm thanh hành vi đồng bộ (công tắc riêng trong Premium) và khóa im lìm tuyệt đối khi ngủ.",
   "releasedAt": "2026-12-21",
-  "changelog": "Mimi AI 1.1.42: Mimi tự bay lượn trên màn hình theo đường cong mềm, tự ngó đầu từ mép màn hình (PEEK), tự phản ứng theo câu nói của chủ nhân và bổ sung 9 biểu cảm mới dễ thương (FLYING, LOVE, SHY, WAVE, LAUGH, CURIOUS, YAWN, SPARKLE, DANCE)."
+  "changelog": "Mimi AI 1.1.43: Tương tác cảm biến & gia tốc (lắc hoa mắt @ @, nghiêng trượt nhẹ, úp máy ngủ & lật lên vẫy chào, ú òa tiệm cận, đèn ngủ phòng tối, cắm sạc & pin yếu), cảm ứng trực tiếp (xoa đầu thả tim, cù lét khúc khích, búng nảy mép màn hình), thay xoay cứng 360° bằng nhún nhảy đàn hồi mềm, thêm âm thanh hành vi đồng bộ (công tắc riêng trong Premium) và khóa im lìm tuyệt đối khi ngủ."
 }
