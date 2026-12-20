@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.1.31",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=33",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=33",
-  "sha256": "0f81592259958d37f7281ba174b840025cc56c0705da5860f1eb7216a908a451",
-  "size": 4424282,
-  "notes": "Mimi AI 1.1.31: Bật cổng lọc tiếng nói thích ứng tại máy (không gửi nhiễu nền lên máy chủ) và lọc câu ảo YouTube/Whisper khi chưa có tiếng nói thật; giữ nguyên ngắt lời và đánh thức."
+  "versionCode": 34,
+  "versionName": "1.1.32",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=34",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=34",
+  "sha256": "82defab9e1794fb2476f92fe61ce0689bf9cb144cefed77f10f7c30acd658262",
+  "size": 4440666,
+  "notes": "Mimi AI 1.1.32: Chống ồn & triệt tiêu giọng nói xa ở nơi ồn (sân bay, quán xá) cho cả mic điện thoại lẫn tai nghe Bluetooth mà vẫn nhạy khi nói gần; chặn dứt điểm câu ảo YouTube/Whisper và hủy phản hồi ảo."
 }

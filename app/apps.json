@@ -130,16 +130,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ trò chuyện rảnh tay chạy nền, nhận diện camera và trí nhớ cá nhân hóa.",
-      "latestVersionCode": 33,
-      "latestVersionName": "1.1.31",
+      "latestVersionCode": 34,
+      "latestVersionName": "1.1.32",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.31.apk",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.32.apk",
       "sizeLabel": "4.2 MB",
       "updated": "2026-12-20",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=25",
       "screenshots": [],
-      "releaseNotes": "Mimi AI 1.1.31: Bật cổng lọc tiếng nói thích ứng tại máy (không gửi nhiễu nền lên máy chủ) và lọc câu ảo YouTube/Whisper khi chưa có tiếng nói thật; giữ nguyên ngắt lời và đánh thức.",
+      "releaseNotes": "Mimi AI 1.1.32: Chống ồn & triệt tiêu giọng nói xa ở nơi ồn (sân bay, quán xá) cho cả mic điện thoại lẫn tai nghe Bluetooth mà vẫn nhạy khi nói gần; chặn dứt điểm câu ảo YouTube/Whisper và hủy phản hồi ảo.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Trợ lý giọng nói rảnh tay & nhận diện camera thông minh",
@@ -154,8 +154,8 @@
       "packageName": "me.xiaozhi.phone",
       "version": "1.1.23",
       "versionCode": 25,
-      "sha256": "0f81592259958d37f7281ba174b840025cc56c0705da5860f1eb7216a908a451",
-      "size": 4424282,
+      "sha256": "82defab9e1794fb2476f92fe61ce0689bf9cb144cefed77f10f7c30acd658262",
+      "size": 4440666,
       "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
     }
   ]
