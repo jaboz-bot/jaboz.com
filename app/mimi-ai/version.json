@@ -1,8 +1,8 @@
 {
   "versionCode": 35,
   "versionName": "1.1.33",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=34",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=34",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=35",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=35",
   "sha256": "9473fb62bfb5613eb31dfe65d91b498e04ce34871733349f16761048ceae44bf",
   "size": 4440662,
   "notes": "Đăng nhập Google trực tiếp trong app (nhớ phiên, không lộ web ngoài), bỏ mục Cài đặt Mimi AI trùng, mặc định bật tính năng nâng cao khi mở khóa, tối ưu thu âm nhanh & không cụt câu khi thức dậy.",
