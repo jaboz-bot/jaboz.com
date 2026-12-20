@@ -1,11 +1,11 @@
 {
-  "versionCode": 45,
-  "versionName": "1.1.43",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=45",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=45",
-  "sha256": "fffdc55c5d70774f635638f957e77f7c00eae98fe840e6b8681b52afcc0e0a5c",
+  "versionCode": 46,
+  "versionName": "1.1.44",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=46",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=46",
+  "sha256": "94d60281745a89b8403a0d65e81f1c1680986a568cb61f052e5745b2ed6e6d53",
   "size": 4497170,
-  "notes": "Mimi AI 1.1.43: Tương tác cảm biến & gia tốc (lắc hoa mắt @ @, nghiêng trượt nhẹ, úp máy ngủ & lật lên vẫy chào, ú òa tiệm cận, đèn ngủ phòng tối, cắm sạc & pin yếu), cảm ứng trực tiếp (xoa đầu thả tim, cù lét khúc khích, búng nảy mép màn hình), thay xoay cứng 360° bằng nhún nhảy đàn hồi mềm, thêm âm thanh hành vi đồng bộ (công tắc riêng trong Premium) và khóa im lìm tuyệt đối khi ngủ.",
+  "notes": "Mimi AI 1.1.44: Động tác đứng xoay mình 1 vòng quanh trục dọc có chiều sâu 3D, mượt như nhảy múa (nhún đà, xoay tròn, khuôn mặt khuất mượt ra sau lưng rồi quay lại cười tươi kèm sao lấp lánh), điệu nhảy lắc vai nhẹ theo chiều sâu; sửa lỗi âm thanh hành vi bị câm trên máy thật (nghe rõ cả khi máy để Rung, âm lượng rõ hơn) và thêm tiếng xoay nhẹ dễ thương khi Mimi xoay mình.",
   "releasedAt": "2026-12-21",
-  "changelog": "Mimi AI 1.1.43: Tương tác cảm biến & gia tốc (lắc hoa mắt @ @, nghiêng trượt nhẹ, úp máy ngủ & lật lên vẫy chào, ú òa tiệm cận, đèn ngủ phòng tối, cắm sạc & pin yếu), cảm ứng trực tiếp (xoa đầu thả tim, cù lét khúc khích, búng nảy mép màn hình), thay xoay cứng 360° bằng nhún nhảy đàn hồi mềm, thêm âm thanh hành vi đồng bộ (công tắc riêng trong Premium) và khóa im lìm tuyệt đối khi ngủ."
+  "changelog": "Mimi AI 1.1.44: Động tác đứng xoay mình 1 vòng quanh trục dọc có chiều sâu 3D, mượt như nhảy múa (nhún đà, xoay tròn, khuôn mặt khuất mượt ra sau lưng rồi quay lại cười tươi kèm sao lấp lánh), điệu nhảy lắc vai nhẹ theo chiều sâu; sửa lỗi âm thanh hành vi bị câm trên máy thật (nghe rõ cả khi máy để Rung, âm lượng rõ hơn) và thêm tiếng xoay nhẹ dễ thương khi Mimi xoay mình."
 }
