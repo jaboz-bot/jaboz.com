@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "1.1.30",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=32",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=32",
-  "sha256": "f9ae128d7339f43973dce5d44c978e89cfe01690f398e128bbb99223cfc40102",
+  "versionCode": 33,
+  "versionName": "1.1.31",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=33",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=33",
+  "sha256": "0f81592259958d37f7281ba174b840025cc56c0705da5860f1eb7216a908a451",
   "size": 4424282,
-  "notes": "Mimi AI 1.1.30: Nút \"Mở cài đặt Mimi AI\" mở ngay trong app, không hiện thanh địa chỉ; bỏ giọng đọc của máy khi chào tạm biệt, vẫn chờ Mimi nói xong câu chào bằng giọng máy chủ khi chủ nhân nói tạm biệt."
+  "notes": "Mimi AI 1.1.31: Bật cổng lọc tiếng nói thích ứng tại máy (không gửi nhiễu nền lên máy chủ) và lọc câu ảo YouTube/Whisper khi chưa có tiếng nói thật; giữ nguyên ngắt lời và đánh thức."
 }
