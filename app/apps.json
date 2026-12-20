@@ -152,10 +152,10 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.33",
-      "versionCode": 35,
-      "sha256": "9473fb62bfb5613eb31dfe65d91b498e04ce34871733349f16761048ceae44bf",
-      "size": 4440662,
+      "version": "1.1.34",
+      "versionCode": 36,
+      "sha256": "80f4b900157639e57214e84dda44d1e87e87a729be9d4f8fb4db8ee92fd7fc26",
+      "size": 4440666,
       "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
     }
   ]
