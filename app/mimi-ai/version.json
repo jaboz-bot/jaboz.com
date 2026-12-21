@@ -1,11 +1,11 @@
 {
-  "versionCode": 49,
-  "versionName": "1.1.47",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=49",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=49",
-  "sha256": "66299c7e33db701b181628cb2b5cd5806b78051a7baf2704cb20f99c1c580fa3",
-  "size": 4497170,
-  "notes": "Mimi AI 1.1.47: Khi mua gói Premium, khách bắt buộc nhập cả Email và Số điện thoại để nhận mã khôi phục và để hỗ trợ tìm lại gói khi đổi điện thoại. \"Mã bản quyền\" được đổi tên thành \"Mã khôi phục\"; màn hình QR và thanh toán thành công ghi rõ Premium tự động kích hoạt ngay trên máy sau khi chuyển khoản, không cần nhập mã. Ô nhập mã khôi phục được thu gọn sau dòng \"Đổi điện thoại khác? Khôi phục gói Premium\" và ẩn khi máy đã là Premium.",
+  "versionCode": 50,
+  "versionName": "1.1.48",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=50",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=50",
+  "sha256": "ea1dad54beaed50e3bb6853c60646e799645685c7582a0c796e250deac4483ef",
+  "size": 4513554,
+  "notes": "Mimi AI 1.1.48: Khi mua gói Premium, khách chỉ cần nhập Email, đã bỏ ô Số điện thoại; mã khôi phục được gửi về Email. Khi đổi máy, mục khôi phục có thêm \"Quên mã? Gửi lại mã về Email\": nhập Email đã dùng khi mua, hệ thống tự gửi lại mã khôi phục về Email đó.",
   "releasedAt": "2026-12-21",
-  "changelog": "Mimi AI 1.1.47: Khi mua gói Premium, khách bắt buộc nhập cả Email và Số điện thoại để nhận mã khôi phục và để hỗ trợ tìm lại gói khi đổi điện thoại. \"Mã bản quyền\" được đổi tên thành \"Mã khôi phục\"; màn hình QR và thanh toán thành công ghi rõ Premium tự động kích hoạt ngay trên máy sau khi chuyển khoản, không cần nhập mã. Ô nhập mã khôi phục được thu gọn sau dòng \"Đổi điện thoại khác? Khôi phục gói Premium\" và ẩn khi máy đã là Premium."
+  "changelog": "Mimi AI 1.1.48: Khi mua gói Premium, khách chỉ cần nhập Email, đã bỏ ô Số điện thoại; mã khôi phục được gửi về Email. Khi đổi máy, mục khôi phục có thêm \"Quên mã? Gửi lại mã về Email\": nhập Email đã dùng khi mua, hệ thống tự gửi lại mã khôi phục về Email đó."
 }
