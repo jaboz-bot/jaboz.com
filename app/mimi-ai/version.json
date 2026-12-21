@@ -1,11 +1,11 @@
 {
-  "versionCode": 50,
-  "versionName": "1.1.48",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=50",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=50",
-  "sha256": "ea1dad54beaed50e3bb6853c60646e799645685c7582a0c796e250deac4483ef",
-  "size": 4513554,
-  "notes": "Mimi AI 1.1.48: Khi mua gói Premium, khách chỉ cần nhập Email, đã bỏ ô Số điện thoại; mã khôi phục được gửi về Email. Khi đổi máy, mục khôi phục có thêm \"Quên mã? Gửi lại mã về Email\": nhập Email đã dùng khi mua, hệ thống tự gửi lại mã khôi phục về Email đó.",
+  "versionCode": 51,
+  "versionName": "1.1.49",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=51",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=51",
+  "sha256": "c2ecbc1df9b516c9d8966d0116f822a84e48ab82e144b1b94e807fb69059d824",
+  "size": 4513646,
+  "notes": "Mimi AI 1.1.49: Đồng bộ lịch sử trò chuyện & ký ức lên đám mây cho gói Premium (gỡ cài lại hay đổi máy tự khôi phục); tự ẩn ngay mục Pin không hạn chế, Bong bóng linh vật & Cấp quyền cài bản mới khi đã cấp kèm hiệu ứng phát sáng lấp lánh nhẹ; mặc định Tiếng Việt khi mở Cài đặt Mimi AI và sửa lỗi kẹt gõ mật khẩu Google trong WebView.",
   "releasedAt": "2026-12-21",
-  "changelog": "Mimi AI 1.1.48: Khi mua gói Premium, khách chỉ cần nhập Email, đã bỏ ô Số điện thoại; mã khôi phục được gửi về Email. Khi đổi máy, mục khôi phục có thêm \"Quên mã? Gửi lại mã về Email\": nhập Email đã dùng khi mua, hệ thống tự gửi lại mã khôi phục về Email đó."
+  "changelog": "Mimi AI 1.1.49: Đồng bộ lịch sử trò chuyện & ký ức lên đám mây cho gói Premium (gỡ cài lại hay đổi máy tự khôi phục); tự ẩn ngay mục Pin không hạn chế, Bong bóng linh vật & Cấp quyền cài bản mới khi đã cấp kèm hiệu ứng phát sáng lấp lánh nhẹ; mặc định Tiếng Việt khi mở Cài đặt Mimi AI và sửa lỗi kẹt gõ mật khẩu Google trong WebView."
 }
