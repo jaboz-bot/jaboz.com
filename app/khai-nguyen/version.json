@@ -1,9 +1,11 @@
 {
-  "assetVersion": 2,
-  "assetSha256": "6e429fb8ea3164e7e5322b62415a007beb97f2f4603a40c9dcec4833faf847bf",
+  "assetVersion": 3,
+  "assetSha256": "f99ecbe4c8e1902853866c34c0dc836e70fe8383278e67d5a30515d203309a92",
   "bundleUrl": "https://jaboz.com/app/khai-nguyen/game-latest.html",
   "apkVersionCode": 2,
   "apkVersionName": "0.1.1",
   "apkUrl": "https://jaboz.com/app/Khai-Nguyen-0.1.1.apk",
-  "apkSha256": "975e197a672d784f11347ceb7891eb93a1c9ed30b446624569d6e6e01476b979"
+  "apkSha256": "975e197a672d784f11347ceb7891eb93a1c9ed30b446624569d6e6e01476b979",
+  "changelog": "Nâng cấp bộ 10 nhân vật 2.5D cổ Việt (5 Nam - 5 Nữ), làm mới bản đồ Làng Khai Nguyên vẽ tay (lửa trại, cây đa, lũy tre, bụi hoa, khóm lúa), thêm nút Cài đặt và tự động kiểm tra cập nhật.",
+  "updatedAt": "2026-12-21T05:45:04.230Z"
 }
