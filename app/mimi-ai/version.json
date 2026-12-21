@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "1.1.46",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=48",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=48",
-  "sha256": "5b3b13be8388ce132eab98ca5448b7c967b9d4157e000948eef395f856f9c6cb",
+  "versionCode": 49,
+  "versionName": "1.1.47",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=49",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=49",
+  "sha256": "66299c7e33db701b181628cb2b5cd5806b78051a7baf2704cb20f99c1c580fa3",
   "size": 4497170,
-  "notes": "Mimi AI 1.1.46: Bản Miễn phí điều chỉnh giới hạn xem lịch sử & ký ức còn 3 ngày / 100 tin gần nhất và 8 ký ức; trò chuyện vẫn không giới hạn, dữ liệu cũ không bị xóa và sẽ mở lại toàn bộ khi nâng cấp Premium. Thẻ Trí nhớ của Mimi ghi rõ \"Lưu lịch sử\" và báo nhẹ số tin/ký ức cũ đang được giữ an toàn.",
+  "notes": "Mimi AI 1.1.47: Khi mua gói Premium, khách bắt buộc nhập cả Email và Số điện thoại để nhận mã khôi phục và để hỗ trợ tìm lại gói khi đổi điện thoại. \"Mã bản quyền\" được đổi tên thành \"Mã khôi phục\"; màn hình QR và thanh toán thành công ghi rõ Premium tự động kích hoạt ngay trên máy sau khi chuyển khoản, không cần nhập mã. Ô nhập mã khôi phục được thu gọn sau dòng \"Đổi điện thoại khác? Khôi phục gói Premium\" và ẩn khi máy đã là Premium.",
   "releasedAt": "2026-12-21",
-  "changelog": "Mimi AI 1.1.46: Bản Miễn phí điều chỉnh giới hạn xem lịch sử & ký ức còn 3 ngày / 100 tin gần nhất và 8 ký ức; trò chuyện vẫn không giới hạn, dữ liệu cũ không bị xóa và sẽ mở lại toàn bộ khi nâng cấp Premium. Thẻ Trí nhớ của Mimi ghi rõ \"Lưu lịch sử\" và báo nhẹ số tin/ký ức cũ đang được giữ an toàn."
+  "changelog": "Mimi AI 1.1.47: Khi mua gói Premium, khách bắt buộc nhập cả Email và Số điện thoại để nhận mã khôi phục và để hỗ trợ tìm lại gói khi đổi điện thoại. \"Mã bản quyền\" được đổi tên thành \"Mã khôi phục\"; màn hình QR và thanh toán thành công ghi rõ Premium tự động kích hoạt ngay trên máy sau khi chuyển khoản, không cần nhập mã. Ô nhập mã khôi phục được thu gọn sau dòng \"Đổi điện thoại khác? Khôi phục gói Premium\" và ẩn khi máy đã là Premium."
 }
