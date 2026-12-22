@@ -1,11 +1,11 @@
 {
-  "versionCode": 74,
-  "versionName": "1.1.72",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=74",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=74",
-  "sha256": "addfa7db7ae1c28ab10d39b95c0d3dd38155928f8af3613bd1f5196f62ba7584",
+  "versionCode": 75,
+  "versionName": "1.1.73",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=75",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=75",
+  "sha256": "b9d1a1e91befaa91d3ffdbdddf1b1c706f889270e15004a6b526816223f43dc2",
   "size": 4721814,
-  "notes": "Mimi AI 1.1.72: thay âm thanh hoa mắt/chóng mặt bằng file mới của chủ nhân (trước đó bị nhầm thành tiếng ngáy); âm lượng hiệu ứng mặc định 20%; gắn nhãn Thử nghiệm cho Tự động gọi chủ nhân và làm câu gọi chủ nhân tự nhiên hơn; khôi phục gọi \"Mimi ơi\" để đánh thức Mimi bằng giọng nói khi đang rảnh hoặc đang ngủ; sửa bộ đếm 90 giây im lặng: Mimi thường chào tạm biệt thành tiếng rồi mới ngủ, đôi khi tự ngủ yên lặng.",
+  "notes": "Mimi AI 1.1.73: gỡ bỏ hoàn toàn chế độ nghe chờ \"Mimi ơi\" khi Mimi đang nghỉ/ngủ (micro tắt hẳn, không còn chấm xanh micro hay tự bắt tiếng ồn); gỡ bỏ hoàn toàn \"Tự động gọi chủ nhân\" cùng nút \"Gọi thử ngay\" và \"Khung giờ cho phép gọi\"; sửa lỗi khung chat hiện chữ nhiễu và câu tiếng Anh báo mã kích hoạt của máy chủ. Giữ nguyên linh vật nổi, 5 âm thanh hiệu ứng, âm lượng hiệu ứng mặc định 20% và tự chào/tự ngủ sau 90 giây.",
   "releasedAt": "2026-12-23",
-  "changelog": "Mimi AI 1.1.72: thay âm thanh hoa mắt/chóng mặt bằng file mới của chủ nhân (trước đó bị nhầm thành tiếng ngáy); âm lượng hiệu ứng mặc định 20%; gắn nhãn Thử nghiệm cho Tự động gọi chủ nhân và làm câu gọi chủ nhân tự nhiên hơn; khôi phục gọi \"Mimi ơi\" để đánh thức Mimi bằng giọng nói khi đang rảnh hoặc đang ngủ; sửa bộ đếm 90 giây im lặng: Mimi thường chào tạm biệt thành tiếng rồi mới ngủ, đôi khi tự ngủ yên lặng."
+  "changelog": "Mimi AI 1.1.73: gỡ bỏ hoàn toàn chế độ nghe chờ \"Mimi ơi\" khi Mimi đang nghỉ/ngủ (micro tắt hẳn, không còn chấm xanh micro hay tự bắt tiếng ồn); gỡ bỏ hoàn toàn \"Tự động gọi chủ nhân\" cùng nút \"Gọi thử ngay\" và \"Khung giờ cho phép gọi\"; sửa lỗi khung chat hiện chữ nhiễu và câu tiếng Anh báo mã kích hoạt của máy chủ. Giữ nguyên linh vật nổi, 5 âm thanh hiệu ứng, âm lượng hiệu ứng mặc định 20% và tự chào/tự ngủ sau 90 giây."
 }
