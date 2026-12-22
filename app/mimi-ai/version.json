@@ -1,11 +1,11 @@
 {
-  "versionCode": 71,
-  "versionName": "1.1.69",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=71",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=71",
-  "sha256": "0ff64b965f5d9ae012943870a77ab430f886c7a922c26a02839cfa4ecafe454e",
+  "versionCode": 72,
+  "versionName": "1.1.70",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=72",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=72",
+  "sha256": "fadfe5924d8b912380290a741c02750719157f3bc2f919ac41453369085e7639",
   "size": 4828470,
-  "notes": "Mimi AI 1.1.69: Dùng thử 3 ngày; 5 âm thanh hành vi mới của Mimi chỉ phát 1 lần không lặp, âm lượng hiệu ứng mặc định 50% kèm thanh chỉnh; khẩu hình miệng đồng bộ 5 nguyên âm và miệng nói gọn xinh; linh vật 2.5D nhẹ trên nét vẽ gốc, tai nghe đổi bên mượt khi xoay đầu; Tự động gọi chủ nhân kèm Khung giờ cho phép gọi (08:00 – 22:00) và nút Gọi thử ngay; luồng đăng nhập & kích hoạt liền mạch, tự cấu hình giọng nói Mimi.",
+  "notes": "Mimi AI 1.1.70: sửa lỗi miệng linh vật tách làm 2 khi nói (chỉ còn đúng 1 miệng, lưỡi nằm gọn trong miệng); tai nghe hai bên có độ phồng đệm 3D tự nhiên; Tự động gọi chủ nhân / Gọi thử ngay: Mimi thật sự tự chủ động mở lời hỏi thăm (không còn hiểu nhầm là chủ nhân gọi), và sau khi Mimi nói xong micro tự mở để chủ nhân trả lời ngay.",
   "releasedAt": "2026-12-23",
-  "changelog": "Mimi AI 1.1.69: Dùng thử 3 ngày; 5 âm thanh hành vi mới của Mimi chỉ phát 1 lần không lặp, âm lượng hiệu ứng mặc định 50% kèm thanh chỉnh; khẩu hình miệng đồng bộ 5 nguyên âm và miệng nói gọn xinh; linh vật 2.5D nhẹ trên nét vẽ gốc, tai nghe đổi bên mượt khi xoay đầu; Tự động gọi chủ nhân kèm Khung giờ cho phép gọi (08:00 – 22:00) và nút Gọi thử ngay; luồng đăng nhập & kích hoạt liền mạch, tự cấu hình giọng nói Mimi."
+  "changelog": "Mimi AI 1.1.70: sửa lỗi miệng linh vật tách làm 2 khi nói (chỉ còn đúng 1 miệng, lưỡi nằm gọn trong miệng); tai nghe hai bên có độ phồng đệm 3D tự nhiên; Tự động gọi chủ nhân / Gọi thử ngay: Mimi thật sự tự chủ động mở lời hỏi thăm (không còn hiểu nhầm là chủ nhân gọi), và sau khi Mimi nói xong micro tự mở để chủ nhân trả lời ngay."
 }
