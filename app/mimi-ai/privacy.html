@@ -115,9 +115,9 @@
       <h1>Chính sách bảo mật – Mimi AI</h1>
       <p class="meta">
         Ứng dụng: <strong>Mimi AI</strong> (<code>com.jaboz.mimi</code>)<br />
-        Nhà phát triển: <strong>Hoàng Trường Giang / Jaboz</strong><br />
-        Email liên hệ: <a class="link" href="mailto:hoangtruonggiang0790@gmail.com">hoangtruonggiang0790@gmail.com</a><br />
-        Cập nhật lần cuối: 21/12/2026
+        Nhà phát triển: <strong>Jaboz</strong><br />
+        Email liên hệ: <a class="link" href="mailto:jaboz.bot@gmail.com">jaboz.bot@gmail.com</a><br />
+        Cập nhật lần cuối: 23/12/2026
       </p>
     </section>
 
@@ -126,12 +126,20 @@
       thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu của bạn khi sử dụng trợ lý giọng nói trên Android.
     </p>
 
-    <h2>1. Các quyền thiết bị và mục đích sử dụng</h2>
+    <h2>1. Nguyên tắc xin quyền tối thiểu &amp; các quyền thiết bị</h2>
+    <p>
+      <strong>Nguyên tắc xin quyền tối thiểu:</strong> Khi bạn mở ứng dụng lần đầu, Mimi AI chỉ xin hai quyền cơ bản là
+      <strong>Micro</strong> và <strong>Thông báo</strong>. Tất cả các quyền nâng cao khác (Camera, Vị trí, Hiển thị trên ứng dụng khác, Chia sẻ màn hình)
+      hoàn toàn tùy chọn và chỉ được hỏi đúng thời điểm bạn chủ động sử dụng tính năng tương ứng.
+    </p>
     <ul>
       <li><strong>Micro (<code>RECORD_AUDIO</code>):</strong> Chỉ dùng khi bạn chủ động nói chuyện với Mimi AI để ghi nhận giọng nói, xử lý hội thoại và trả lời bằng giọng nói. Âm thanh không được bán hoặc chia sẻ cho mục đích quảng cáo.</li>
-      <li><strong>Camera (<code>CAMERA</code>):</strong> Chỉ kích hoạt khi bạn chủ động bật tính năng thị giác (Mimi nhìn thấy) hoặc quét mã QR. Ảnh chụp chỉ dùng để trả lời câu hỏi tại thời điểm bạn yêu cầu.</li>
-      <li><strong>Hiển thị trên ứng dụng khác (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Tùy chọn để hiển thị linh vật Mimi dạng bong bóng nổi trên màn hình. Bạn có thể tắt bất kỳ lúc nào trong Cài đặt.</li>
-      <li><strong>Thông báo &amp; quyền chạy nền:</strong> Giúp duy trì kết nối ổn định khi bạn đang trò chuyện hoặc đặt lời nhắc.</li>
+      <li><strong>Thông báo &amp; dịch vụ tiền cảnh (<code>POST_NOTIFICATIONS</code>):</strong> Giúp duy trì kết nối hội thoại ổn định, hiển thị trạng thái hoạt động rõ ràng và nhắc nhở khi bạn yêu cầu.</li>
+      <li><strong>Camera (<code>CAMERA</code> — tùy chọn):</strong> Chỉ kích hoạt khi bạn chủ động dùng tính năng thị giác (Mimi nhìn thấy) hoặc quét mã QR. Ảnh chụp chỉ dùng để trả lời câu hỏi tại thời điểm bạn yêu cầu.</li>
+      <li><strong>Vị trí (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code> — tùy chọn, chỉ khi đang dùng app):</strong> Chỉ truy cập khi ứng dụng hoặc cuộc trò chuyện đang mở trên tiền cảnh để trả lời câu hỏi về thời tiết địa phương và vị trí hiện tại. Mimi AI <strong>tuyệt đối không theo dõi vị trí chạy nền</strong> (không dùng quyền <code>ACCESS_BACKGROUND_LOCATION</code>) và không lưu lịch sử di chuyển của bạn.</li>
+      <li><strong>Chia sẻ màn hình (<code>MediaProjection</code> — tùy chọn):</strong> Chỉ kích hoạt khi bạn chủ động nhờ Mimi xem màn hình và bấm đồng ý trực tiếp trên hộp thoại xác nhận hệ thống của Android. Ứng dụng không bao giờ tự ý ghi hình hay chụp màn hình ở chế độ nền.</li>
+      <li><strong>Hiển thị trên ứng dụng khác (<code>SYSTEM_ALERT_WINDOW</code> — tùy chọn):</strong> Cho phép hiển thị linh vật Mimi dạng bong bóng nổi trên màn hình. Bạn có thể bật hoặc tắt bất kỳ lúc nào trong Cài đặt.</li>
+      <li><strong>Cảm biến thiết bị (ánh sáng môi trường, chuyển động/gia tốc, trạng thái pin):</strong> Được xử lý <strong>100% cục bộ trên điện thoại</strong> để tạo biểu cảm và phản ứng linh vật tự nhiên (có cơ chế "quen dần" lưu cục bộ). Dữ liệu cảm biến thô không bao giờ được tải lên máy chủ hay chia sẻ với bên thứ ba.</li>
     </ul>
 
     <h2>2. Lưu trữ lịch sử trò chuyện &amp; trí nhớ</h2>
@@ -150,7 +158,7 @@
 
     <h2>4. Chia sẻ dữ liệu với bên thứ ba</h2>
     <p>
-      Mimi AI không bán dữ liệu cá nhân của bạn cho bất kỳ bên thứ ba nào. Dữ liệu giọng nói hoặc văn bản bạn gửi
+      Mimi AI không bán dữ liệu cá nhân của bạn cho bất kỳ bên thứ ba nào. Dữ liệu giọng nói, văn bản hoặc hình ảnh bạn chủ động gửi
       chỉ được chuyển qua kết nối mã hóa đến máy chủ xử lý hội thoại AI để tạo câu trả lời cho bạn.
     </p>
 
@@ -160,19 +168,25 @@
       <ul style="margin-bottom:0;">
         <li><strong>Tự xóa ngay trong ứng dụng:</strong> Mở Mimi AI → <em>Của tôi → Xóa dữ liệu &amp; lịch sử trò chuyện → Xóa ngay</em>. Toàn bộ lịch sử trò chuyện, ghi nhớ của Mimi trên máy <strong>và bản sao lưu đám mây (nếu có)</strong> sẽ được xóa ngay lập tức và tự động, bạn không cần gửi yêu cầu qua email.</li>
         <li><strong>Xóa qua Cài đặt Android:</strong> Bạn cũng có thể xóa dữ liệu trên máy bằng cách vào <em>Cài đặt → Ứng dụng → Mimi AI → Bộ nhớ → Xóa dữ liệu</em> hoặc gỡ cài đặt ứng dụng.</li>
+        <li><strong>Hỗ trợ &amp; câu hỏi về quyền riêng tư:</strong> Liên hệ <a class="link" href="mailto:jaboz.bot@gmail.com">jaboz.bot@gmail.com</a>.</li>
       </ul>
     </div>
 
     <section class="en">
       <h1>Privacy Policy – Mimi AI (English Summary)</h1>
       <p class="meta">
-        App: <strong>Mimi AI</strong> (<code>com.jaboz.mimi</code>) · Developer: <strong>Hoang Truong Giang / Jaboz</strong> · Contact: <a class="link" href="mailto:hoangtruonggiang0790@gmail.com">hoangtruonggiang0790@gmail.com</a>
+        App: <strong>Mimi AI</strong> (<code>com.jaboz.mimi</code>) · Developer: <strong>Jaboz</strong> · Contact: <a class="link" href="mailto:jaboz.bot@gmail.com">jaboz.bot@gmail.com</a> · Last updated: 23/12/2026
       </p>
       <ul>
-        <li><strong>Permissions:</strong> Microphone (<code>RECORD_AUDIO</code>) is used strictly for voice assistant conversations; Camera (<code>CAMERA</code>) is used only when the user enables vision or QR scanning; Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>) is optional for the floating Mimi mascot.</li>
+        <li><strong>Minimal First-Launch Permissions:</strong> On first launch, Mimi AI requests only <strong>Microphone</strong> and <strong>Notifications</strong>. Optional permissions (Camera, Location, Display over other apps, Screen Capture) are requested just-in-time only when you actively use those features.</li>
+        <li><strong>Microphone &amp; Camera:</strong> Microphone (<code>RECORD_AUDIO</code>) is used strictly for voice assistant conversations; Camera (<code>CAMERA</code>) is optional and used only when you explicitly enable vision or QR scanning.</li>
+        <li><strong>Location (Foreground-Only, Optional):</strong> Approximate/precise location (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>) is optional and accessed strictly in the foreground during active app use/conversations for local weather and location queries. Mimi AI <strong>never tracks background location</strong> (no <code>ACCESS_BACKGROUND_LOCATION</code>) and does not store location history.</li>
+        <li><strong>Screen Capture (<code>MediaProjection</code>, Optional):</strong> Triggered only when you explicitly ask Mimi to view your screen and tap Allow on Android's system confirmation dialog. Mimi AI never records or captures your screen in the background.</li>
+        <li><strong>Device Sensors (Light, Motion, Battery):</strong> Processed strictly <strong>on-device</strong> for natural mascot expressions and habituation. Raw sensor telemetry is never transmitted or shared.</li>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>, Optional):</strong> Optional permission for the floating Mimi mascot, which can be toggled off anytime in Settings.</li>
         <li><strong>Data Storage:</strong> Chat history and personal memories are stored locally on your device in SQLite. Optional encrypted cloud backup is available for Mimi Premium users to restore data across reinstalls or new devices.</li>
         <li><strong>Payments:</strong> All subscriptions on Google Play are processed exclusively via <strong>Google Play Billing</strong>. We never collect or store credit card or payment credentials. Subscriptions can be managed or canceled anytime in Google Play.</li>
-        <li><strong>Data Deletion:</strong> You can delete both your on-device data and your cloud backup yourself, directly and immediately, inside the app: open Mimi AI → <em>Me (Của tôi) → Delete data &amp; chat history (Xóa dữ liệu &amp; lịch sử trò chuyện) → Delete now (Xóa ngay)</em>. This permanently removes all chat history, Mimi memories stored on the device and any cloud backup. You can also clear the app storage or uninstall the app via Android Settings.</li>
+        <li><strong>Data Deletion:</strong> You can delete both your on-device data and your cloud backup yourself, directly and immediately, inside the app: open Mimi AI → <em>Me (Của tôi) → Delete data &amp; chat history (Xóa dữ liệu &amp; lịch sử trò chuyện) → Delete now (Xóa ngay)</em>. This permanently removes all chat history, Mimi memories stored on the device and any cloud backup. You can also clear the app storage or uninstall the app via Android Settings, or contact <a class="link" href="mailto:jaboz.bot@gmail.com">jaboz.bot@gmail.com</a>.</li>
       </ul>
     </section>
 

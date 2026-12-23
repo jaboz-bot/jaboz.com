@@ -1,11 +1,11 @@
 {
-  "versionCode": 86,
-  "versionName": "1.1.84",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=86",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=86",
-  "sha256": "2fa988bcb697968c73f60aa710c4adceb2b764ab6150973a69fbddf7967d6139",
-  "size": 4755022,
-  "notes": "Trò chuyện tự nhiên theo nhịp hằng ngày (không hỏi \"dạo này\" khi nói chuyện dưới 3 ngày); ép thuần Việt 100% không pha chữ Trung/Anh khi mặc định tiếng Việt; tối giản quyền lúc mới cài còn đúng Micro và Thông báo, các quyền Camera, Vị trí, Chia sẻ màn hình và Linh vật nổi tự hỏi đúng lúc dùng.",
-  "releasedAt": "2026-12-23T17:20:24+09:00",
-  "changelog": "Trò chuyện tự nhiên theo nhịp hằng ngày (không hỏi \"dạo này\" khi nói chuyện dưới 3 ngày); ép thuần Việt 100% không pha chữ Trung/Anh khi mặc định tiếng Việt; tối giản quyền lúc mới cài còn đúng Micro và Thông báo, các quyền Camera, Vị trí, Chia sẻ màn hình và Linh vật nổi tự hỏi đúng lúc dùng."
+  "versionCode": 87,
+  "versionName": "1.1.85",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=87",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=87",
+  "sha256": "78f40b0f554e9e1a19b73179fb37c537fef38b67329ab3fbc99e2fb12c53e5b7",
+  "size": 4755026,
+  "notes": "Bắt nhịp hội thoại nhanh hơn rõ rệt (rút ngưỡng chốt câu còn 1,0 giây, giữ kênh âm thanh 60 giây); tự hủy lượt trả lời cũ khi bạn nói bồi thêm để chống trả lời 2 câu nối tiếp; hiển thị ngay trạng thái \"Đang suy nghĩ...\" khi chốt câu; bổ sung cảm biến tự nhiên có cơ chế \"quen dần\" xử lý hoàn toàn cục bộ trên máy.",
+  "releasedAt": "2026-12-23T17:35:20+09:00",
+  "changelog": "Bắt nhịp hội thoại nhanh hơn rõ rệt (rút ngưỡng chốt câu còn 1,0 giây, giữ kênh âm thanh 60 giây); tự hủy lượt trả lời cũ khi bạn nói bồi thêm để chống trả lời 2 câu nối tiếp; hiển thị ngay trạng thái \"Đang suy nghĩ...\" khi chốt câu; bổ sung cảm biến tự nhiên có cơ chế \"quen dần\" xử lý hoàn toàn cục bộ trên máy."
 }
