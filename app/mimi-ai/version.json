@@ -1,11 +1,11 @@
 {
-  "versionCode": 76,
-  "versionName": "1.1.74",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=76",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=76",
-  "sha256": "d325b84074d0b4824857a795a73517470ca3da38e03749e57b3aa6ab57e246af",
-  "size": 4721846,
-  "notes": "Sửa lỗi không bắt micro từ tai nghe Bluetooth (hỗ trợ BLE Headset & Bluetooth SCO), tự chuyển mượt khi cắm/rút tai nghe và tối ưu ổn định âm thanh.",
+  "versionCode": 77,
+  "versionName": "1.1.75",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=77",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=77",
+  "sha256": "a6aa493620ee6c408f433dec8a4c129b11120781bfed5088c30b54f329001766",
+  "size": 4738230,
+  "notes": "Vá dứt điểm xung đột cuộc gọi/VoIP (Messenger, KakaoTalk) và micro Bluetooth; thêm Kho nhạc Việt tự cập nhật trend mới nhất ngay trong Mimi cùng phát thẳng đúng bài trên YouTube.",
   "releasedAt": "2026-12-23",
-  "changelog": "Sửa lỗi không bắt micro từ tai nghe Bluetooth (hỗ trợ BLE Headset & Bluetooth SCO), tự chuyển mượt khi cắm/rút tai nghe và tối ưu ổn định âm thanh."
+  "changelog": "Vá dứt điểm xung đột cuộc gọi/VoIP (Messenger, KakaoTalk) và micro Bluetooth; thêm Kho nhạc Việt tự cập nhật trend mới nhất ngay trong Mimi cùng phát thẳng đúng bài trên YouTube."
 }
