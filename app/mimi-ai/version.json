@@ -1,11 +1,11 @@
 {
-  "versionCode": 83,
-  "versionName": "1.1.81",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=83",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=83",
-  "sha256": "9993eb4e890d3af86a9601dabe59c2ee8532bf2d2d484ea1cc22177913ad8a2a",
-  "size": 4738230,
-  "notes": "Bản Google Play tự đồng bộ gói dùng thử 3 ngày từ máy chủ Mimi khi mở app (kể cả sau khi cập nhật hoặc cài lại): tự khôi phục dùng thử còn hạn, giữ cờ đã dùng thử nếu đã hết để không bắt bấm lại 'Dùng thử 3 ngày'; nạp lại dùng thử đã lưu trên máy khi khởi động lại; gói Premium Google Play không bao giờ bị hạ cấp.",
-  "releasedAt": "2026-12-23T14:44:19+09:00",
-  "changelog": "Bản Google Play tự đồng bộ gói dùng thử 3 ngày từ máy chủ Mimi khi mở app (kể cả sau khi cập nhật hoặc cài lại): tự khôi phục dùng thử còn hạn, giữ cờ đã dùng thử nếu đã hết để không bắt bấm lại 'Dùng thử 3 ngày'; nạp lại dùng thử đã lưu trên máy khi khởi động lại; gói Premium Google Play không bao giờ bị hạ cấp."
+  "versionCode": 84,
+  "versionName": "1.1.82",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=84",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=84",
+  "sha256": "1a71015d917e6f499595ff4b8f0fa671e349742fe16bfda716afa6857c167a85",
+  "size": 4738490,
+  "notes": "Chuyển mượt hội thoại trong app ra linh vật nổi khi nhấn Home; vuốt tắt ứng dụng ngầm vẫn giữ linh vật nổi (kéo linh vật xuống để tắt hoàn toàn); sửa triệt để lỗi Mimi tự nói thời tiết khi mở app/đang chờ; hỗ trợ kích hoạt chia sẻ màn hình tự động bằng giọng nói khi bảo Mimi xem màn hình điện thoại.",
+  "releasedAt": "2026-12-23T15:30:25+09:00",
+  "changelog": "Chuyển mượt hội thoại trong app ra linh vật nổi khi nhấn Home; vuốt tắt ứng dụng ngầm vẫn giữ linh vật nổi (kéo linh vật xuống để tắt hoàn toàn); sửa triệt để lỗi Mimi tự nói thời tiết khi mở app/đang chờ; hỗ trợ kích hoạt chia sẻ màn hình tự động bằng giọng nói khi bảo Mimi xem màn hình điện thoại."
 }
