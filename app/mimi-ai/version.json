@@ -1,11 +1,11 @@
 {
-  "versionCode": 88,
-  "versionName": "1.1.86",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=88",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=88",
-  "sha256": "14ad7bbc708d7ebd0343b4c5044b7b02156fb82510ac3d1bae1b2439f5b4859f",
-  "size": 4771410,
-  "notes": "Thu gọn giao diện trang chủ (tab Mimi) thành 3 thẻ tóm tắt 1 dòng (Huấn luyện & Xưng hô, Trí nhớ, Kết bạn QR) mở hộp thoại cuộn đầy đủ và ẩn ký ức riêng tư ngoài màn hình chính; thêm nút đổi nhanh ngôn ngữ 1 chạm trên màn hình Trò chuyện kèm chế độ Gia sư ngoại ngữ tự nhiên (giữ 100% thuần Việt cho Tiếng Việt); cập nhật hiển thị gói Mimi Premium (79.000 đ/tháng · 599.000 đ/năm, tiết kiệm 37%) chuẩn Google Play Offer.",
-  "releasedAt": "2026-12-23T18:31:19+09:00",
-  "changelog": "Thu gọn giao diện trang chủ (tab Mimi) thành 3 thẻ tóm tắt 1 dòng (Huấn luyện & Xưng hô, Trí nhớ, Kết bạn QR) mở hộp thoại cuộn đầy đủ và ẩn ký ức riêng tư ngoài màn hình chính; thêm nút đổi nhanh ngôn ngữ 1 chạm trên màn hình Trò chuyện kèm chế độ Gia sư ngoại ngữ tự nhiên (giữ 100% thuần Việt cho Tiếng Việt); cập nhật hiển thị gói Mimi Premium (79.000 đ/tháng · 599.000 đ/năm, tiết kiệm 37%) chuẩn Google Play Offer."
+  "versionCode": 89,
+  "versionName": "1.1.87",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=89",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=89",
+  "sha256": "bde2c196ecaf871879f11d755830a3cf37f64c96fde38a551b934d5104869a85",
+  "size": 4771630,
+  "notes": "Ngôn ngữ tự thích nghi 1:1 (mặc định Tự động, tự học thói quen ngôn ngữ cục bộ trên máy, gỡ nút ngôn ngữ khỏi thanh đầu Trò chuyện); chuyển Huấn luyện & Xưng hô, Trí nhớ của Mimi, Kết bạn Mimi và Kho nhạc Việt thành màn hình con toàn màn hình chuẩn edge-to-edge có nút quay lại và tránh đè thanh điều hướng; hỗ trợ gọi Mimi bằng nút tai nghe Bluetooth / Trợ lý mặc định Android (0 chiếm mic lúc rảnh); sửa triệt để lỗi Mimi tỉnh giấc hoặc ngáp/ngáy lặp lại khi kéo linh vật lúc đang ngủ, khóa/mở màn hình, và tắt sạch 100% âm thanh SFX khi đóng app.",
+  "releasedAt": "2026-12-23T19:00:00+09:00",
+  "changelog": "Ngôn ngữ tự thích nghi 1:1 (mặc định Tự động, tự học thói quen ngôn ngữ cục bộ trên máy, gỡ nút ngôn ngữ khỏi thanh đầu Trò chuyện); chuyển Huấn luyện & Xưng hô, Trí nhớ của Mimi, Kết bạn Mimi và Kho nhạc Việt thành màn hình con toàn màn hình chuẩn edge-to-edge có nút quay lại và tránh đè thanh điều hướng; hỗ trợ gọi Mimi bằng nút tai nghe Bluetooth / Trợ lý mặc định Android (0 chiếm mic lúc rảnh); sửa triệt để lỗi Mimi tỉnh giấc hoặc ngáp/ngáy lặp lại khi kéo linh vật lúc đang ngủ, khóa/mở màn hình, và tắt sạch 100% âm thanh SFX khi đóng app."
 }
