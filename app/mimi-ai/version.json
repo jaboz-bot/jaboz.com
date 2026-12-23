@@ -1,11 +1,11 @@
 {
-  "versionCode": 97,
-  "versionName": "1.1.95",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=97",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=97",
-  "sha256": "c54750ffaab64696ec8d1958b39aa04fc9786cf490de6152a045240c1392231b",
-  "size": 4859890,
-  "notes": "Bỏ thanh Dán nhanh từ bộ nhớ tạm ở tab Đọc và khóa chặt chế độ đọc nguyên văn không hỏi lại; thiết kế mới thanh nhập Chat dạng viên thuốc (+, Hỏi Mimi AI, micro, nút gọi điện thoại 📞 thay trái tim) kèm chế độ soạn văn bản bằng giọng nói liên tục 3 viên thuốc ([■] [M:SS ||||] [↑]) không tự gửi; đưa tin nhắn dài trong Chat qua cầu MCP Voice Bridge để xóa bỏ hoàn toàn lỗi giới hạn 16 ký tự.",
-  "releasedAt": "2026-12-24T07:24:59+09:00",
-  "changelog": "Bỏ thanh Dán nhanh từ bộ nhớ tạm ở tab Đọc và khóa chặt chế độ đọc nguyên văn không hỏi lại; thiết kế mới thanh nhập Chat dạng viên thuốc (+, Hỏi Mimi AI, micro, nút gọi điện thoại 📞 thay trái tim) kèm chế độ soạn văn bản bằng giọng nói liên tục 3 viên thuốc ([■] [M:SS ||||] [↑]) không tự gửi; đưa tin nhắn dài trong Chat qua cầu MCP Voice Bridge để xóa bỏ hoàn toàn lỗi giới hạn 16 ký tự."
+  "versionCode": 98,
+  "versionName": "1.1.96",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=98",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=98",
+  "sha256": "ce18b426acbed6b464d8f0de826cd6a051e7c3c8de909b5de28cf01660eeea27",
+  "size": 4859898,
+  "notes": "Đồng bộ linh vật với giọng nói: khi Mimi đang nghe, đang nói, đang đọc (tab Đọc) hoặc đang gọi điện thoại 📞 thì linh vật luôn thức và hoạt động theo; linh vật chỉ tự ngủ sau khi đủ 90 giây chờ không có hoạt động nào; khi linh vật ngủ thì hội thoại giọng nói được dừng hẳn. Áp dụng đồng nhất cho cả linh vật trong app và linh vật nổi.",
+  "releasedAt": "2026-12-24T08:06:03+09:00",
+  "changelog": "Đồng bộ linh vật với giọng nói: khi Mimi đang nghe, đang nói, đang đọc (tab Đọc) hoặc đang gọi điện thoại 📞 thì linh vật luôn thức và hoạt động theo; linh vật chỉ tự ngủ sau khi đủ 90 giây chờ không có hoạt động nào; khi linh vật ngủ thì hội thoại giọng nói được dừng hẳn. Áp dụng đồng nhất cho cả linh vật trong app và linh vật nổi."
 }
