@@ -1,11 +1,16 @@
 {
-  "versionCode": 92,
-  "versionName": "1.1.90",
+  "versionCode": 93,
+  "versionName": "1.1.91",
   "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=92",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=92",
-  "sha256": "8ee9f219be92e4ce132ad63bb4b946bb641dbadb7690ca9f74ce94462f4da90a",
-  "size": 4843470,
-  "notes": "Đổi 4 tab dưới cùng gọn gàng thành Mimi · Chat · Đọc · Cài đặt và đưa Tính năng vào trang con toàn màn hình trong tab Mimi; thêm tab Đọc văn bản (Mimi Premium) đọc văn bản dài bằng giọng AI của Mimi (kèm tùy chọn giọng trên máy chỉnh tốc độ 0.75x–2.0x), tự lọc ký tự thừa, tự chia câu theo dấu chấm phẩy, thanh phát 3 nút gọn, chip Dán nhanh từ bộ nhớ tạm 1 chạm, xác nhận trước khi xóa và tự dọn văn bản cũ; khóa chặt hiệu ứng âm thanh linh vật chỉ phát khi linh vật Mimi đang thực sự hiển thị trên màn hình.",
-  "releasedAt": "2026-12-23T23:59:00+09:00",
-  "changelog": "Đổi 4 tab dưới cùng gọn gàng thành Mimi · Chat · Đọc · Cài đặt và đưa Tính năng vào trang con toàn màn hình trong tab Mimi; thêm tab Đọc văn bản (Mimi Premium) đọc văn bản dài bằng giọng AI của Mimi (kèm tùy chọn giọng trên máy chỉnh tốc độ 0.75x–2.0x), tự lọc ký tự thừa, tự chia câu theo dấu chấm phẩy, thanh phát 3 nút gọn, chip Dán nhanh từ bộ nhớ tạm 1 chạm, xác nhận trước khi xóa và tự dọn văn bản cũ; khóa chặt hiệu ứng âm thanh linh vật chỉ phát khi linh vật Mimi đang thực sự hiển thị trên màn hình."
+  "apkUrl": "https://github.com/jaboz-bot/mimi-ai/releases/download/v1.1.91/Mimi-AI-1.1.91.apk",
+  "sha256": "488214841a616c4ff58dd0d7b13d29b252f7a5163af1a25488e2bab6bffad05e",
+  "size": 4843506,
+  "notes": "Đọc văn bản dài xuyên suốt bằng giọng AI Mimi qua MCP Voice Bridge, đồng bộ truyền tin Kết bạn Mimi 2 chiều, thanh Chat thống nhất kiểu ChatGPT/Gemini kèm nhập giọng nói tương thích tai nghe Bluetooth và đọc to câu trả lời ảnh/tài liệu.",
+  "releasedAt": "2026-12-24T01:02:00+09:00",
+  "changelog": [
+    "Đọc văn bản dài bằng giọng AI Mimi không còn bị giới hạn từ đánh thức ngắn (MCP Voice Bridge).",
+    "Sửa truyền tin Kết bạn Mimi 2 chiều hoạt động ổn định trên máy chủ chính thức.",
+    "Thanh Chat thống nhất kiểu ChatGPT/Gemini: [📎] [Nhắn cho Mimi...] [🎤] [💗 hoặc ⬆], tương thích cả micro máy và tai nghe Bluetooth.",
+    "Gửi ảnh & tài liệu trong Chat vừa hiện văn bản vừa được Mimi đọc to bằng giọng Mimi, kèm nút Dừng giọng nói 1 chạm."
+  ]
 }
