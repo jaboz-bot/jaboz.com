@@ -1,11 +1,11 @@
 {
-  "versionCode": 90,
-  "versionName": "1.1.88",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=90",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=90",
-  "sha256": "0ed82bef160039d2072d5ccbb7304c6fc6ec79bb557239e0c648cc143ab6ab36",
-  "size": 4771630,
-  "notes": "Sửa lỗi Mimi đang ngủ bị tỉnh khi mở app rồi lại ngủ khi thoát app: dùng một trạng thái ngủ chung cho linh vật nổi và linh vật trong app, chỉ tỉnh khi chạm nhẹ vào Mimi, bắt đầu nói chuyện hoặc gửi tin nhắn; chuyển \"Đặt Mimi làm trợ lý mặc định (Tai nghe BT / Phím nguồn)\" và \"Định vị GPS\" vào mục Tính năng nâng cao (Mimi Premium / Dùng thử), bỏ dòng \"Quyền Camera\" riêng vì \"Camera · Mimi nhìn thấy\" đã tự xin quyền camera khi bật; mục \"Cài đặt kỹ thuật\" mở sẵn mặc định, vẫn giữ nút Ẩn/Hiện.",
-  "releasedAt": "2026-12-23T21:25:00+09:00",
-  "changelog": "Sửa lỗi Mimi đang ngủ bị tỉnh khi mở app rồi lại ngủ khi thoát app: dùng một trạng thái ngủ chung cho linh vật nổi và linh vật trong app, chỉ tỉnh khi chạm nhẹ vào Mimi, bắt đầu nói chuyện hoặc gửi tin nhắn; chuyển \"Đặt Mimi làm trợ lý mặc định (Tai nghe BT / Phím nguồn)\" và \"Định vị GPS\" vào mục Tính năng nâng cao (Mimi Premium / Dùng thử), bỏ dòng \"Quyền Camera\" riêng vì \"Camera · Mimi nhìn thấy\" đã tự xin quyền camera khi bật; mục \"Cài đặt kỹ thuật\" mở sẵn mặc định, vẫn giữ nút Ẩn/Hiện."
+  "versionCode": 91,
+  "versionName": "1.1.89",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=91",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=91",
+  "sha256": "8646f09eef091bd018c780d82d4844ebc02c214f90aabb1e76f053bb87762c4b",
+  "size": 4790246,
+  "notes": "Thêm nút đính kèm ảnh, chụp ảnh & tài liệu (.pdf, .docx, .txt, .csv, .json, .md) ngay trong khung chat để Mimi phân tích như ChatGPT/Gemini (thuộc Mimi Premium / Dùng thử); đưa thông báo nổi lên lớp trên cùng để hiện tức thì trong mọi màn hình con toàn màn hình; sửa triệt để lỗi linh vật nổi đứng hình trên Android 14–17 bằng cơ chế tự phục hồi khung hình & đồng bộ mở khóa màn hình; sửa độ tương phản nền tối khung Cam kết quyền riêng tư trong Kết bạn Mimi.",
+  "releasedAt": "2026-12-23T23:40:00+09:00",
+  "changelog": "Thêm nút đính kèm ảnh, chụp ảnh & tài liệu (.pdf, .docx, .txt, .csv, .json, .md) ngay trong khung chat để Mimi phân tích như ChatGPT/Gemini (thuộc Mimi Premium / Dùng thử); đưa thông báo nổi lên lớp trên cùng để hiện tức thì trong mọi màn hình con toàn màn hình; sửa triệt để lỗi linh vật nổi đứng hình trên Android 14–17 bằng cơ chế tự phục hồi khung hình & đồng bộ mở khóa màn hình; sửa độ tương phản nền tối khung Cam kết quyền riêng tư trong Kết bạn Mimi."
 }
