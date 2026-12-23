@@ -1,11 +1,11 @@
 {
-  "versionCode": 84,
-  "versionName": "1.1.82",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=84",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=84",
-  "sha256": "1a71015d917e6f499595ff4b8f0fa671e349742fe16bfda716afa6857c167a85",
-  "size": 4738490,
-  "notes": "Chuyển mượt hội thoại trong app ra linh vật nổi khi nhấn Home; vuốt tắt ứng dụng ngầm vẫn giữ linh vật nổi (kéo linh vật xuống để tắt hoàn toàn); sửa triệt để lỗi Mimi tự nói thời tiết khi mở app/đang chờ; hỗ trợ kích hoạt chia sẻ màn hình tự động bằng giọng nói khi bảo Mimi xem màn hình điện thoại.",
-  "releasedAt": "2026-12-23T15:30:25+09:00",
-  "changelog": "Chuyển mượt hội thoại trong app ra linh vật nổi khi nhấn Home; vuốt tắt ứng dụng ngầm vẫn giữ linh vật nổi (kéo linh vật xuống để tắt hoàn toàn); sửa triệt để lỗi Mimi tự nói thời tiết khi mở app/đang chờ; hỗ trợ kích hoạt chia sẻ màn hình tự động bằng giọng nói khi bảo Mimi xem màn hình điện thoại."
+  "versionCode": 85,
+  "versionName": "1.1.83",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=85",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=85",
+  "sha256": "ced717fe0d4b7c9d2112f9070c1fbe7f771a18ba78aac12fcae13777d8b8dce2",
+  "size": 4754998,
+  "notes": "Thêm chế độ định vị GPS/mạng khi mở ứng dụng (chuẩn Google Play) kèm công cụ self.location.get_current để Mimi đọc chính xác thành phố và thời tiết nơi bạn đang ở; tự bật hộp thoại xin quyền vị trí khi hỏi mà không ngắt hội thoại; thêm mục Định vị GPS trong ứng dụng.",
+  "releasedAt": "2026-12-23T16:21:19+09:00",
+  "changelog": "Thêm chế độ định vị GPS/mạng khi mở ứng dụng (chuẩn Google Play) kèm công cụ self.location.get_current để Mimi đọc chính xác thành phố và thời tiết nơi bạn đang ở; tự bật hộp thoại xin quyền vị trí khi hỏi mà không ngắt hội thoại; thêm mục Định vị GPS trong ứng dụng."
 }
