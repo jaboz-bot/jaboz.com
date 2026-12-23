@@ -1,11 +1,11 @@
 {
-  "versionCode": 78,
-  "versionName": "1.1.76",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=78",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=78",
-  "sha256": "e6cd705562852359ca3188314152de78e7f8e73d435437e57030a2c8dcfb1550",
+  "versionCode": 79,
+  "versionName": "1.1.77",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=79",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=79",
+  "sha256": "f2f99b102f30d810f803777fd9412b15b11efc801ad7efc2371429373c403742",
   "size": 4738230,
-  "notes": "Bản 1.1.76 (vc 78) giữ nguyên toàn bộ tính năng của 1.1.75: vá dứt điểm xung đột cuộc gọi/VoIP (Messenger, KakaoTalk) và micro Bluetooth; Kho nhạc Việt tự cập nhật trend mới nhất ngay trong Mimi cùng phát thẳng đúng bài trên YouTube.",
+  "notes": "Kho nhạc Việt & mở nhạc giọng nói thuộc Mimi Premium; sửa phát nhạc giọng nói mở thẳng YouTube có tiếng (chạy mượt cả linh vật nổi); hỏi nhạc trend đọc ngắn gọn Top 3; gia cố toàn bộ đường âm thanh Bluetooth/loa/cuộc gọi/VoIP/SFX.",
   "releasedAt": "2026-12-23",
   "changelog": "Bản 1.1.76 (vc 78) giữ nguyên toàn bộ tính năng của 1.1.75: vá dứt điểm xung đột cuộc gọi/VoIP (Messenger, KakaoTalk) và micro Bluetooth; Kho nhạc Việt tự cập nhật trend mới nhất ngay trong Mimi cùng phát thẳng đúng bài trên YouTube."
 }
