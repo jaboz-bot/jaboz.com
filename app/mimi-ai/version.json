@@ -1,11 +1,11 @@
 {
-  "versionCode": 91,
-  "versionName": "1.1.89",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=91",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=91",
-  "sha256": "8646f09eef091bd018c780d82d4844ebc02c214f90aabb1e76f053bb87762c4b",
-  "size": 4790246,
-  "notes": "Thêm nút đính kèm ảnh, chụp ảnh & tài liệu (.pdf, .docx, .txt, .csv, .json, .md) ngay trong khung chat để Mimi phân tích như ChatGPT/Gemini (thuộc Mimi Premium / Dùng thử); đưa thông báo nổi lên lớp trên cùng để hiện tức thì trong mọi màn hình con toàn màn hình; sửa triệt để lỗi linh vật nổi đứng hình trên Android 14–17 bằng cơ chế tự phục hồi khung hình & đồng bộ mở khóa màn hình; sửa độ tương phản nền tối khung Cam kết quyền riêng tư trong Kết bạn Mimi.",
-  "releasedAt": "2026-12-23T23:40:00+09:00",
-  "changelog": "Thêm nút đính kèm ảnh, chụp ảnh & tài liệu (.pdf, .docx, .txt, .csv, .json, .md) ngay trong khung chat để Mimi phân tích như ChatGPT/Gemini (thuộc Mimi Premium / Dùng thử); đưa thông báo nổi lên lớp trên cùng để hiện tức thì trong mọi màn hình con toàn màn hình; sửa triệt để lỗi linh vật nổi đứng hình trên Android 14–17 bằng cơ chế tự phục hồi khung hình & đồng bộ mở khóa màn hình; sửa độ tương phản nền tối khung Cam kết quyền riêng tư trong Kết bạn Mimi."
+  "versionCode": 92,
+  "versionName": "1.1.90",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=92",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=92",
+  "sha256": "8ee9f219be92e4ce132ad63bb4b946bb641dbadb7690ca9f74ce94462f4da90a",
+  "size": 4843470,
+  "notes": "Đổi 4 tab dưới cùng gọn gàng thành Mimi · Chat · Đọc · Cài đặt và đưa Tính năng vào trang con toàn màn hình trong tab Mimi; thêm tab Đọc văn bản (Mimi Premium) đọc văn bản dài bằng giọng AI của Mimi (kèm tùy chọn giọng trên máy chỉnh tốc độ 0.75x–2.0x), tự lọc ký tự thừa, tự chia câu theo dấu chấm phẩy, thanh phát 3 nút gọn, chip Dán nhanh từ bộ nhớ tạm 1 chạm, xác nhận trước khi xóa và tự dọn văn bản cũ; khóa chặt hiệu ứng âm thanh linh vật chỉ phát khi linh vật Mimi đang thực sự hiển thị trên màn hình.",
+  "releasedAt": "2026-12-23T23:59:00+09:00",
+  "changelog": "Đổi 4 tab dưới cùng gọn gàng thành Mimi · Chat · Đọc · Cài đặt và đưa Tính năng vào trang con toàn màn hình trong tab Mimi; thêm tab Đọc văn bản (Mimi Premium) đọc văn bản dài bằng giọng AI của Mimi (kèm tùy chọn giọng trên máy chỉnh tốc độ 0.75x–2.0x), tự lọc ký tự thừa, tự chia câu theo dấu chấm phẩy, thanh phát 3 nút gọn, chip Dán nhanh từ bộ nhớ tạm 1 chạm, xác nhận trước khi xóa và tự dọn văn bản cũ; khóa chặt hiệu ứng âm thanh linh vật chỉ phát khi linh vật Mimi đang thực sự hiển thị trên màn hình."
 }
