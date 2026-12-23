@@ -1,11 +1,11 @@
 {
-  "versionCode": 96,
-  "versionName": "1.1.94",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=96",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=96",
-  "sha256": "9c2035a3edcdd6d989bfac8fd121f10be21b3b29f20bb013ae0d7b3e21f7b0fb",
+  "versionCode": 97,
+  "versionName": "1.1.95",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=97",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=97",
+  "sha256": "c54750ffaab64696ec8d1958b39aa04fc9786cf490de6152a045240c1392231b",
   "size": 4859890,
-  "notes": "Bỏ hẳn nút Lưu và Chia sẻ âm thanh trong tab Đọc (gọn lại thành 3 nút Thêm link · Xóa · Cài đặt, bấm Thêm link mở thẳng ô dán URL); chống đọc lẫn tiếng Trung/Anh khi gặp số bằng bộ chuyển số, ngày giờ, phần trăm, phiên bản và tiền tệ sang chữ tiếng Việt thuần ở phần đọc ngầm kèm ràng buộc chỉ đọc 100% tiếng Việt; bỏ dòng ghi chú khi ghi âm trong khung Chat và hiện thẳng nội dung vừa nói vào ô nhập để gửi ngay.",
-  "releasedAt": "2026-12-24T07:00:41+09:00",
-  "changelog": "Bỏ hẳn nút Lưu và Chia sẻ âm thanh trong tab Đọc (gọn lại thành 3 nút Thêm link · Xóa · Cài đặt, bấm Thêm link mở thẳng ô dán URL); chống đọc lẫn tiếng Trung/Anh khi gặp số bằng bộ chuyển số, ngày giờ, phần trăm, phiên bản và tiền tệ sang chữ tiếng Việt thuần ở phần đọc ngầm kèm ràng buộc chỉ đọc 100% tiếng Việt; bỏ dòng ghi chú khi ghi âm trong khung Chat và hiện thẳng nội dung vừa nói vào ô nhập để gửi ngay."
+  "notes": "Bỏ thanh Dán nhanh từ bộ nhớ tạm ở tab Đọc và khóa chặt chế độ đọc nguyên văn không hỏi lại; thiết kế mới thanh nhập Chat dạng viên thuốc (+, Hỏi Mimi AI, micro, nút gọi điện thoại 📞 thay trái tim) kèm chế độ soạn văn bản bằng giọng nói liên tục 3 viên thuốc ([■] [M:SS ||||] [↑]) không tự gửi; đưa tin nhắn dài trong Chat qua cầu MCP Voice Bridge để xóa bỏ hoàn toàn lỗi giới hạn 16 ký tự.",
+  "releasedAt": "2026-12-24T07:24:59+09:00",
+  "changelog": "Bỏ thanh Dán nhanh từ bộ nhớ tạm ở tab Đọc và khóa chặt chế độ đọc nguyên văn không hỏi lại; thiết kế mới thanh nhập Chat dạng viên thuốc (+, Hỏi Mimi AI, micro, nút gọi điện thoại 📞 thay trái tim) kèm chế độ soạn văn bản bằng giọng nói liên tục 3 viên thuốc ([■] [M:SS ||||] [↑]) không tự gửi; đưa tin nhắn dài trong Chat qua cầu MCP Voice Bridge để xóa bỏ hoàn toàn lỗi giới hạn 16 ký tự."
 }
