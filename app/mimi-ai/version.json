@@ -1,11 +1,11 @@
 {
-  "versionCode": 94,
-  "versionName": "1.1.92",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=94",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=94",
-  "sha256": "6dec8bfaa7567a0871165512ed8afdf87dcbabf42bbd5c3671e5d81ee9db11ae",
-  "size": 4843506,
-  "notes": "Sắp xếp gọn 3 thẻ ngang hàng ngoài tab Mimi (Tính năng Premium, Hồ sơ Mimi gồm Huấn luyện/Trí nhớ/Kết bạn, và Cài đặt kỹ thuật); bỏ khung viền màu trong Tính năng Premium và thêm mục Đọc văn bản dài bằng giọng Mimi (nút Mở sang tab Đọc); tăng tốc Đọc văn bản bằng giọng AI Mimi nhờ gộp câu theo đoạn (~580 ký tự) và đọc gối đầu (Pipelined Lookahead) mượt liền mạch giữa các đoạn.",
-  "releasedAt": "2026-12-24T01:27:00+09:00",
-  "changelog": "Sắp xếp gọn 3 thẻ ngang hàng ngoài tab Mimi (Tính năng Premium, Hồ sơ Mimi gồm Huấn luyện/Trí nhớ/Kết bạn, và Cài đặt kỹ thuật); bỏ khung viền màu trong Tính năng Premium và thêm mục Đọc văn bản dài bằng giọng Mimi (nút Mở sang tab Đọc); tăng tốc Đọc văn bản bằng giọng AI Mimi nhờ gộp câu theo đoạn (~580 ký tự) và đọc gối đầu (Pipelined Lookahead) mượt liền mạch giữa các đoạn."
+  "versionCode": 95,
+  "versionName": "1.1.93",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=95",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=95",
+  "sha256": "7d647cef0d1e9ff90ff5b2f3424ee6b9df83ba61c5635bd18b6a8084d760b5cd",
+  "size": 4876310,
+  "notes": "Sửa triệt để lỗi nhảy ô và đứng giọng đọc văn bản (đồng bộ viền sáng đúng đoạn đang phát sau khi loa phát xong + nghỉ 180ms + bộ tự cứu watchdog 5.5 giây + gộp dòng ngắn thành đoạn ~580 ký tự); làm gọn tab Đọc thành 1 ô văn bản đơn sạch mắt; bổ sung thanh công cụ Thêm (URL bài báo, PDF, Word .docx, TXT, phụ đề .srt/.vtt/.ass lọc sạch mốc thời gian), Xóa, Lưu vào Nhạc/Mimi AI và Chia sẻ tệp âm thanh .m4a.",
+  "releasedAt": "2026-12-24T02:06:59+09:00",
+  "changelog": "Sửa triệt để lỗi nhảy ô và đứng giọng đọc văn bản (đồng bộ viền sáng đúng đoạn đang phát sau khi loa phát xong + nghỉ 180ms + bộ tự cứu watchdog 5.5 giây + gộp dòng ngắn thành đoạn ~580 ký tự); làm gọn tab Đọc thành 1 ô văn bản đơn sạch mắt; bổ sung thanh công cụ Thêm (URL bài báo, PDF, Word .docx, TXT, phụ đề .srt/.vtt/.ass lọc sạch mốc thời gian), Xóa, Lưu vào Nhạc/Mimi AI và Chia sẻ tệp âm thanh .m4a."
 }
