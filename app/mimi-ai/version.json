@@ -1,11 +1,11 @@
 {
-  "versionCode": 82,
-  "versionName": "1.1.80",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=82",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=82",
-  "sha256": "de2e98ab94ac8259f7c75744b7bee0c2e2d98627fdd250b5dab38fe865088df8",
+  "versionCode": 83,
+  "versionName": "1.1.81",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=83",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=83",
+  "sha256": "9993eb4e890d3af86a9601dabe59c2ee8532bf2d2d484ea1cc22177913ad8a2a",
   "size": 4738230,
-  "notes": "Trả ngay đường âm thanh Bluetooth Stereo A2DP khi mở YouTube/nhạc (tự phát hiện phát nhạc ngoài, đóng AudioTrack, ngắt BT SCO/MODE_IN_COMMUNICATION và không tự bật lại); tắt sạch toàn bộ ứng dụng ngầm khi kéo Mimi xuống vùng 'Kéo xuống để tắt' hoặc vuốt thoát khỏi đa nhiệm; lọc tiếng ù dưới 90 Hz, giảm khuếch đại Bluetooth xuống 1.4x và tối ưu ngưỡng bắt giọng nơi ồn.",
-  "releasedAt": "2026-12-23T14:05:23+09:00",
-  "changelog": "Trả ngay đường âm thanh Bluetooth Stereo A2DP khi mở YouTube/nhạc (tự phát hiện phát nhạc ngoài, đóng AudioTrack, ngắt BT SCO/MODE_IN_COMMUNICATION và không tự bật lại); tắt sạch toàn bộ ứng dụng ngầm khi kéo Mimi xuống vùng 'Kéo xuống để tắt' hoặc vuốt thoát khỏi đa nhiệm; lọc tiếng ù dưới 90 Hz, giảm khuếch đại Bluetooth xuống 1.4x và tối ưu ngưỡng bắt giọng nơi ồn."
+  "notes": "Bản Google Play tự đồng bộ gói dùng thử 3 ngày từ máy chủ Mimi khi mở app (kể cả sau khi cập nhật hoặc cài lại): tự khôi phục dùng thử còn hạn, giữ cờ đã dùng thử nếu đã hết để không bắt bấm lại 'Dùng thử 3 ngày'; nạp lại dùng thử đã lưu trên máy khi khởi động lại; gói Premium Google Play không bao giờ bị hạ cấp.",
+  "releasedAt": "2026-12-23T14:44:19+09:00",
+  "changelog": "Bản Google Play tự đồng bộ gói dùng thử 3 ngày từ máy chủ Mimi khi mở app (kể cả sau khi cập nhật hoặc cài lại): tự khôi phục dùng thử còn hạn, giữ cờ đã dùng thử nếu đã hết để không bắt bấm lại 'Dùng thử 3 ngày'; nạp lại dùng thử đã lưu trên máy khi khởi động lại; gói Premium Google Play không bao giờ bị hạ cấp."
 }
