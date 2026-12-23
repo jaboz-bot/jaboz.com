@@ -1,11 +1,11 @@
 {
-  "versionCode": 85,
-  "versionName": "1.1.83",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=85",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=85",
-  "sha256": "ced717fe0d4b7c9d2112f9070c1fbe7f771a18ba78aac12fcae13777d8b8dce2",
-  "size": 4754998,
-  "notes": "Thêm chế độ định vị GPS/mạng khi mở ứng dụng (chuẩn Google Play) kèm công cụ self.location.get_current để Mimi đọc chính xác thành phố và thời tiết nơi bạn đang ở; tự bật hộp thoại xin quyền vị trí khi hỏi mà không ngắt hội thoại; thêm mục Định vị GPS trong ứng dụng.",
-  "releasedAt": "2026-12-23T16:21:19+09:00",
-  "changelog": "Thêm chế độ định vị GPS/mạng khi mở ứng dụng (chuẩn Google Play) kèm công cụ self.location.get_current để Mimi đọc chính xác thành phố và thời tiết nơi bạn đang ở; tự bật hộp thoại xin quyền vị trí khi hỏi mà không ngắt hội thoại; thêm mục Định vị GPS trong ứng dụng."
+  "versionCode": 86,
+  "versionName": "1.1.84",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=86",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=86",
+  "sha256": "2fa988bcb697968c73f60aa710c4adceb2b764ab6150973a69fbddf7967d6139",
+  "size": 4755022,
+  "notes": "Trò chuyện tự nhiên theo nhịp hằng ngày (không hỏi \"dạo này\" khi nói chuyện dưới 3 ngày); ép thuần Việt 100% không pha chữ Trung/Anh khi mặc định tiếng Việt; tối giản quyền lúc mới cài còn đúng Micro và Thông báo, các quyền Camera, Vị trí, Chia sẻ màn hình và Linh vật nổi tự hỏi đúng lúc dùng.",
+  "releasedAt": "2026-12-23T17:20:24+09:00",
+  "changelog": "Trò chuyện tự nhiên theo nhịp hằng ngày (không hỏi \"dạo này\" khi nói chuyện dưới 3 ngày); ép thuần Việt 100% không pha chữ Trung/Anh khi mặc định tiếng Việt; tối giản quyền lúc mới cài còn đúng Micro và Thông báo, các quyền Camera, Vị trí, Chia sẻ màn hình và Linh vật nổi tự hỏi đúng lúc dùng."
 }
