@@ -1,11 +1,11 @@
 {
-  "versionCode": 79,
-  "versionName": "1.1.77",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=79",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=79",
-  "sha256": "f2f99b102f30d810f803777fd9412b15b11efc801ad7efc2371429373c403742",
+  "versionCode": 80,
+  "versionName": "1.1.78",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=80",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=80",
+  "sha256": "ea07f9af63b293c9f0b0f8c26ae5a62dedfec321526a3d2d945e9a28635f9c01",
   "size": 4738230,
-  "notes": "Bản 1.1.77 (vc 79): Kho nhạc Việt & mở nhạc giọng nói thuộc Mimi Premium; sửa phát nhạc giọng nói mở thẳng đúng bài trên YouTube có tiếng ngay (chạy mượt cả linh vật nổi); hỏi nhạc trend đọc ngắn gọn Top 3; gia cố toàn bộ đường âm thanh Bluetooth, loa, cuộc gọi/VoIP/Call Screening và SFX.",
-  "releasedAt": "2026-12-23",
-  "changelog": "Bản 1.1.77 (vc 79): Kho nhạc Việt & mở nhạc giọng nói thuộc Mimi Premium; sửa phát nhạc giọng nói mở thẳng đúng bài trên YouTube có tiếng ngay (chạy mượt cả linh vật nổi); hỏi nhạc trend đọc ngắn gọn Top 3; gia cố toàn bộ đường âm thanh Bluetooth, loa, cuộc gọi/VoIP/Call Screening và SFX."
+  "notes": "Bỏ hoàn toàn chế độ gọi (MODE_IN_COMMUNICATION / Bluetooth SCO) để giữ nhạc YouTube/Bluetooth Stereo A2DP ổn định; tự tạm dừng nhạc khi trò chuyện bằng AUDIOFOCUS_GAIN_TRANSIENT; tự tắt mic khi thoát app ra nền và tự nhường mic ngay khi ứng dụng khác bắt đầu thu âm.",
+  "releasedAt": "2026-12-23T12:57:59+09:00",
+  "changelog": "Bỏ hoàn toàn chế độ gọi (MODE_IN_COMMUNICATION / Bluetooth SCO) để giữ nhạc YouTube/Bluetooth Stereo A2DP ổn định; tự tạm dừng nhạc khi trò chuyện bằng AUDIOFOCUS_GAIN_TRANSIENT; tự tắt mic khi thoát app ra nền và tự nhường mic ngay khi ứng dụng khác bắt đầu thu âm."
 }
