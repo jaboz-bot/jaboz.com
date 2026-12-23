@@ -133,7 +133,7 @@
       "latestVersionCode": 75,
       "latestVersionName": "1.1.73",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=75",
+      "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=76",
       "sizeLabel": "4.5 MB",
       "updated": "2026-12-23",
       "requires": "Android 8.0+",
@@ -152,10 +152,10 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.42",
-      "versionCode": 44,
-      "sha256": "b7fec30db1529b466e8759fc9d64964c55338498ed07a4e63a6da3ec95e8bdb5",
-      "size": 4480786,
+      "version": "1.1.74",
+      "versionCode": 76,
+      "sha256": "d325b84074d0b4824857a795a73517470ca3da38e03749e57b3aa6ab57e246af",
+      "size": "4.5 MB",
       "notes": "Mimi AI 1.1.23: Giao diện hồng tím nhẹ mới, mặc định chào \"bạn\" + tự học ngầm cách xưng hô, kết đôi QR cố định 2 chiều tối đa 1 máy kèm cam kết quyền riêng tư, mục Tính năng nâng cao có khóa + dùng thử 24h + nâng cấp Mimi Premium VietQR tự động kích hoạt & chia sẻ ảnh QR, nhập mã bản quyền, thanh thông báo chạy ngang từ Admin."
     },
     {
