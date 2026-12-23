@@ -152,11 +152,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.76",
-      "versionCode": 78,
-      "sha256": "e6cd705562852359ca3188314152de78e7f8e73d435437e57030a2c8dcfb1550",
+      "version": "1.1.77",
+      "versionCode": 79,
+      "sha256": "f2f99b102f30d810f803777fd9412b15b11efc801ad7efc2371429373c403742",
       "size": 4738230,
-      "notes": "Mimi AI 1.1.76: vá dứt điểm xung đột cuộc gọi/VoIP (Messenger, KakaoTalk) và micro Bluetooth; Kho nhạc Việt tự cập nhật trend mới nhất ngay trong Mimi cùng phát thẳng đúng bài trên YouTube."
+      "notes": "Kho nhạc Việt & mở nhạc giọng nói thuộc Mimi Premium; sửa phát nhạc giọng nói mở thẳng YouTube có tiếng (chạy mượt cả linh vật nổi); hỏi nhạc trend đọc ngắn gọn Top 3; gia cố toàn bộ đường âm thanh Bluetooth/loa/cuộc gọi/VoIP/SFX."
     },
     {
       "id": "khai-nguyen",
