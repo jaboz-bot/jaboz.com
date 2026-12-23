@@ -1,11 +1,11 @@
 {
-  "versionCode": 89,
-  "versionName": "1.1.87",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=89",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=89",
-  "sha256": "bde2c196ecaf871879f11d755830a3cf37f64c96fde38a551b934d5104869a85",
+  "versionCode": 90,
+  "versionName": "1.1.88",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=90",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=90",
+  "sha256": "0ed82bef160039d2072d5ccbb7304c6fc6ec79bb557239e0c648cc143ab6ab36",
   "size": 4771630,
-  "notes": "Ngôn ngữ tự thích nghi 1:1 (mặc định Tự động, tự học thói quen ngôn ngữ cục bộ trên máy, gỡ nút ngôn ngữ khỏi thanh đầu Trò chuyện); chuyển Huấn luyện & Xưng hô, Trí nhớ của Mimi, Kết bạn Mimi và Kho nhạc Việt thành màn hình con toàn màn hình chuẩn edge-to-edge có nút quay lại và tránh đè thanh điều hướng; hỗ trợ gọi Mimi bằng nút tai nghe Bluetooth / Trợ lý mặc định Android (0 chiếm mic lúc rảnh); sửa triệt để lỗi Mimi tỉnh giấc hoặc ngáp/ngáy lặp lại khi kéo linh vật lúc đang ngủ, khóa/mở màn hình, và tắt sạch 100% âm thanh SFX khi đóng app.",
-  "releasedAt": "2026-12-23T19:00:00+09:00",
-  "changelog": "Ngôn ngữ tự thích nghi 1:1 (mặc định Tự động, tự học thói quen ngôn ngữ cục bộ trên máy, gỡ nút ngôn ngữ khỏi thanh đầu Trò chuyện); chuyển Huấn luyện & Xưng hô, Trí nhớ của Mimi, Kết bạn Mimi và Kho nhạc Việt thành màn hình con toàn màn hình chuẩn edge-to-edge có nút quay lại và tránh đè thanh điều hướng; hỗ trợ gọi Mimi bằng nút tai nghe Bluetooth / Trợ lý mặc định Android (0 chiếm mic lúc rảnh); sửa triệt để lỗi Mimi tỉnh giấc hoặc ngáp/ngáy lặp lại khi kéo linh vật lúc đang ngủ, khóa/mở màn hình, và tắt sạch 100% âm thanh SFX khi đóng app."
+  "notes": "Sửa lỗi Mimi đang ngủ bị tỉnh khi mở app rồi lại ngủ khi thoát app: dùng một trạng thái ngủ chung cho linh vật nổi và linh vật trong app, chỉ tỉnh khi chạm nhẹ vào Mimi, bắt đầu nói chuyện hoặc gửi tin nhắn; chuyển \"Đặt Mimi làm trợ lý mặc định (Tai nghe BT / Phím nguồn)\" và \"Định vị GPS\" vào mục Tính năng nâng cao (Mimi Premium / Dùng thử), bỏ dòng \"Quyền Camera\" riêng vì \"Camera · Mimi nhìn thấy\" đã tự xin quyền camera khi bật; mục \"Cài đặt kỹ thuật\" mở sẵn mặc định, vẫn giữ nút Ẩn/Hiện.",
+  "releasedAt": "2026-12-23T21:25:00+09:00",
+  "changelog": "Sửa lỗi Mimi đang ngủ bị tỉnh khi mở app rồi lại ngủ khi thoát app: dùng một trạng thái ngủ chung cho linh vật nổi và linh vật trong app, chỉ tỉnh khi chạm nhẹ vào Mimi, bắt đầu nói chuyện hoặc gửi tin nhắn; chuyển \"Đặt Mimi làm trợ lý mặc định (Tai nghe BT / Phím nguồn)\" và \"Định vị GPS\" vào mục Tính năng nâng cao (Mimi Premium / Dùng thử), bỏ dòng \"Quyền Camera\" riêng vì \"Camera · Mimi nhìn thấy\" đã tự xin quyền camera khi bật; mục \"Cài đặt kỹ thuật\" mở sẵn mặc định, vẫn giữ nút Ẩn/Hiện."
 }
