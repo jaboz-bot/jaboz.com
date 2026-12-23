@@ -1,11 +1,11 @@
 {
-  "versionCode": 80,
-  "versionName": "1.1.78",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=80",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=80",
-  "sha256": "ea07f9af63b293c9f0b0f8c26ae5a62dedfec321526a3d2d945e9a28635f9c01",
+  "versionCode": 81,
+  "versionName": "1.1.79",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=81",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=81",
+  "sha256": "29a954d736d7c958a4c6175a672be3984227b0b525015621223ad7ab03e81f32",
   "size": 4738230,
-  "notes": "Bỏ hoàn toàn chế độ gọi (MODE_IN_COMMUNICATION / Bluetooth SCO) để giữ nhạc YouTube/Bluetooth Stereo A2DP ổn định; tự tạm dừng nhạc khi trò chuyện bằng AUDIOFOCUS_GAIN_TRANSIENT; tự tắt mic khi thoát app ra nền và tự nhường mic ngay khi ứng dụng khác bắt đầu thu âm.",
-  "releasedAt": "2026-12-23T12:57:59+09:00",
-  "changelog": "Bỏ hoàn toàn chế độ gọi (MODE_IN_COMMUNICATION / Bluetooth SCO) để giữ nhạc YouTube/Bluetooth Stereo A2DP ổn định; tự tạm dừng nhạc khi trò chuyện bằng AUDIOFOCUS_GAIN_TRANSIENT; tự tắt mic khi thoát app ra nền và tự nhường mic ngay khi ứng dụng khác bắt đầu thu âm."
+  "notes": "Sửa triệt để lỗi tự tắt micro khi chạm linh vật nổi trên Android 14–17 (chỉ nhường mic khi chính session của Mimi bị hệ thống silence ngoài cửa sổ 800ms, nâng ListenService trước khi mở AudioRecord); khôi phục micro tai nghe Bluetooth (ưu tiên số 1) kèm AUDIOFOCUS_GAIN_TRANSIENT tự tạm dừng nhạc trước khi bật BT SCO và trả ngay về Stereo A2DP khi dừng nói chuyện.",
+  "releasedAt": "2026-12-23T13:33:24+09:00",
+  "changelog": "Sửa triệt để lỗi tự tắt micro khi chạm linh vật nổi trên Android 14–17 (chỉ nhường mic khi chính session của Mimi bị hệ thống silence ngoài cửa sổ 800ms, nâng ListenService trước khi mở AudioRecord); khôi phục micro tai nghe Bluetooth (ưu tiên số 1) kèm AUDIOFOCUS_GAIN_TRANSIENT tự tạm dừng nhạc trước khi bật BT SCO và trả ngay về Stereo A2DP khi dừng nói chuyện."
 }
