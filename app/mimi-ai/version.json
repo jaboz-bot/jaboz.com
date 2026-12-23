@@ -1,16 +1,11 @@
 {
   "versionCode": 93,
   "versionName": "1.1.91",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=92",
-  "apkUrl": "https://github.com/jaboz-bot/mimi-ai/releases/download/v1.1.91/Mimi-AI-1.1.91.apk",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=93",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=93",
   "sha256": "488214841a616c4ff58dd0d7b13d29b252f7a5163af1a25488e2bab6bffad05e",
   "size": 4843506,
-  "notes": "Đọc văn bản dài xuyên suốt bằng giọng AI Mimi qua MCP Voice Bridge, đồng bộ truyền tin Kết bạn Mimi 2 chiều, thanh Chat thống nhất kiểu ChatGPT/Gemini kèm nhập giọng nói tương thích tai nghe Bluetooth và đọc to câu trả lời ảnh/tài liệu.",
+  "notes": "Đọc văn bản dài xuyên suốt bằng giọng AI của Mimi qua MCP Voice Bridge (hết lỗi từ đánh thức ngắn); đồng bộ truyền tin Kết bạn Mimi 2 chiều trên máy chủ chính thức; thanh Chat thống nhất kiểu ChatGPT/Gemini ([📎] [Nhắn cho Mimi...] [🎤] [💗 hoặc ⬆]) hỗ trợ nhập lệnh giọng nói bằng cả micro máy lẫn tai nghe Bluetooth; Mimi tự đọc to câu trả lời khi gửi ảnh/tài liệu kèm nút Dừng giọng nói 1 chạm.",
   "releasedAt": "2026-12-24T01:02:00+09:00",
-  "changelog": [
-    "Đọc văn bản dài bằng giọng AI Mimi không còn bị giới hạn từ đánh thức ngắn (MCP Voice Bridge).",
-    "Sửa truyền tin Kết bạn Mimi 2 chiều hoạt động ổn định trên máy chủ chính thức.",
-    "Thanh Chat thống nhất kiểu ChatGPT/Gemini: [📎] [Nhắn cho Mimi...] [🎤] [💗 hoặc ⬆], tương thích cả micro máy và tai nghe Bluetooth.",
-    "Gửi ảnh & tài liệu trong Chat vừa hiện văn bản vừa được Mimi đọc to bằng giọng Mimi, kèm nút Dừng giọng nói 1 chạm."
-  ]
+  "changelog": "Đọc văn bản dài xuyên suốt bằng giọng AI của Mimi qua MCP Voice Bridge (hết lỗi từ đánh thức ngắn); đồng bộ truyền tin Kết bạn Mimi 2 chiều trên máy chủ chính thức; thanh Chat thống nhất kiểu ChatGPT/Gemini ([📎] [Nhắn cho Mimi...] [🎤] [💗 hoặc ⬆]) hỗ trợ nhập lệnh giọng nói bằng cả micro máy lẫn tai nghe Bluetooth; Mimi tự đọc to câu trả lời khi gửi ảnh/tài liệu kèm nút Dừng giọng nói 1 chạm."
 }
