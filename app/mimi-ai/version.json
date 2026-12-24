@@ -1,11 +1,11 @@
 {
-  "versionCode": 103,
-  "versionName": "1.1.101",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=103",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=103",
-  "sha256": "e3ba50b4c14860a5df52ea2acc3e4a3f1f707578344c02718ea8cdaafcd7b91c",
-  "size": 4859890,
-  "notes": "Khắc phục lỗi khung Chat bị hiểu nhầm thành đọc tin nhắn (chuyển câu chữ sang âm thanh thầm gửi thẳng qua đường truyền thoại tự nhiên); gỡ câu hỏi gượng khi gọi trực tiếp; sửa tab Đọc luôn đọc nguyên văn trực tiếp không qua AI; thêm nút Chép dưới tin nhắn của bạn và nút Thích / Không thích dưới tin nhắn của Mimi để Mimi học gu trả lời.",
-  "releasedAt": "2026-12-24T15:20:00+09:00",
-  "changelog": "Khắc phục lỗi khung Chat bị hiểu nhầm thành đọc tin nhắn (chuyển câu chữ sang âm thanh thầm gửi thẳng qua đường truyền thoại tự nhiên); gỡ câu hỏi gượng khi gọi trực tiếp; sửa tab Đọc luôn đọc nguyên văn trực tiếp không qua AI; thêm nút Chép dưới tin nhắn của bạn và nút Thích / Không thích dưới tin nhắn của Mimi để Mimi học gu trả lời."
+  "versionCode": 104,
+  "versionName": "1.1.102",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=104",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=104",
+  "sha256": "9cd3723c4682617391d8dc636ca864aae42ebe97140a1ece9e1696443e7d42da",
+  "size": 4876274,
+  "notes": "Phát nhạc trực tiếp ngay trong Mimi: trình phát trong ứng dụng hoặc trình phát mini nổi khi nói chuyện với linh vật bên ngoài, chỉ mở YouTube khi bạn yêu cầu rõ; mặc định nhạc Việt, tìm đúng bài khi nêu tên bài hoặc nhạc nước ngoài; đổi tên thành Kho nhạc Mimi và thêm tab BXH Việt Nam / Quốc tế.",
+  "releasedAt": "2026-12-24T15:40:00+09:00",
+  "changelog": "Phát nhạc trực tiếp ngay trong Mimi: trình phát trong ứng dụng hoặc trình phát mini nổi khi nói chuyện với linh vật bên ngoài, chỉ mở YouTube khi bạn yêu cầu rõ; mặc định nhạc Việt, tìm đúng bài khi nêu tên bài hoặc nhạc nước ngoài; đổi tên thành Kho nhạc Mimi và thêm tab BXH Việt Nam / Quốc tế."
 }
