@@ -1,11 +1,11 @@
 {
-  "versionCode": 99,
-  "versionName": "1.1.97",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=99",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=99",
-  "sha256": "a6b0c6ea0aa8b95eaad9b923e72fef81867356b64df1573f133a188814367068",
+  "versionCode": 100,
+  "versionName": "1.1.98",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=100",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=100",
+  "sha256": "8287a66cf81265acf3dd295f0287d115d6730d6b3971b7857d6d2f8b007ef7b9",
   "size": 4859890,
-  "notes": "Sửa lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị tụt xuống dính vào thanh điều hướng 3 nút của Android: khung trang nay luôn được nâng lên nằm trên thanh điều hướng và chừa khoảng hở nhỏ để dễ bấm; bàn phím ảo không bị đẩy lên hai lần.",
-  "releasedAt": "2026-12-24T09:31:00+09:00",
-  "changelog": "Sửa lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị tụt xuống dính vào thanh điều hướng 3 nút của Android: khung trang nay luôn được nâng lên nằm trên thanh điều hướng và chừa khoảng hở nhỏ để dễ bấm; bàn phím ảo không bị đẩy lên hai lần."
+  "notes": "Sửa dứt điểm lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị thanh điều hướng 3 nút của Android che: thêm khoảng đệm cố định ngay dưới khung trang, cao bằng thanh điều hướng cộng thêm khoảng hở, nên nút Hủy / Lưu luôn nằm phía trên thanh điều hướng và dễ bấm.",
+  "releasedAt": "2026-12-24T11:12:00+09:00",
+  "changelog": "Sửa dứt điểm lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị thanh điều hướng 3 nút của Android che: thêm khoảng đệm cố định ngay dưới khung trang, cao bằng thanh điều hướng cộng thêm khoảng hở, nên nút Hủy / Lưu luôn nằm phía trên thanh điều hướng và dễ bấm."
 }
