@@ -1,11 +1,11 @@
 {
-  "versionCode": 100,
-  "versionName": "1.1.98",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=100",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=100",
-  "sha256": "81b9db45ddc92b86786da01b6f4a0130ed163106948aa249daaa7f0f8807cb6e",
+  "versionCode": 101,
+  "versionName": "1.1.99",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=101",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=101",
+  "sha256": "45d5057619d30b8184a8dd977eed1b32a00e3506e46bc2871e8f6cce5a5a0fbd",
   "size": 4859890,
-  "notes": "Sửa dứt điểm lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị thanh điều hướng 3 nút của Android che: thêm khoảng đệm cố định ngay dưới khung trang, cao bằng thanh điều hướng cộng thêm khoảng hở, nên nút Hủy / Lưu luôn nằm phía trên thanh điều hướng và dễ bấm.",
-  "releasedAt": "2026-12-24T11:12:00+09:00",
-  "changelog": "Sửa dứt điểm lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị thanh điều hướng 3 nút của Android che: thêm khoảng đệm cố định ngay dưới khung trang, cao bằng thanh điều hướng cộng thêm khoảng hở, nên nút Hủy / Lưu luôn nằm phía trên thanh điều hướng và dễ bấm."
+  "notes": "Chuyển tính năng Chia sẻ màn hình từ mục Tính năng Premium sang menu + trong khung Chat. Khi đang chia sẻ, mục này đổi thành Dừng chia sẻ màn hình. Chỉ bản Premium hoặc dùng thử mới bật được; người dùng miễn phí thấy biểu tượng khóa và bấm vào sẽ mở bảng mở khóa Mimi Premium. Hộp thoại xin quyền của Android (Android 14 trở lên) mặc định chọn Chia sẻ toàn bộ màn hình.",
+  "releasedAt": "2026-12-24T14:42:00+09:00",
+  "changelog": "Chuyển tính năng Chia sẻ màn hình từ mục Tính năng Premium sang menu + trong khung Chat. Khi đang chia sẻ, mục này đổi thành Dừng chia sẻ màn hình. Chỉ bản Premium hoặc dùng thử mới bật được; người dùng miễn phí thấy biểu tượng khóa và bấm vào sẽ mở bảng mở khóa Mimi Premium. Hộp thoại xin quyền của Android (Android 14 trở lên) mặc định chọn Chia sẻ toàn bộ màn hình."
 }
