@@ -1,11 +1,11 @@
 {
-  "versionCode": 98,
-  "versionName": "1.1.96",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=98",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=98",
-  "sha256": "ce18b426acbed6b464d8f0de826cd6a051e7c3c8de909b5de28cf01660eeea27",
-  "size": 4859898,
-  "notes": "Đồng bộ linh vật với giọng nói: khi Mimi đang nghe, đang nói, đang đọc (tab Đọc) hoặc đang gọi điện thoại 📞 thì linh vật luôn thức và hoạt động theo; linh vật chỉ tự ngủ sau khi đủ 90 giây chờ không có hoạt động nào; khi linh vật ngủ thì hội thoại giọng nói được dừng hẳn. Áp dụng đồng nhất cho cả linh vật trong app và linh vật nổi.",
-  "releasedAt": "2026-12-24T08:06:03+09:00",
-  "changelog": "Đồng bộ linh vật với giọng nói: khi Mimi đang nghe, đang nói, đang đọc (tab Đọc) hoặc đang gọi điện thoại 📞 thì linh vật luôn thức và hoạt động theo; linh vật chỉ tự ngủ sau khi đủ 90 giây chờ không có hoạt động nào; khi linh vật ngủ thì hội thoại giọng nói được dừng hẳn. Áp dụng đồng nhất cho cả linh vật trong app và linh vật nổi."
+  "versionCode": 99,
+  "versionName": "1.1.97",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=99",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=99",
+  "sha256": "a6b0c6ea0aa8b95eaad9b923e72fef81867356b64df1573f133a188814367068",
+  "size": 4859890,
+  "notes": "Sửa lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị tụt xuống dính vào thanh điều hướng 3 nút của Android: khung trang nay luôn được nâng lên nằm trên thanh điều hướng và chừa khoảng hở nhỏ để dễ bấm; bàn phím ảo không bị đẩy lên hai lần.",
+  "releasedAt": "2026-12-24T09:31:00+09:00",
+  "changelog": "Sửa lỗi nút Hủy / Lưu trong cửa sổ Cài đặt Mimi AI bị tụt xuống dính vào thanh điều hướng 3 nút của Android: khung trang nay luôn được nâng lên nằm trên thanh điều hướng và chừa khoảng hở nhỏ để dễ bấm; bàn phím ảo không bị đẩy lên hai lần."
 }
