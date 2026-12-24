@@ -1,11 +1,11 @@
 {
-  "versionCode": 106,
-  "versionName": "1.1.104",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=106",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=106",
-  "sha256": "8183a86cc3e4be12b42f2f95b221efd7a7d28089566d341c270ed1f6f7c16f25",
-  "size": 4876274,
-  "notes": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat.",
-  "releasedAt": "2026-12-24T16:17:00+09:00",
-  "changelog": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat."
+  "versionCode": 107,
+  "versionName": "1.1.105",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=107",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=107",
+  "sha256": "38dbe3122cb916b65dff81fd0cf0cd34449f669a8e0050633a6e7c6cd78b884f",
+  "size": 4873202,
+  "notes": "Tab Đọc (Giọng AI của Mimi): chia đoạn ngắn ~200 ký tự theo ranh giới câu/đoạn, tự lọc Markdown, đọc nhanh nguyên văn từ câu mở đầu không bỏ quãng, bổ sung bộ chặn hỏi ngược + dự phòng 1 lần qua ChatSpeechUplink ngắn; thanh 4 tab dưới chuyển sang chỉ icon gọn 48 dp; thông báo toast chuyển sang dạng viên thuốc đồng bộ màu sắc Mimi tự ẩn sau 1,8 giây.",
+  "releasedAt": "2026-12-24T22:32:00+09:00",
+  "changelog": "Tab Đọc (Giọng AI của Mimi): chia đoạn ngắn ~200 ký tự theo ranh giới câu/đoạn, tự lọc Markdown, đọc nhanh nguyên văn từ câu mở đầu không bỏ quãng, bổ sung bộ chặn hỏi ngược + dự phòng 1 lần qua ChatSpeechUplink ngắn; thanh 4 tab dưới chuyển sang chỉ icon gọn 48 dp; thông báo toast chuyển sang dạng viên thuốc đồng bộ màu sắc Mimi tự ẩn sau 1,8 giây."
 }
