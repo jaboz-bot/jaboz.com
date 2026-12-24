@@ -1,11 +1,11 @@
 {
-  "versionCode": 101,
-  "versionName": "1.1.99",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=101",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=101",
-  "sha256": "45d5057619d30b8184a8dd977eed1b32a00e3506e46bc2871e8f6cce5a5a0fbd",
+  "versionCode": 102,
+  "versionName": "1.1.100",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=102",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=102",
+  "sha256": "b5e88378330b51c6d74dd80b80ce19151d802f85d07026f63504d6d72f5522f0",
   "size": 4859890,
-  "notes": "Chuyển tính năng Chia sẻ màn hình từ mục Tính năng Premium sang menu + trong khung Chat. Khi đang chia sẻ, mục này đổi thành Dừng chia sẻ màn hình. Chỉ bản Premium hoặc dùng thử mới bật được; người dùng miễn phí thấy biểu tượng khóa và bấm vào sẽ mở bảng mở khóa Mimi Premium. Hộp thoại xin quyền của Android (Android 14 trở lên) mặc định chọn Chia sẻ toàn bộ màn hình.",
-  "releasedAt": "2026-12-24T14:42:00+09:00",
-  "changelog": "Chuyển tính năng Chia sẻ màn hình từ mục Tính năng Premium sang menu + trong khung Chat. Khi đang chia sẻ, mục này đổi thành Dừng chia sẻ màn hình. Chỉ bản Premium hoặc dùng thử mới bật được; người dùng miễn phí thấy biểu tượng khóa và bấm vào sẽ mở bảng mở khóa Mimi Premium. Hộp thoại xin quyền của Android (Android 14 trở lên) mặc định chọn Chia sẻ toàn bộ màn hình."
+  "notes": "Rút gọn chữ trong menu + của khung Chat (Đính kèm cho Mimi phân tích): mỗi mục chỉ còn 1 dòng tiêu đề và 1 dòng ghi chú ngắn (Chụp ảnh — Chụp trực tiếp để Mimi phân tích; Chọn ảnh từ thư viện — Ảnh, hóa đơn, bài tập đã lưu; Chọn tài liệu — PDF, Word, TXT, CSV, JSON; Chia sẻ màn hình — Cho Mimi xem màn hình trực tiếp). Chữ được giới hạn 1 dòng, không còn bị xuống dòng. Giữ nguyên cách hoạt động và khóa Mimi Premium.",
+  "releasedAt": "2026-12-24T14:54:00+09:00",
+  "changelog": "Rút gọn chữ trong menu + của khung Chat (Đính kèm cho Mimi phân tích): mỗi mục chỉ còn 1 dòng tiêu đề và 1 dòng ghi chú ngắn (Chụp ảnh — Chụp trực tiếp để Mimi phân tích; Chọn ảnh từ thư viện — Ảnh, hóa đơn, bài tập đã lưu; Chọn tài liệu — PDF, Word, TXT, CSV, JSON; Chia sẻ màn hình — Cho Mimi xem màn hình trực tiếp). Chữ được giới hạn 1 dòng, không còn bị xuống dòng. Giữ nguyên cách hoạt động và khóa Mimi Premium."
 }
