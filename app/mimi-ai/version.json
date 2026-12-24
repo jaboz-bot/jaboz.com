@@ -1,11 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "1.1.103",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=105",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=105",
-  "sha256": "2b15284f83d75501537e40f0523cc75e36ab75cef7941b654fb08401d68b7e07",
+  "versionCode": 106,
+  "versionName": "1.1.104",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=106",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=106",
+  "sha256": "8183a86cc3e4be12b42f2f95b221efd7a7d28089566d341c270ed1f6f7c16f25",
   "size": 4876274,
-  "notes": "Khôi phục giọng Mimi thật cho tab Đọc và sửa triệt để lỗi hỏi ngược lại bằng cơ chế truyền câu lệnh đọc nguyên văn qua kênh âm thanh thầm; bỏ gói 1 năm và mở 3 gói Mimi Premium mới (1 tháng 49.000 đ, 2 tháng 89.000 đ tiết kiệm 9%, 3 tháng 119.000 đ tiết kiệm 19%).",
-  "releasedAt": "2026-12-24T16:05:00+09:00",
-  "changelog": "Khôi phục giọng Mimi thật cho tab Đọc và sửa triệt để lỗi hỏi ngược lại bằng cơ chế truyền câu lệnh đọc nguyên văn qua kênh âm thanh thầm; bỏ gói 1 năm và mở 3 gói Mimi Premium mới (1 tháng 49.000 đ, 2 tháng 89.000 đ tiết kiệm 9%, 3 tháng 119.000 đ tiết kiệm 19%)."
+  "notes": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat.",
+  "releasedAt": "2026-12-24T16:17:00+09:00",
+  "changelog": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat."
 }
