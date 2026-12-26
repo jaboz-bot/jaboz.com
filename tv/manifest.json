@@ -4,14 +4,14 @@
     "versionCode": 6,
     "versionName": "1.2.3",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "0c83d204d3ceb826140d71f6a77272b78fe9398f73664c7e42c2a7d82ff2321e",
-    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và cải thiện hiển thị."
+    "sha256": "8298b9be4b44d2c69fd801adda0521464377127352ff9dad7213452ae560310f",
+    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và mở lại TV GIA ĐÌNH khi bật TV."
   },
   "vnMovies": {
     "versionCode": 6,
     "versionName": "1.2.3",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "0c83d204d3ceb826140d71f6a77272b78fe9398f73664c7e42c2a7d82ff2321e",
-    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và cải thiện hiển thị."
+    "sha256": "8298b9be4b44d2c69fd801adda0521464377127352ff9dad7213452ae560310f",
+    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và mở lại TV GIA ĐÌNH khi bật TV."
   }
 }
