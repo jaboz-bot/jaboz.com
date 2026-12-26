@@ -1,17 +1,17 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 6,
-    "versionName": "1.2.3",
+    "versionCode": 7,
+    "versionName": "1.2.4",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "8298b9be4b44d2c69fd801adda0521464377127352ff9dad7213452ae560310f",
-    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và mở lại TV GIA ĐÌNH khi bật TV."
+    "sha256": "b8bbad68bb2f8c14eb59d852d9a410fd3532ae02d3199bf7d95c61da655c13cd",
+    "changelog": "Cải thiện việc mở TV GIA ĐÌNH khi bật TV và chuyển khỏi giao diện Xiaomi."
   },
   "vnMovies": {
-    "versionCode": 6,
-    "versionName": "1.2.3",
+    "versionCode": 7,
+    "versionName": "1.2.4",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "8298b9be4b44d2c69fd801adda0521464377127352ff9dad7213452ae560310f",
-    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và mở lại TV GIA ĐÌNH khi bật TV."
+    "sha256": "b8bbad68bb2f8c14eb59d852d9a410fd3532ae02d3199bf7d95c61da655c13cd",
+    "changelog": "Cải thiện việc mở TV GIA ĐÌNH khi bật TV và chuyển khỏi giao diện Xiaomi."
   }
 }
