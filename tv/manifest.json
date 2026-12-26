@@ -1,17 +1,17 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 8,
-    "versionName": "1.2.5",
+    "versionCode": 9,
+    "versionName": "1.2.6",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "2e0a2566827e469d04f87fd5171253c6eb56014782c54ac239305a8c06098e15",
-    "changelog": "Thêm tìm kiếm bằng giọng nói tiếng Việt để mở kênh TV hoặc tìm video trên YouTube."
+    "sha256": "bb516f76bcbf1ecc5321f1782fa8133e0bd00bc87b443ff85ee6d25cf4fadafe",
+    "changelog": "Cải thiện chuyển về TV GIA ĐÌNH và hỗ trợ nút micro trên điều khiển trong mọi ứng dụng."
   },
   "vnMovies": {
-    "versionCode": 8,
-    "versionName": "1.2.5",
+    "versionCode": 9,
+    "versionName": "1.2.6",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "2e0a2566827e469d04f87fd5171253c6eb56014782c54ac239305a8c06098e15",
-    "changelog": "Thêm tìm kiếm bằng giọng nói tiếng Việt để mở kênh TV hoặc tìm video trên YouTube."
+    "sha256": "bb516f76bcbf1ecc5321f1782fa8133e0bd00bc87b443ff85ee6d25cf4fadafe",
+    "changelog": "Cải thiện chuyển về TV GIA ĐÌNH và hỗ trợ nút micro trên điều khiển trong mọi ứng dụng."
   }
 }
