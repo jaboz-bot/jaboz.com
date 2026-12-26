@@ -1,17 +1,17 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 3,
-    "versionName": "1.2",
+    "versionCode": 5,
+    "versionName": "1.2.2",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "1d6c07c750753eb82dab1f71eec27a9e2f07c459e297c927f8d2d784a6e85cb3",
-    "changelog": "Giao diện TV GIA ĐÌNH dễ dùng, danh sách kênh dạng lưới có logo và các kênh đã được kiểm tra."
+    "sha256": "c2e003df8b448fa2153035bb1d89afb4a9b1cb4d8f8f4cee27361a0bc9d6cb57",
+    "changelog": "Giao diện mới, chỉ giữ truyền hình và YouTube, tìm kiếm bằng giọng nói và mở nhanh Tailscale."
   },
   "vnMovies": {
-    "versionCode": 3,
-    "versionName": "1.2",
+    "versionCode": 5,
+    "versionName": "1.2.2",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "1d6c07c750753eb82dab1f71eec27a9e2f07c459e297c927f8d2d784a6e85cb3",
-    "changelog": "Giao diện TV GIA ĐÌNH dễ dùng, danh sách kênh dạng lưới có logo và các kênh đã được kiểm tra."
+    "sha256": "c2e003df8b448fa2153035bb1d89afb4a9b1cb4d8f8f4cee27361a0bc9d6cb57",
+    "changelog": "Giao diện mới, chỉ giữ truyền hình và YouTube, tìm kiếm bằng giọng nói và mở nhanh Tailscale."
   }
 }
