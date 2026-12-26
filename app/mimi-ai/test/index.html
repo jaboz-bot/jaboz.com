@@ -148,6 +148,58 @@
     .next { text-align: left; margin-top: 18px; }
     .next .hint { color: var(--muted); font-size: 0.88rem; margin: 6px 2px 12px; }
     .sub { color: var(--muted); font-size: 0.88rem; margin-top: 10px; }
+    .iab {
+      text-align: left;
+      margin-bottom: 16px;
+      padding: 16px 16px 14px;
+      border-radius: 20px;
+      background: rgba(251, 191, 36, 0.13);
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+    }
+    .iab-title { font-weight: 700; font-size: 1rem; color: #fde68a; margin-bottom: 6px; }
+    .iab p { font-size: 0.95rem; }
+    .btn-chrome {
+      margin-top: 12px;
+      background: #fff; color: #1a1a1a;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    }
+    .btn-chrome svg { width: 22px; height: 22px; flex: none; }
+    .iab-hint { margin-top: 9px; text-align: center; color: var(--muted); font-size: 0.84rem; }
+    .step-block { margin-top: 16px; }
+    .step-block:first-child { margin-top: 0; }
+    .step-title { font-weight: 700; font-size: 0.98rem; margin: 0 2px 8px; }
+    .step-block .btn { margin-top: 0; }
+    .btn-copy {
+      margin-top: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      color: #fff;
+      font-size: 0.94rem;
+      padding: 11px 14px;
+    }
+    .copy-status { margin-top: 6px; font-size: 0.86rem; color: var(--green); text-align: center; }
+    .copy-status.bad { color: #fde68a; }
+    .link-show {
+      margin-top: 6px; padding: 8px 10px; border-radius: 10px;
+      background: rgba(0, 0, 0, 0.28); color: #fff;
+      font-size: 0.84rem; word-break: break-all; user-select: all; -webkit-user-select: all;
+    }
+    .apk-card {
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+    }
+    .apk-card .btn { margin-top: 0; background: linear-gradient(135deg, #10b981, var(--green-deep)); box-shadow: 0 8px 22px rgba(16, 185, 129, 0.28); }
+    .apk-card .hint { margin-bottom: 0; }
+    .btn { line-height: 1.35; overflow-wrap: anywhere; }
+    @media (max-width: 380px) {
+      body { padding-left: 12px; padding-right: 12px; }
+      .card { padding: 18px 14px; }
+      .btn { font-size: 0.97rem; padding: 14px 12px; }
+    }
     .hidden { display: none !important; }
     footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 18px; }
     footer a { color: var(--pink-soft); }
@@ -156,6 +208,16 @@
 </head>
 <body>
   <main class="wrap">
+    <aside class="iab hidden" id="iabBanner" role="alert">
+      <p class="iab-title">⚠️ Mở nhầm trình duyệt trong ứng dụng</p>
+      <p id="iabText">Bạn đang mở trong trình duyệt của Facebook/Messenger — link CH Play dễ bị lỗi 404 tại đây.</p>
+      <a class="btn btn-chrome" id="chromeEscapeBtn" href="intent://jaboz.com/app/mimi-ai/test/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjaboz.com%2Fapp%2Fmimi-ai%2Ftest%2F;end">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff"/><path fill="#4285F4" d="M12 2a10 10 0 0 1 8.66 5H12a5 5 0 0 0-4.33 2.5L4.2 4.5A9.96 9.96 0 0 1 12 2z"/><path fill="#EA4335" d="M20.66 7A10 10 0 0 1 12 22l4.33-7.5A5 5 0 0 0 17 12a5 5 0 0 0-.5-2.2L20.66 7z"/><path fill="#FBBC05" d="M12 22A10 10 0 0 1 4.2 4.5l3.47 5A5 5 0 0 0 12 17a5 5 0 0 0 4.33-2.5L12 22z" opacity="0"/><path fill="#34A853" d="M12 22a10 10 0 0 1-7.8-17.5l3.47 5A5 5 0 0 0 12 17z"/><circle cx="12" cy="12" r="4" fill="#4285F4" stroke="#fff" stroke-width="1.2"/></svg>
+        Mở bằng Chrome để cài dễ nhất
+      </a>
+      <p class="iab-hint">(hoặc chạm <b>⋮</b> góc trên phải → Mở bằng trình duyệt).</p>
+    </aside>
+
     <header class="brand">
       <img src="../icon.png" width="92" height="92" alt="Biểu tượng Mimi AI" />
       <h1>Đăng ký thử nghiệm Mimi AI trên Google Play</h1>
@@ -173,7 +235,7 @@
           </details>
         </li>
         <li>Hệ thống tự động thêm Gmail của bạn vào danh sách thử nghiệm Google Play (mất khoảng <b>1–2 phút</b>).</li>
-        <li>Bấm nút <b>Tham gia thử nghiệm</b> rồi <b>Tải Mimi AI trên CH Play</b>.</li>
+        <li>Làm theo <b>Bước 1</b> và <b>Bước 2</b> hiện ra sau khi Gmail được thêm, để xác nhận tham gia và cài Mimi AI.</li>
       </ol>
     </section>
 
@@ -201,12 +263,26 @@
       <p class="added-title">Gmail <span class="email" data-email></span> đã được thêm vào danh sách thử nghiệm!</p>
       <p class="sub" id="addedNote">Đã có trong danh sách thử nghiệm. Làm tiếp 2 bước dưới đây để cài Mimi AI từ Google Play.</p>
       <div class="next">
-        <a class="btn btn-green" id="optInBtn" href="https://play.google.com/apps/testing/com.jaboz.mimi" target="_blank" rel="noopener">Bước 1: Tham gia thử nghiệm trên Google Play</a>
-        <p class="hint">Bấm <b>“Trở thành người thử nghiệm”</b> (Become a tester) trên trang Google Play vừa mở.</p>
-        <a class="btn btn-play" id="storeBtn" href="https://play.google.com/store/apps/details?id=com.jaboz.mimi" target="_blank" rel="noopener">
-          <svg class="gplay" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d3ff" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7l-.1.1z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7 0L17 15.6z"/><path fill="#00f076" d="M17 8.4L5.3 1.8C4.6 1.4 4 1.4 3.6 1.8l10 10L17 8.4z"/></svg>
-          Bước 2: Tải Mimi AI trên CH Play
-        </a>
+        <div class="step-block">
+          <p class="step-title">Bước 1: Xác nhận tham gia thử nghiệm</p>
+          <a class="btn btn-green" id="optInBtn" href="https://play.google.com/apps/internaltest/470084022616274680" target="_blank" rel="noopener">Xác nhận tham gia thử nghiệm</a>
+          <p class="hint" id="optInHint">Trang Google Play sẽ mở bằng <b>Chrome</b> — đăng nhập đúng Gmail <span class="email" data-email></span> rồi bấm <b>“Trở thành người thử nghiệm”</b> (Become a tester).</p>
+          <button class="btn btn-copy" id="copyOptInBtn" type="button">Sao chép link</button>
+          <p class="copy-status hidden" id="copyStatus" role="status"></p>
+          <p class="link-show hidden" id="optInLinkShow"></p>
+        </div>
+        <div class="step-block">
+          <p class="step-title">Bước 2: Mở thẳng ứng dụng CH Play</p>
+          <a class="btn btn-play" id="storeBtn" href="https://play.google.com/store/apps/details?id=com.jaboz.mimi">
+            <svg class="gplay" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d3ff" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7l-.1.1z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7 0L17 15.6z"/><path fill="#00f076" d="M17 8.4L5.3 1.8C4.6 1.4 4 1.4 3.6 1.8l10 10L17 8.4z"/></svg>
+            Mở thẳng ứng dụng CH Play
+          </a>
+          <p class="hint">Nhớ kiểm tra CH Play đang dùng đúng Gmail <span class="email" data-email></span> bạn vừa đăng ký (chạm ảnh đại diện góc trên phải để đổi tài khoản), rồi bấm <b>Cài đặt</b>.</p>
+        </div>
+        <div class="apk-card" id="apkFallback">
+          <a class="btn" id="apkBtn" href="https://jaboz.com/app/Mimi-AI.apk">Tải bản cài trực tiếp Mimi AI mới nhất (APK)</a>
+          <p class="hint">Kênh Thử nghiệm khép kín CH Play đang chờ Google duyệt lần đầu — nếu CH Play vẫn báo không tìm thấy, bạn tải thẳng bản APK này rồi nhập đúng Gmail vừa đăng ký trong mục Mimi Premium để dùng miễn phí ngay nhé!</p>
+        </div>
       </div>
       <button class="linkbtn" type="button" data-reset>Đăng ký thêm Gmail khác</button>
     </section>
@@ -219,6 +295,118 @@
   <script>
     (function () {
       "use strict";
+      const CLOSED_TESTING_APPROVED = false; // Flip to true once Google approves Closed Testing - Alpha
+      const INTERNAL_OPTIN_URL = 'https://play.google.com/apps/internaltest/470084022616274680';
+      const CLOSED_OPTIN_URL = 'https://play.google.com/apps/testing/com.jaboz.mimi';
+      const PLAY_STORE_WEB_URL = 'https://play.google.com/store/apps/details?id=com.jaboz.mimi';
+      const DIRECT_APK_URL = 'https://jaboz.com/app/Mimi-AI.apk';
+      const CHROME_ESCAPE_URL = 'intent://jaboz.com/app/mimi-ai/test/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjaboz.com%2Fapp%2Fmimi-ai%2Ftest%2F;end';
+
+      var UA = navigator.userAgent || "";
+      var IS_ANDROID = /Android/i.test(UA);
+      var IN_APP_RE = /FBAN|FBAV|Instagram|Messenger|FB_IAB|Line|Zalo|TikTok|BytedanceWebview|\bwv\b/i;
+      var IS_IN_APP = IN_APP_RE.test(UA);
+
+      function optInUrl() {
+        return CLOSED_TESTING_APPROVED ? CLOSED_OPTIN_URL : INTERNAL_OPTIN_URL;
+      }
+
+      // Android: open an https link inside Chrome (escapes Facebook/Messenger/Zalo/TikTok in-app browsers).
+      function toChromeIntent(url) {
+        if (!IS_ANDROID) return url;
+        var m = /^https:\/\/(.+)$/i.exec(String(url || ""));
+        if (!m) return url;
+        return "intent://" + m[1] + "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(url) + ";end";
+      }
+
+      // Android: launch the Google Play (CH Play) app directly via the market:// scheme.
+      function toPlayAppIntent() {
+        if (!IS_ANDROID) return PLAY_STORE_WEB_URL;
+        return "intent://details?id=com.jaboz.mimi#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(PLAY_STORE_WEB_URL) + ";end";
+      }
+
+      function inAppName() {
+        if (/Instagram/i.test(UA)) return "Instagram";
+        if (/Messenger/i.test(UA)) return "Messenger";
+        if (/FBAN|FBAV|FB_IAB/i.test(UA)) return "Facebook";
+        if (/Zalo/i.test(UA)) return "Zalo";
+        if (/TikTok|BytedanceWebview/i.test(UA)) return "TikTok";
+        if (/Line/i.test(UA)) return "LINE";
+        return "ứng dụng chat";
+      }
+
+      function setupInAppBanner() {
+        var banner = document.getElementById("iabBanner");
+        if (!banner || !IS_ANDROID || !IS_IN_APP) return;
+        var name = inAppName();
+        document.getElementById("iabText").textContent = (name === "Facebook" || name === "Messenger")
+          ? "Bạn đang mở trong trình duyệt của Facebook/Messenger — link CH Play dễ bị lỗi 404 tại đây."
+          : "Bạn đang mở trong trình duyệt của " + name + " — link CH Play dễ bị lỗi 404 tại đây.";
+        document.getElementById("chromeEscapeBtn").href = CHROME_ESCAPE_URL;
+        banner.classList.remove("hidden");
+      }
+
+      function applyDownloadLinks() {
+        var optInBtn = document.getElementById("optInBtn");
+        var storeBtn = document.getElementById("storeBtn");
+        var apkBtn = document.getElementById("apkBtn");
+        var apkFallback = document.getElementById("apkFallback");
+        optInBtn.href = toChromeIntent(optInUrl());
+        storeBtn.href = toPlayAppIntent();
+        apkBtn.href = DIRECT_APK_URL;
+        // intent:// must stay in the same tab; a new tab breaks the hand-off on many Android browsers.
+        if (IS_ANDROID) {
+          optInBtn.removeAttribute("target");
+          storeBtn.removeAttribute("target");
+        }
+        apkFallback.classList.toggle("hidden", CLOSED_TESTING_APPROVED);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+        }
+        return legacyCopy(text);
+      }
+
+      function legacyCopy(text) {
+        return new Promise(function (resolve, reject) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "0";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+          document.body.removeChild(ta);
+          if (ok) resolve(); else reject(new Error("copy failed"));
+        });
+      }
+
+      function setupCopyButton() {
+        var btn = document.getElementById("copyOptInBtn");
+        var status = document.getElementById("copyStatus");
+        var show = document.getElementById("optInLinkShow");
+        btn.addEventListener("click", function () {
+          var url = optInUrl();
+          copyText(url).then(function () {
+            status.textContent = "Đã sao chép link! Mở Chrome, dán vào thanh địa chỉ rồi vào nhé.";
+            status.classList.remove("bad", "hidden");
+            show.classList.add("hidden");
+          }).catch(function () {
+            status.textContent = "Máy chưa cho sao chép tự động. Bạn chạm giữ vào link dưới đây để sao chép nhé:";
+            status.classList.add("bad");
+            status.classList.remove("hidden");
+            show.textContent = url;
+            show.classList.remove("hidden");
+          });
+        });
+      }
+
       var API = "https://mimi-premium-api.jaboz-bot.workers.dev";
       var STORE_KEY = "mimi_closed_test_email";
       var POLL_MS = 5000;
@@ -273,8 +461,9 @@
         stopPolling();
         currentEmail = email;
         setEmailText(email);
-        if (links && links.optInWebUrl) document.getElementById("optInBtn").href = links.optInWebUrl;
-        if (links && links.optInAndroidUrl) document.getElementById("storeBtn").href = links.optInAndroidUrl;
+        // Links are driven only by CLOSED_TESTING_APPROVED above. The server still returns the
+        // closed-testing opt-in URL, which shows 404 until Google approves Closed Testing - Alpha.
+        applyDownloadLinks();
         show(addedCard);
       }
 
@@ -409,6 +598,9 @@
         }
       });
 
+      setupInAppBanner();
+      applyDownloadLinks();
+      setupCopyButton();
       checkSaved();
     })();
   </script>
