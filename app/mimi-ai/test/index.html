@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#2a1245" />
+  <meta name="robots" content="noindex" />
+  <title>Đăng ký thử nghiệm Mimi AI trên Google Play</title>
+  <meta name="description" content="Đăng ký Gmail để tham gia thử nghiệm ứng dụng Mimi AI trên Google Play." />
+  <link rel="icon" type="image/png" href="../icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pink: #e84393;
+      --pink-soft: #f9a8d4;
+      --purple: #7c3aed;
+      --purple-deep: #5b21b6;
+      --plum: #2a1245;
+      --card: rgba(255, 255, 255, 0.07);
+      --card-line: rgba(255, 255, 255, 0.14);
+      --text: #f6f0ff;
+      --muted: #cfc2e6;
+      --green: #34d399;
+      --green-deep: #059669;
+      --danger: #fda4af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: Roboto, "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      background:
+        radial-gradient(120% 70% at 50% -10%, rgba(232, 67, 147, 0.38), transparent 60%),
+        radial-gradient(90% 60% at 100% 100%, rgba(124, 58, 237, 0.45), transparent 65%),
+        linear-gradient(180deg, #3b1760 0%, var(--plum) 45%, #1c0b30 100%);
+      background-attachment: fixed;
+      padding: 24px 16px calc(32px + env(safe-area-inset-bottom));
+    }
+    .wrap { max-width: 460px; margin: 0 auto; }
+    .brand { text-align: center; margin-bottom: 18px; }
+    .brand img {
+      width: 92px; height: 92px; border-radius: 24px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    h1 { font-size: 1.45rem; line-height: 1.3; margin-top: 14px; font-weight: 700; }
+    .lead { color: var(--muted); font-size: 0.96rem; margin-top: 6px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-line);
+      border-radius: 22px;
+      padding: 20px 18px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+    }
+    .card + .card { margin-top: 14px; }
+    h2 { font-size: 1.05rem; margin-bottom: 12px; }
+    ol.steps { list-style: none; counter-reset: step; }
+    ol.steps > li {
+      counter-increment: step;
+      position: relative;
+      padding-left: 42px;
+      margin-bottom: 14px;
+      font-size: 0.97rem;
+    }
+    ol.steps > li:last-child { margin-bottom: 0; }
+    ol.steps > li::before {
+      content: counter(step);
+      position: absolute; left: 0; top: 0;
+      width: 30px; height: 30px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.92rem; color: #fff;
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+    }
+    details.help { margin-top: 6px; }
+    details.help summary {
+      cursor: pointer; color: var(--pink-soft); font-size: 0.88rem;
+      list-style: none; display: inline-flex; align-items: center; gap: 4px;
+    }
+    details.help summary::-webkit-details-marker { display: none; }
+    details.help summary::before { content: "ⓘ"; font-size: 0.9rem; }
+    details.help p { margin-top: 6px; color: var(--muted); font-size: 0.88rem; }
+    label { display: block; font-weight: 500; margin-bottom: 8px; font-size: 0.95rem; }
+    input[type="email"] {
+      width: 100%;
+      font: inherit; font-size: 1.05rem;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 14px 14px;
+      outline: none;
+    }
+    input[type="email"]::placeholder { color: rgba(255, 255, 255, 0.45); }
+    input[type="email"]:focus { border-color: var(--pink-soft); box-shadow: 0 0 0 3px rgba(232, 67, 147, 0.25); }
+    .tip { margin-top: 8px; font-size: 0.88rem; color: #fde68a; }
+    .msg { margin-top: 10px; font-size: 0.92rem; color: var(--danger); }
+    .btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      width: 100%;
+      font: inherit; font-weight: 700; font-size: 1.02rem;
+      text-align: center; text-decoration: none;
+      border: 0; border-radius: 16px;
+      padding: 15px 16px;
+      cursor: pointer;
+      color: #fff;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn[disabled] { opacity: 0.65; cursor: default; }
+    .btn-primary {
+      margin-top: 14px;
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      box-shadow: 0 8px 22px rgba(232, 67, 147, 0.32);
+    }
+    .btn-green { background: linear-gradient(135deg, #10b981, var(--green-deep)); box-shadow: 0 8px 22px rgba(16, 185, 129, 0.28); }
+    .btn-play { background: #fff; color: #1f1f1f; margin-top: 10px; }
+    .btn .gplay { width: 22px; height: 22px; flex: none; }
+    .linkbtn {
+      display: block; margin: 16px auto 0; background: none; border: 0;
+      color: var(--pink-soft); font: inherit; font-size: 0.92rem;
+      text-decoration: underline; cursor: pointer;
+    }
+    .state { text-align: center; }
+    .state p { font-size: 0.98rem; }
+    .state .email { font-weight: 700; word-break: break-all; }
+    .spinner {
+      width: 52px; height: 52px; margin: 4px auto 14px;
+      border-radius: 50%;
+      border: 5px solid rgba(255, 255, 255, 0.18);
+      border-top-color: var(--pink-soft);
+      animation: spin 0.9s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .check {
+      width: 64px; height: 64px; margin: 2px auto 14px; border-radius: 50%;
+      background: rgba(52, 211, 153, 0.16);
+      border: 2px solid var(--green);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .check svg { width: 34px; height: 34px; }
+    .added-title { color: var(--green); font-weight: 700; font-size: 1.08rem !important; margin-bottom: 6px; }
+    .next { text-align: left; margin-top: 18px; }
+    .next .hint { color: var(--muted); font-size: 0.88rem; margin: 6px 2px 12px; }
+    .sub { color: var(--muted); font-size: 0.88rem; margin-top: 10px; }
+    .hidden { display: none !important; }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 18px; }
+    footer a { color: var(--pink-soft); }
+    @media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2s; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="brand">
+      <img src="../icon.png" width="92" height="92" alt="Biểu tượng Mimi AI" />
+      <h1>Đăng ký thử nghiệm Mimi AI trên Google Play</h1>
+      <p class="lead">Chỉ cần nhập Gmail, hệ thống sẽ tự thêm bạn vào danh sách thử nghiệm.</p>
+    </header>
+
+    <section class="card" aria-labelledby="stepsTitle">
+      <h2 id="stepsTitle">Cách tham gia (3 bước)</h2>
+      <ol class="steps">
+        <li>
+          Nhập địa chỉ <b>Gmail</b> đang đăng nhập CH Play trên điện thoại.
+          <details class="help">
+            <summary>Không nhớ Gmail?</summary>
+            <p>Không nhớ Gmail? Mở CH Play → chạm ảnh đại diện góc trên phải là thấy ngay dòng <code>@gmail.com</code>.</p>
+          </details>
+        </li>
+        <li>Hệ thống tự động thêm Gmail của bạn vào danh sách thử nghiệm Google Play (mất khoảng <b>1–2 phút</b>).</li>
+        <li>Bấm nút <b>Tham gia thử nghiệm</b> rồi <b>Tải Mimi AI trên CH Play</b>.</li>
+      </ol>
+    </section>
+
+    <section class="card" id="formCard">
+      <form id="signupForm" novalidate>
+        <label for="email">Gmail của bạn</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="tenban@gmail.com" maxlength="120" required />
+        <p class="tip hidden" id="domainTip">Lưu ý: hãy dùng đúng tài khoản Google (thường là địa chỉ <b>@gmail.com</b>) đang đăng nhập CH Play trên điện thoại.</p>
+        <p class="msg hidden" id="formMsg" role="alert"></p>
+        <button class="btn btn-primary" id="submitBtn" type="submit">Đăng ký thử nghiệm</button>
+      </form>
+    </section>
+
+    <section class="card state hidden" id="pendingCard" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Đã nhận Gmail <span class="email" data-email></span>! Hệ thống đang tự động thêm vào danh sách thử nghiệm Google Play (thường mất 1–2 phút). Bạn có thể giữ nguyên trang này, nút tải sẽ tự mở ngay khi xong.</p>
+      <p class="sub" id="pendingNote"></p>
+      <button class="linkbtn" type="button" data-reset>Đăng ký thêm Gmail khác</button>
+    </section>
+
+    <section class="card state hidden" id="addedCard" aria-live="polite">
+      <div class="check" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      </div>
+      <p class="added-title">Gmail <span class="email" data-email></span> đã được thêm vào danh sách thử nghiệm!</p>
+      <p class="sub" id="addedNote">Đã có trong danh sách thử nghiệm. Làm tiếp 2 bước dưới đây để cài Mimi AI từ Google Play.</p>
+      <div class="next">
+        <a class="btn btn-green" id="optInBtn" href="https://play.google.com/apps/testing/com.jaboz.mimi" target="_blank" rel="noopener">Bước 1: Tham gia thử nghiệm trên Google Play</a>
+        <p class="hint">Bấm <b>“Trở thành người thử nghiệm”</b> (Become a tester) trên trang Google Play vừa mở.</p>
+        <a class="btn btn-play" id="storeBtn" href="https://play.google.com/store/apps/details?id=com.jaboz.mimi" target="_blank" rel="noopener">
+          <svg class="gplay" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d3ff" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7l-.1.1z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7 0L17 15.6z"/><path fill="#00f076" d="M17 8.4L5.3 1.8C4.6 1.4 4 1.4 3.6 1.8l10 10L17 8.4z"/></svg>
+          Bước 2: Tải Mimi AI trên CH Play
+        </a>
+      </div>
+      <button class="linkbtn" type="button" data-reset>Đăng ký thêm Gmail khác</button>
+    </section>
+
+    <footer>
+      Mimi AI · <a href="../privacy.html">Chính sách bảo mật</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+      var API = "https://mimi-premium-api.jaboz-bot.workers.dev";
+      var STORE_KEY = "mimi_closed_test_email";
+      var POLL_MS = 5000;
+      var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      var INVALID_MSG = "Vui lòng nhập đúng địa chỉ Gmail đang đăng nhập CH Play trên điện thoại.";
+
+      var formCard = document.getElementById("formCard");
+      var pendingCard = document.getElementById("pendingCard");
+      var addedCard = document.getElementById("addedCard");
+      var form = document.getElementById("signupForm");
+      var input = document.getElementById("email");
+      var submitBtn = document.getElementById("submitBtn");
+      var formMsg = document.getElementById("formMsg");
+      var domainTip = document.getElementById("domainTip");
+      var pendingNote = document.getElementById("pendingNote");
+
+      var pollTimer = null;
+      var currentEmail = "";
+      var pollStartedAt = 0;
+
+      function normalize(v) { return String(v || "").trim().toLowerCase(); }
+
+      function saveEmail(email) { try { localStorage.setItem(STORE_KEY, email); } catch (e) {} }
+      function loadEmail() { try { return normalize(localStorage.getItem(STORE_KEY)); } catch (e) { return ""; } }
+      function clearEmail() { try { localStorage.removeItem(STORE_KEY); } catch (e) {} }
+
+      function stopPolling() { if (pollTimer) { clearTimeout(pollTimer); pollTimer = null; } }
+
+      function show(card) {
+        [formCard, pendingCard, addedCard].forEach(function (c) { c.classList.toggle("hidden", c !== card); });
+      }
+
+      function setEmailText(email) {
+        var nodes = document.querySelectorAll("[data-email]");
+        for (var i = 0; i < nodes.length; i++) nodes[i].textContent = email;
+      }
+
+      function showFormError(msg) {
+        formMsg.textContent = msg;
+        formMsg.classList.remove("hidden");
+      }
+      function clearFormError() { formMsg.textContent = ""; formMsg.classList.add("hidden"); }
+
+      function showPending(email, note) {
+        currentEmail = email;
+        setEmailText(email);
+        pendingNote.textContent = note || "";
+        show(pendingCard);
+      }
+
+      function showAdded(email, links) {
+        stopPolling();
+        currentEmail = email;
+        setEmailText(email);
+        if (links && links.optInWebUrl) document.getElementById("optInBtn").href = links.optInWebUrl;
+        if (links && links.optInAndroidUrl) document.getElementById("storeBtn").href = links.optInAndroidUrl;
+        show(addedCard);
+      }
+
+      function resetForm() {
+        stopPolling();
+        clearEmail();
+        currentEmail = "";
+        input.value = "";
+        clearFormError();
+        domainTip.classList.add("hidden");
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Đăng ký thử nghiệm";
+        show(formCard);
+        try { input.focus(); } catch (e) {}
+      }
+
+      function fetchJson(url, options) {
+        return fetch(url, options).then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            return { status: res.status, data: data || {} };
+          });
+        });
+      }
+
+      function schedulePoll() {
+        stopPolling();
+        pollTimer = setTimeout(pollOnce, POLL_MS);
+      }
+
+      function pollOnce() {
+        var email = currentEmail;
+        if (!email) return;
+        fetchJson(API + "/api/closed-test/status?email=" + encodeURIComponent(email), { method: "GET", cache: "no-store" })
+          .then(function (r) {
+            if (email !== currentEmail) return;
+            var st = r.data && r.data.status;
+            if (st === "added") { showAdded(email, r.data); return; }
+            if (st === "not_found") {
+              stopPolling();
+              clearEmail();
+              show(formCard);
+              input.value = email;
+              showFormError("Chưa thấy đăng ký cho Gmail này. Vui lòng bấm Đăng ký thử nghiệm lại.");
+              return;
+            }
+            if (Date.now() - pollStartedAt > 10 * 60 * 1000) {
+              pendingNote.textContent = "Lâu hơn dự kiến một chút. Bạn cứ giữ trang này, hoặc quay lại sau ít phút — trang sẽ tự kiểm tra lại.";
+            }
+            schedulePoll();
+          })
+          .catch(function () {
+            if (email !== currentEmail) return;
+            pendingNote.textContent = "Mạng đang chập chờn, trang sẽ tự thử lại...";
+            schedulePoll();
+          });
+      }
+
+      function startPending(email, data) {
+        saveEmail(email);
+        if (data && data.status === "added") { showAdded(email, data); return; }
+        showPending(email, "");
+        pollStartedAt = Date.now();
+        schedulePoll();
+      }
+
+      function checkSaved() {
+        var email = loadEmail();
+        if (!email || !EMAIL_RE.test(email)) return;
+        currentEmail = email;
+        fetchJson(API + "/api/closed-test/status?email=" + encodeURIComponent(email), { method: "GET", cache: "no-store" })
+          .then(function (r) {
+            if (email !== currentEmail) return;
+            var st = r.data && r.data.status;
+            if (st === "added") { showAdded(email, r.data); }
+            else if (st === "pending") { showPending(email, ""); pollStartedAt = Date.now(); schedulePoll(); }
+            else if (st === "not_found") { clearEmail(); currentEmail = ""; input.value = email; show(formCard); }
+          })
+          .catch(function () {
+            // Offline on return: keep the saved email and show pending so polling can resume.
+            if (email !== currentEmail) return;
+            showPending(email, "Mạng đang chập chờn, trang sẽ tự thử lại...");
+            pollStartedAt = Date.now();
+            schedulePoll();
+          });
+      }
+
+      input.addEventListener("input", function () {
+        clearFormError();
+        var v = normalize(input.value);
+        var at = v.lastIndexOf("@");
+        var domain = at >= 0 ? v.slice(at + 1) : "";
+        var showTip = domain.indexOf(".") > 0 && domain !== "gmail.com" && domain !== "googlemail.com";
+        domainTip.classList.toggle("hidden", !showTip);
+      });
+
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var email = normalize(input.value);
+        if (!email || email.length > 120 || !EMAIL_RE.test(email)) {
+          showFormError(INVALID_MSG);
+          input.focus();
+          return;
+        }
+        clearFormError();
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Đang gửi...";
+        fetchJson(API + "/api/closed-test/register", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email })
+        }).then(function (r) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Đăng ký thử nghiệm";
+          if (r.status >= 200 && r.status < 300 && r.data && r.data.ok) {
+            startPending(email, r.data);
+            return;
+          }
+          showFormError((r.data && r.data.error) || "Chưa gửi được lúc này. Vui lòng thử lại sau ít phút.");
+        }).catch(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Đăng ký thử nghiệm";
+          showFormError("Không kết nối được máy chủ. Vui lòng kiểm tra mạng rồi thử lại.");
+        });
+      });
+
+      var resets = document.querySelectorAll("[data-reset]");
+      for (var i = 0; i < resets.length; i++) resets[i].addEventListener("click", resetForm);
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "visible" && currentEmail && !pendingCard.classList.contains("hidden")) {
+          pollOnce();
+        }
+      });
+
+      checkSaved();
+    })();
+  </script>
+</body>
+</html>
