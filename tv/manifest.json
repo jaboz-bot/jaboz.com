@@ -1,17 +1,17 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 9,
-    "versionName": "1.2.6",
+    "versionCode": 10,
+    "versionName": "1.2.7",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "bb516f76bcbf1ecc5321f1782fa8133e0bd00bc87b443ff85ee6d25cf4fadafe",
-    "changelog": "Cải thiện chuyển về TV GIA ĐÌNH và hỗ trợ nút micro trên điều khiển trong mọi ứng dụng."
+    "sha256": "0aa35bd290119325b51dde7a46449f1e01fc58b3b0122c0b72ec062bd4f2f347",
+    "changelog": "Nút Micro nhỏ gọn, giữ để nói và tự tắt khi không nói; nhận dạng kênh tốt hơn. Nút Home mở ngay TV GIA ĐÌNH."
   },
   "vnMovies": {
-    "versionCode": 9,
-    "versionName": "1.2.6",
+    "versionCode": 10,
+    "versionName": "1.2.7",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "bb516f76bcbf1ecc5321f1782fa8133e0bd00bc87b443ff85ee6d25cf4fadafe",
-    "changelog": "Cải thiện chuyển về TV GIA ĐÌNH và hỗ trợ nút micro trên điều khiển trong mọi ứng dụng."
+    "sha256": "0aa35bd290119325b51dde7a46449f1e01fc58b3b0122c0b72ec062bd4f2f347",
+    "changelog": "Nút Micro nhỏ gọn, giữ để nói và tự tắt khi không nói; nhận dạng kênh tốt hơn. Nút Home mở ngay TV GIA ĐÌNH."
   }
 }
