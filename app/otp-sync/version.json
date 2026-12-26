@@ -2,7 +2,7 @@
   "versionCode": 11,
   "versionName": "1.1.9",
   "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=11",
-  "sha256": "a5cc26c3857e28b444905503aa4e89c41ac9c47f60e8f9adae9be59605d2dc73",
+  "sha256": "6cdf0deda63c00b1740c9036cd700aa8593100d94557e96dd0a1d7f05a12d5a5",
   "size": 3446641,
-  "notes": "1.1.9: Lọc đúng 1 SIM (mặc định số 0978624613 hoặc chọn SIM 1/SIM 2), bỏ danh sách ngân hàng Hàn Quốc, mặc định chỉ chuyển SMS có mã OTP và chặn tin quảng cáo/thông báo."
+  "notes": "1.1.9: Lọc đúng 1 SIM (mặc định số 0978624613 hoặc chọn SIM 1/SIM 2), bỏ danh sách ngân hàng Hàn Quốc, gộp gọn còn 1 công tắc duy nhất 'Chỉ gửi tin có mã OTP' (mặc định BẬT, chặn tin quảng cáo) và thiết kế lại giao diện Cài đặt dạng thẻ Material 3 gọn đẹp."
 }

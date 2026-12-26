@@ -108,7 +108,7 @@
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/otp-sync/icon.png",
       "screenshots": [],
-      "releaseNotes": "1.1.9: Lọc đúng 1 SIM (mặc định số 0978624613 hoặc chọn SIM 1/SIM 2), bỏ danh sách ngân hàng Hàn Quốc, mặc định chỉ chuyển SMS có mã OTP và chặn tin quảng cáo/thông báo.",
+      "releaseNotes": "1.1.9: Lọc đúng 1 SIM (mặc định số 0978624613 hoặc chọn SIM 1/SIM 2), bỏ danh sách ngân hàng Hàn Quốc, gộp gọn còn 1 công tắc duy nhất 'Chỉ gửi tin có mã OTP' (mặc định BẬT, chặn tin quảng cáo) và thiết kế lại giao diện Cài đặt dạng thẻ Material 3 gọn đẹp.",
       "details": [
         "Một app dùng cho cả máy A (gửi mã) và máy B (nhận mã)",
         "Ghép đôi bằng mã QR cố định theo máy, có nút Tải ảnh QR và Chia sẻ",
