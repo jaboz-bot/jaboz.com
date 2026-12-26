@@ -1,11 +1,11 @@
 {
-  "versionCode": 109,
-  "versionName": "1.1.107",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=109",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=109",
-  "sha256": "95ae406d369ca2d57062e1326fb66f52a979976e0c744b428cb8f2de941f1846",
+  "versionCode": 110,
+  "versionName": "1.1.108",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=110",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=110",
+  "sha256": "ac7c4b0f94fc62f5e1c2c3a948541004aa28694760d422b95fda718dab1b3710",
   "size": 4873202,
-  "notes": "Miễn phí cho nhóm Thử nghiệm khép kín trên Google Play: nhập Gmail đã đăng ký thử nghiệm trong mục Mimi Premium để dùng miễn phí trong thời gian thử nghiệm; khi phát hành chính thức sẽ tự chuyển sang 3 ngày dùng thử.",
-  "releasedAt": "2026-12-26T18:09:00+09:00",
-  "changelog": "Miễn phí cho nhóm Thử nghiệm khép kín trên Google Play: nhập Gmail đã đăng ký thử nghiệm trong mục Mimi Premium để dùng miễn phí trong thời gian thử nghiệm; khi phát hành chính thức sẽ tự chuyển sang 3 ngày dùng thử."
+  "notes": "Mimi nghe rõ hơn khi nói ở khoảng cách bình thường trong phòng yên tĩnh, không cần dí sát vào micro; giữ nguyên chống vọng, micro tai nghe Bluetooth và bộ lọc tiếng ồn.",
+  "releasedAt": "2026-12-27T01:14:44+09:00",
+  "changelog": "Mimi nghe rõ hơn khi nói ở khoảng cách bình thường trong phòng yên tĩnh, không cần dí sát vào micro; giữ nguyên chống vọng, micro tai nghe Bluetooth và bộ lọc tiếng ồn."
 }
