@@ -1,11 +1,11 @@
 {
-  "versionCode": 108,
-  "versionName": "1.1.106",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=108",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=108",
-  "sha256": "86333fd2a163dc45dce49242e7ef5ced1427ecac488392b66109111d2d9c44e9",
-  "size": 4873210,
-  "notes": "Bé Mimi nổi: menu khi nhấn giữ chỉ còn một nút Mở chat, đã bỏ Nhìn quanh và Ẩn; cửa sổ menu được thu gọn, bấm Mở chat hoặc bấm vào vùng trống sẽ tự đóng menu; kéo Mimi xuống dấu ✕ để tắt hẳn vẫn giữ nguyên.",
-  "releasedAt": "2026-12-25T19:20:00+09:00",
-  "changelog": "Bé Mimi nổi: menu khi nhấn giữ chỉ còn một nút Mở chat, đã bỏ Nhìn quanh và Ẩn; cửa sổ menu được thu gọn, bấm Mở chat hoặc bấm vào vùng trống sẽ tự đóng menu; kéo Mimi xuống dấu ✕ để tắt hẳn vẫn giữ nguyên."
+  "versionCode": 109,
+  "versionName": "1.1.107",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=109",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=109",
+  "sha256": "95ae406d369ca2d57062e1326fb66f52a979976e0c744b428cb8f2de941f1846",
+  "size": 4873202,
+  "notes": "Miễn phí cho nhóm Thử nghiệm khép kín trên Google Play: nhập Gmail đã đăng ký thử nghiệm trong mục Mimi Premium để dùng miễn phí trong thời gian thử nghiệm; khi phát hành chính thức sẽ tự chuyển sang 3 ngày dùng thử.",
+  "releasedAt": "2026-12-26T18:09:00+09:00",
+  "changelog": "Miễn phí cho nhóm Thử nghiệm khép kín trên Google Play: nhập Gmail đã đăng ký thử nghiệm trong mục Mimi Premium để dùng miễn phí trong thời gian thử nghiệm; khi phát hành chính thức sẽ tự chuyển sang 3 ngày dùng thử."
 }
