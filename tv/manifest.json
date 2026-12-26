@@ -1,17 +1,17 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 7,
-    "versionName": "1.2.4",
+    "versionCode": 8,
+    "versionName": "1.2.5",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "b8bbad68bb2f8c14eb59d852d9a410fd3532ae02d3199bf7d95c61da655c13cd",
-    "changelog": "Cải thiện việc mở TV GIA ĐÌNH khi bật TV và chuyển khỏi giao diện Xiaomi."
+    "sha256": "2e0a2566827e469d04f87fd5171253c6eb56014782c54ac239305a8c06098e15",
+    "changelog": "Thêm tìm kiếm bằng giọng nói tiếng Việt để mở kênh TV hoặc tìm video trên YouTube."
   },
   "vnMovies": {
-    "versionCode": 7,
-    "versionName": "1.2.4",
+    "versionCode": 8,
+    "versionName": "1.2.5",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "b8bbad68bb2f8c14eb59d852d9a410fd3532ae02d3199bf7d95c61da655c13cd",
-    "changelog": "Cải thiện việc mở TV GIA ĐÌNH khi bật TV và chuyển khỏi giao diện Xiaomi."
+    "sha256": "2e0a2566827e469d04f87fd5171253c6eb56014782c54ac239305a8c06098e15",
+    "changelog": "Thêm tìm kiếm bằng giọng nói tiếng Việt để mở kênh TV hoặc tìm video trên YouTube."
   }
 }
