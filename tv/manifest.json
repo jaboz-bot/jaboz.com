@@ -1,17 +1,17 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 5,
-    "versionName": "1.2.2",
+    "versionCode": 6,
+    "versionName": "1.2.3",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "c2e003df8b448fa2153035bb1d89afb4a9b1cb4d8f8f4cee27361a0bc9d6cb57",
-    "changelog": "Giao diện mới, chỉ giữ truyền hình và YouTube, tìm kiếm bằng giọng nói và mở nhanh Tailscale."
+    "sha256": "0c83d204d3ceb826140d71f6a77272b78fe9398f73664c7e42c2a7d82ff2321e",
+    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và cải thiện hiển thị."
   },
   "vnMovies": {
-    "versionCode": 5,
-    "versionName": "1.2.2",
+    "versionCode": 6,
+    "versionName": "1.2.3",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "c2e003df8b448fa2153035bb1d89afb4a9b1cb4d8f8f4cee27361a0bc9d6cb57",
-    "changelog": "Giao diện mới, chỉ giữ truyền hình và YouTube, tìm kiếm bằng giọng nói và mở nhanh Tailscale."
+    "sha256": "0c83d204d3ceb826140d71f6a77272b78fe9398f73664c7e42c2a7d82ff2321e",
+    "changelog": "Sửa nút Giọng nói, hỗ trợ nút micro trên remote và cải thiện hiển thị."
   }
 }
