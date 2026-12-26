@@ -1,17 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 10,
-    "versionName": "1.2.7",
+    "versionCode": 12,
+    "versionName": "1.2.9",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "0aa35bd290119325b51dde7a46449f1e01fc58b3b0122c0b72ec062bd4f2f347",
-    "changelog": "Nút Micro nhỏ gọn, giữ để nói và tự tắt khi không nói; nhận dạng kênh tốt hơn. Nút Home mở ngay TV GIA ĐÌNH."
+    "sha256": "ed61a13af9eab845be4a3e758660a11b1dbffb0d71c9b76eac8cc1f55f08aa4c",
+    "changelog": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật.",
+    "size": 3646115,
+    "notes": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật."
   },
   "vnMovies": {
-    "versionCode": 10,
-    "versionName": "1.2.7",
+    "versionCode": 12,
+    "versionName": "1.2.9",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "0aa35bd290119325b51dde7a46449f1e01fc58b3b0122c0b72ec062bd4f2f347",
-    "changelog": "Nút Micro nhỏ gọn, giữ để nói và tự tắt khi không nói; nhận dạng kênh tốt hơn. Nút Home mở ngay TV GIA ĐÌNH."
+    "sha256": "ed61a13af9eab845be4a3e758660a11b1dbffb0d71c9b76eac8cc1f55f08aa4c",
+    "changelog": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật.",
+    "size": 3646115,
+    "notes": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật."
   }
 }
