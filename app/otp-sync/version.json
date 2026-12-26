@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=10",
-  "sha256": "2e1578626a03ab12d95b4d383ca8db6b380248a768f9d2a1d6fbc5677943d927",
-  "size": 3446589,
-  "notes": "1.1.8: Đổi icon ứng dụng sang Tông 1 (Cam hoàng hôn – Vàng). Giữ nguyên toàn bộ tính năng 1.1.7."
+  "versionCode": 11,
+  "versionName": "1.1.9",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=11",
+  "sha256": "a5cc26c3857e28b444905503aa4e89c41ac9c47f60e8f9adae9be59605d2dc73",
+  "size": 3446641,
+  "notes": "1.1.9: Lọc đúng 1 SIM (mặc định số 0978624613 hoặc chọn SIM 1/SIM 2), bỏ danh sách ngân hàng Hàn Quốc, mặc định chỉ chuyển SMS có mã OTP và chặn tin quảng cáo/thông báo."
 }
