@@ -1,11 +1,11 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1.108",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=110",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=110",
-  "sha256": "ac7c4b0f94fc62f5e1c2c3a948541004aa28694760d422b95fda718dab1b3710",
-  "size": 4873202,
-  "notes": "Mimi nghe rõ hơn khi nói ở khoảng cách bình thường trong phòng yên tĩnh, không cần dí sát vào micro; giữ nguyên chống vọng, micro tai nghe Bluetooth và bộ lọc tiếng ồn.",
-  "releasedAt": "2026-12-27T01:14:44+09:00",
-  "changelog": "Mimi nghe rõ hơn khi nói ở khoảng cách bình thường trong phòng yên tĩnh, không cần dí sát vào micro; giữ nguyên chống vọng, micro tai nghe Bluetooth và bộ lọc tiếng ồn."
+  "versionCode": 111,
+  "versionName": "1.1.109",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=111",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=111",
+  "sha256": "91c6126697aac5d25d5e9ed8cf2fd99939c928870524e4f87bc20e5e600d15ba",
+  "size": 4922354,
+  "notes": "Ảnh trong Chat giữ nguyên tỷ lệ dọc và ngang; chạm vào ảnh để xem toàn màn hình và phóng to. Gửi tối đa 6 ảnh mỗi lần, gộp thành một cụm ảnh gọn gàng.",
+  "releasedAt": "2026-12-27T01:29:28+09:00",
+  "changelog": "Ảnh trong Chat giữ nguyên tỷ lệ dọc và ngang; chạm vào ảnh để xem toàn màn hình và phóng to. Gửi tối đa 6 ảnh mỗi lần, gộp thành một cụm ảnh gọn gàng."
 }
