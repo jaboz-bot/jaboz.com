@@ -1,0 +1,17 @@
+{
+  "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
+  "vnTv": {
+    "versionCode": 2,
+    "versionName": "1.1",
+    "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
+    "sha256": "265cf50d1a9026f371812c8b54678b53bff53aba0e43ea6c6f4aa54b6241bdf9",
+    "changelog": "Tự động cập nhật kênh và ứng dụng. Điều khiển hoàn toàn bằng 4 phím hướng và nút OK."
+  },
+  "vnMovies": {
+    "versionCode": 2,
+    "versionName": "1.1",
+    "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
+    "sha256": "265cf50d1a9026f371812c8b54678b53bff53aba0e43ea6c6f4aa54b6241bdf9",
+    "changelog": "Tự động cập nhật kênh và ứng dụng. Điều khiển hoàn toàn bằng 4 phím hướng và nút OK."
+  }
+}
