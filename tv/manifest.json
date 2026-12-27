@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 18,
-    "versionName": "1.2.15",
+    "versionCode": 19,
+    "versionName": "1.2.16",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "827c5cf56286ca08904111146ed8d2cf0064c1ce93d5743a1ae616802e3a4c8c",
-    "changelog": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo.",
-    "size": 6363532,
-    "notes": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo."
+    "sha256": "1b32f224a217d2b213361002ba5c0bb9ba3e65df7013ee588d4d77abc502a25c",
+    "changelog": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ.",
+    "size": 6357463,
+    "notes": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ."
   },
   "vnMovies": {
-    "versionCode": 18,
-    "versionName": "1.2.15",
+    "versionCode": 19,
+    "versionName": "1.2.16",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "827c5cf56286ca08904111146ed8d2cf0064c1ce93d5743a1ae616802e3a4c8c",
-    "changelog": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo.",
-    "size": 6363532,
-    "notes": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo."
+    "sha256": "1b32f224a217d2b213361002ba5c0bb9ba3e65df7013ee588d4d77abc502a25c",
+    "changelog": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ.",
+    "size": 6357463,
+    "notes": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ."
   }
 }
