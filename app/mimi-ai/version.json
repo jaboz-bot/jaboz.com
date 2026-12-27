@@ -1,11 +1,11 @@
 {
-  "versionCode": 118,
-  "versionName": "1.1.116",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=118",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=118",
-  "sha256": "a5ca92080312d2c19812b09bb4645cfdb5089a94765db1464c74ab4e8091806e",
-  "size": 4988694,
-  "notes": "Vầng sáng xanh bạc hà mềm mại với gợn sóng gọn khi Mimi lắng nghe và trả lời. Khi rảnh, Mimi thỉnh thoảng dịch chuyển sang vị trí khác trong làn khói trắng hồng.",
-  "releasedAt": "2026-12-27T23:18:09+07:00",
-  "changelog": "Vầng sáng xanh bạc hà mềm mại với gợn sóng gọn khi Mimi lắng nghe và trả lời. Khi rảnh, Mimi thỉnh thoảng dịch chuyển sang vị trí khác trong làn khói trắng hồng."
+  "versionCode": 119,
+  "versionName": "1.1.117",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=119",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=119",
+  "sha256": "ac8bc61dd0db2d536434b4dc28fbac83c2a423440ddb75d2bad019d4bf49fb2c",
+  "size": 4988698,
+  "notes": "Ngắt lời Mimi bằng giọng nói dễ hơn trên cả loa ngoài và tai nghe Bluetooth, đồng thời vẫn chống việc Mimi tự ngắt lời do tiếng vọng.",
+  "releasedAt": "2026-12-27T23:32:58+07:00",
+  "changelog": "Ngắt lời Mimi bằng giọng nói dễ hơn trên cả loa ngoài và tai nghe Bluetooth, đồng thời vẫn chống việc Mimi tự ngắt lời do tiếng vọng."
 }
