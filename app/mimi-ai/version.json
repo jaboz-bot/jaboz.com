@@ -1,11 +1,11 @@
 {
-  "versionCode": 111,
-  "versionName": "1.1.109",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=111",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=111",
-  "sha256": "91c6126697aac5d25d5e9ed8cf2fd99939c928870524e4f87bc20e5e600d15ba",
-  "size": 4922354,
-  "notes": "Ảnh trong Chat giữ nguyên tỷ lệ dọc và ngang; chạm vào ảnh để xem toàn màn hình và phóng to. Gửi tối đa 6 ảnh mỗi lần, gộp thành một cụm ảnh gọn gàng.",
-  "releasedAt": "2026-12-27T01:29:28+09:00",
-  "changelog": "Ảnh trong Chat giữ nguyên tỷ lệ dọc và ngang; chạm vào ảnh để xem toàn màn hình và phóng to. Gửi tối đa 6 ảnh mỗi lần, gộp thành một cụm ảnh gọn gàng."
+  "versionCode": 112,
+  "versionName": "1.1.110",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=112",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=112",
+  "sha256": "211361022eea22f713b1135aef6b439281efb5afa4f00b0be0116a653c582b1e",
+  "size": 4955882,
+  "notes": "Trí nhớ tự học v2 với tab trượt ngang thêm/sửa/xóa và chế độ Tạm thời; Nhắc việc của Mimi và tóm tắt cuối ngày; tra cứu nền 0ms độ trễ; tối ưu tốc độ trả lời; sửa ghép nối QR & truyền tin 2 Mimi tự nhiên; độ nhạy micro Tự động mặc định; hỗ trợ riêng bong bóng & chạy nền cho Android 8–10.",
+  "releasedAt": "2026-12-27T17:26:00+09:00",
+  "changelog": "Trí nhớ tự học v2 với tab trượt ngang thêm/sửa/xóa và chế độ Tạm thời; Nhắc việc của Mimi và tóm tắt cuối ngày; tra cứu nền 0ms độ trễ; tối ưu tốc độ trả lời; sửa ghép nối QR & truyền tin 2 Mimi tự nhiên; độ nhạy micro Tự động mặc định; hỗ trợ riêng bong bóng & chạy nền cho Android 8–10."
 }
