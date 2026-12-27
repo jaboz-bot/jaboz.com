@@ -1,11 +1,11 @@
 {
-  "versionCode": 114,
-  "versionName": "1.1.112",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=114",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=114",
-  "sha256": "1a56db85237476568577b207ba036861e6de148251dfca17a78af5eadc3f294e",
+  "versionCode": 115,
+  "versionName": "1.1.113",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=115",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=115",
+  "sha256": "23808c0fbfc2ebdc275ade3b7a5fb7a70e69e46029baa7edb613d3eb2080b52d",
   "size": 4972266,
-  "notes": "Tự động khởi động lại khi rảnh sau khi tải bản cập nhật Google Play mới, tự nhận biết người khác chen vào nói (2 lớp: đo độ cao giọng nói F0 siêu nhẹ trên máy + ngữ cảnh hội thoại) để xưng hô lịch sự và bảo vệ trí nhớ chủ nhân, gọi tên chủ nhân tự nhiên hơn, cùng đồng bộ phiên bản máy lên trang quản trị.",
-  "releasedAt": "2026-12-27T17:45:00+07:00",
-  "changelog": "Tự động khởi động lại khi rảnh sau khi tải bản cập nhật Google Play mới, tự nhận biết người khác chen vào nói (2 lớp: đo độ cao giọng nói F0 siêu nhẹ trên máy + ngữ cảnh hội thoại) để xưng hô lịch sự và bảo vệ trí nhớ chủ nhân, gọi tên chủ nhân tự nhiên hơn, cùng đồng bộ phiên bản máy lên trang quản trị."
+  "notes": "Thay nhãn trạng thái bằng bong bóng sóng âm hoạt hình không chữ, nằm sát linh vật Mimi; hiển thị sóng âm khi nghe và nói, chấm tròn khi kết nối và biểu tượng khi tắt micro.",
+  "releasedAt": "2026-12-27T18:35:01+07:00",
+  "changelog": "Thay nhãn trạng thái bằng bong bóng sóng âm hoạt hình không chữ, nằm sát linh vật Mimi; hiển thị sóng âm khi nghe và nói, chấm tròn khi kết nối và biểu tượng khi tắt micro."
 }
