@@ -1,11 +1,11 @@
 {
-  "versionCode": 122,
-  "versionName": "1.1.120",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=122",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=122",
-  "sha256": "114671f34c3176abc462b25a0c2f3e0be93b15b3d7bc7b9033cc52c1917df910",
-  "size": 5071238,
-  "notes": "Thêm chế độ Gia đình & Trẻ em tùy chọn với hồ sơ và trí nhớ riêng, sổ từ vựng cho bé và mã PIN phụ huynh. Có thể gửi văn bản hoặc ảnh cho Mimi từ ứng dụng khác để dịch, tóm tắt, giải thích hoặc đọc to.",
-  "releasedAt": "2026-12-28T00:08:21+07:00",
-  "changelog": "Thêm chế độ Gia đình & Trẻ em tùy chọn với hồ sơ và trí nhớ riêng, sổ từ vựng cho bé và mã PIN phụ huynh. Có thể gửi văn bản hoặc ảnh cho Mimi từ ứng dụng khác để dịch, tóm tắt, giải thích hoặc đọc to."
+  "versionCode": 123,
+  "versionName": "1.1.121",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=123",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=123",
+  "sha256": "613d8bc2eedd18206b0964b70eb82d6fee8b94ea949f8a9a0525eabec7e4a2fb",
+  "size": 5071230,
+  "notes": "Sửa lỗi Mimi nổi không biến hóa và cho Mimi biến hóa sớm hơn. Thời gian dùng thử miễn phí tăng lên 14 ngày.",
+  "releasedAt": "2026-12-28T00:17:41+07:00",
+  "changelog": "Sửa lỗi Mimi nổi không biến hóa và cho Mimi biến hóa sớm hơn. Thời gian dùng thử miễn phí tăng lên 14 ngày."
 }
