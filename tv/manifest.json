@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 16,
-    "versionName": "1.2.13",
+    "versionCode": 17,
+    "versionName": "1.2.14",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "1d2a751ea2ffa750468b8d34471f7e6bd6104b82dfdee6a2c55d6849d015b0e0",
-    "changelog": "Sửa lỗi Broken pipe khi chuyển FPT Play sang TV: gửi theo từng phần, hiện tiến độ và tự kết nối lại, thử lại khi mất kết nối; Tailscale tự kết nối lại sau khi khởi động TV.",
-    "size": 6355252,
-    "notes": "Sửa lỗi Broken pipe khi chuyển FPT Play sang TV: gửi theo từng phần, hiện tiến độ và tự kết nối lại, thử lại khi mất kết nối; Tailscale tự kết nối lại sau khi khởi động TV."
+    "sha256": "7cc89a8999d06137a57d9b35c0da5f9b210a956b34f67b854b02329fd354b572",
+    "changelog": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng.",
+    "size": 6356655,
+    "notes": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng."
   },
   "vnMovies": {
-    "versionCode": 16,
-    "versionName": "1.2.13",
+    "versionCode": 17,
+    "versionName": "1.2.14",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "1d2a751ea2ffa750468b8d34471f7e6bd6104b82dfdee6a2c55d6849d015b0e0",
-    "changelog": "Sửa lỗi Broken pipe khi chuyển FPT Play sang TV: gửi theo từng phần, hiện tiến độ và tự kết nối lại, thử lại khi mất kết nối; Tailscale tự kết nối lại sau khi khởi động TV.",
-    "size": 6355252,
-    "notes": "Sửa lỗi Broken pipe khi chuyển FPT Play sang TV: gửi theo từng phần, hiện tiến độ và tự kết nối lại, thử lại khi mất kết nối; Tailscale tự kết nối lại sau khi khởi động TV."
+    "sha256": "7cc89a8999d06137a57d9b35c0da5f9b210a956b34f67b854b02329fd354b572",
+    "changelog": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng.",
+    "size": 6356655,
+    "notes": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng."
   }
 }
