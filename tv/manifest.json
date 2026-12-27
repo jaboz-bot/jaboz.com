@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 19,
-    "versionName": "1.2.16",
+    "versionCode": 20,
+    "versionName": "1.2.17",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "1b32f224a217d2b213361002ba5c0bb9ba3e65df7013ee588d4d77abc502a25c",
-    "changelog": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ.",
-    "size": 6357463,
-    "notes": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ."
+    "sha256": "2e10495ef698987e8432e63b7aa54722f960126611721447cba3d170af069e81",
+    "changelog": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV.",
+    "size": 6370590,
+    "notes": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV."
   },
   "vnMovies": {
-    "versionCode": 19,
-    "versionName": "1.2.16",
+    "versionCode": 20,
+    "versionName": "1.2.17",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "1b32f224a217d2b213361002ba5c0bb9ba3e65df7013ee588d4d77abc502a25c",
-    "changelog": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ.",
-    "size": 6357463,
-    "notes": "Tự bấm CONTINUE TO UPDATE trên hộp thoại cập nhật của Xiaomi, không bấm CANCEL UPDATE. Màn hình chính chỉ còn XEM TRUYỀN HÌNH và YOUTUBE ở hàng trên; FPT Play nằm ở hàng Ứng dụng & Tiện ích và được giữ lại khi dọn bộ nhớ."
+    "sha256": "2e10495ef698987e8432e63b7aa54722f960126611721447cba3d170af069e81",
+    "changelog": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV.",
+    "size": 6370590,
+    "notes": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV."
   }
 }
