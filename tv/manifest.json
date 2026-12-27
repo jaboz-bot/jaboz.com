@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 14,
-    "versionName": "1.2.11",
+    "versionCode": 15,
+    "versionName": "1.2.12",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "b1dfb06b52b45154138f835c71099eb52287725332b2d010230ff9d6d14e8586",
-    "changelog": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV.",
-    "size": 6353558,
-    "notes": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV."
+    "sha256": "2e7980983dcf123a87b93a5902f1600a47d143a9fdc8d9526356686095d58b8b",
+    "changelog": "TV tự kiểm tra và tự cập nhật nhanh hơn: sau khoảng 1 phút ở màn hình chính TV GIA ĐÌNH, sau đó mỗi 2 phút khi không xem; không làm gián đoạn khi đang xem kênh, YouTube hoặc phim.",
+    "size": 6354136,
+    "notes": "TV tự kiểm tra và tự cập nhật nhanh hơn: sau khoảng 1 phút ở màn hình chính TV GIA ĐÌNH, sau đó mỗi 2 phút khi không xem; không làm gián đoạn khi đang xem kênh, YouTube hoặc phim."
   },
   "vnMovies": {
-    "versionCode": 14,
-    "versionName": "1.2.11",
+    "versionCode": 15,
+    "versionName": "1.2.12",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "b1dfb06b52b45154138f835c71099eb52287725332b2d010230ff9d6d14e8586",
-    "changelog": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV.",
-    "size": 6353558,
-    "notes": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV."
+    "sha256": "2e7980983dcf123a87b93a5902f1600a47d143a9fdc8d9526356686095d58b8b",
+    "changelog": "TV tự kiểm tra và tự cập nhật nhanh hơn: sau khoảng 1 phút ở màn hình chính TV GIA ĐÌNH, sau đó mỗi 2 phút khi không xem; không làm gián đoạn khi đang xem kênh, YouTube hoặc phim.",
+    "size": 6354136,
+    "notes": "TV tự kiểm tra và tự cập nhật nhanh hơn: sau khoảng 1 phút ở màn hình chính TV GIA ĐÌNH, sau đó mỗi 2 phút khi không xem; không làm gián đoạn khi đang xem kênh, YouTube hoặc phim."
   }
 }
