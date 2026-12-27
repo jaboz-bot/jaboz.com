@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 13,
-    "versionName": "1.2.10",
+    "versionCode": 14,
+    "versionName": "1.2.11",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "63810cfe5903e86003bca04e70ce62a590c421856dca0caa6b35a3203bacaad3",
-    "changelog": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB.",
-    "size": 5919362,
-    "notes": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB."
+    "sha256": "b1dfb06b52b45154138f835c71099eb52287725332b2d010230ff9d6d14e8586",
+    "changelog": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV.",
+    "size": 6353558,
+    "notes": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV."
   },
   "vnMovies": {
-    "versionCode": 13,
-    "versionName": "1.2.10",
+    "versionCode": 14,
+    "versionName": "1.2.11",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "63810cfe5903e86003bca04e70ce62a590c421856dca0caa6b35a3203bacaad3",
-    "changelog": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB.",
-    "size": 5919362,
-    "notes": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB."
+    "sha256": "b1dfb06b52b45154138f835c71099eb52287725332b2d010230ff9d6d14e8586",
+    "changelog": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV.",
+    "size": 6353558,
+    "notes": "Thêm nút XEM PHIM mở FPT Play; giao diện Cài đặt gọn gàng hơn; tìm kiếm giọng nói nhanh hơn; RustDesk tự kết nối lại sau khi khởi động TV."
   }
 }
