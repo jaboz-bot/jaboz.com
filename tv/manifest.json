@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 21,
-    "versionName": "1.2.18",
+    "versionCode": 22,
+    "versionName": "1.2.19",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "68c4f956f52ba90b5d22f3711f0ce0e4f548adca32656e8a6f93f289864bd3f6",
-    "changelog": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17.",
-    "size": 6370603,
-    "notes": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17."
+    "sha256": "82224ce5c2767b9b1d81fadba6e133126b32a3e0d830efad3224065f485ef1d7",
+    "changelog": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV.",
+    "size": 6372236,
+    "notes": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV."
   },
   "vnMovies": {
-    "versionCode": 21,
-    "versionName": "1.2.18",
+    "versionCode": 22,
+    "versionName": "1.2.19",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "68c4f956f52ba90b5d22f3711f0ce0e4f548adca32656e8a6f93f289864bd3f6",
-    "changelog": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17.",
-    "size": 6370603,
-    "notes": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17."
+    "sha256": "82224ce5c2767b9b1d81fadba6e133126b32a3e0d830efad3224065f485ef1d7",
+    "changelog": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV.",
+    "size": 6372236,
+    "notes": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV."
   }
 }
