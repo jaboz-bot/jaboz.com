@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 12,
-    "versionName": "1.2.9",
+    "versionCode": 13,
+    "versionName": "1.2.10",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "ed61a13af9eab845be4a3e758660a11b1dbffb0d71c9b76eac8cc1f55f08aa4c",
-    "changelog": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật.",
-    "size": 3646115,
-    "notes": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật."
+    "sha256": "63810cfe5903e86003bca04e70ce62a590c421856dca0caa6b35a3203bacaad3",
+    "changelog": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB.",
+    "size": 5919362,
+    "notes": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB."
   },
   "vnMovies": {
-    "versionCode": 12,
-    "versionName": "1.2.9",
+    "versionCode": 13,
+    "versionName": "1.2.10",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "ed61a13af9eab845be4a3e758660a11b1dbffb0d71c9b76eac8cc1f55f08aa4c",
-    "changelog": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật.",
-    "size": 3646115,
-    "notes": "Tự bật lại nút Home sau khi cập nhật; hộp thoại giọng nói ở giữa màn hình; tự ẩn kênh lỗi và chuyển kênh; tự động cài bản cập nhật."
+    "sha256": "63810cfe5903e86003bca04e70ce62a590c421856dca0caa6b35a3203bacaad3",
+    "changelog": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB.",
+    "size": 5919362,
+    "notes": "Giữ màn hình chính TV GIA ĐÌNH; tìm kiếm giọng nói và chuyển kênh nhanh hơn; mở danh sách kênh tức thì; nhấn Micro để tìm lại ngay; tự bật lại ADB."
   }
 }
