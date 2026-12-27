@@ -1,11 +1,11 @@
 {
-  "versionCode": 120,
-  "versionName": "1.1.118",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=120",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=120",
-  "sha256": "b58ed99798e66c38c15ac6748502de6d29fc4c49b26b3d5e90c88da1a05132ff",
-  "size": 4988694,
-  "notes": "Sửa lỗi Mimi không dịch chuyển khi đang bật micro chờ nghe, và Mimi dịch chuyển sớm hơn. Ngắt lời Mimi bằng giọng nói dễ hơn trên loa ngoài và tai nghe Bluetooth.",
-  "releasedAt": "2026-12-27T23:38:20+07:00",
-  "changelog": "Sửa lỗi Mimi không dịch chuyển khi đang bật micro chờ nghe, và Mimi dịch chuyển sớm hơn. Ngắt lời Mimi bằng giọng nói dễ hơn trên loa ngoài và tai nghe Bluetooth."
+  "versionCode": 121,
+  "versionName": "1.1.119",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=121",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=121",
+  "sha256": "05b5737815667dedcfe9d5c2d44765a9f1e7342d98a33442a7d47c20d16c1e98",
+  "size": 5021486,
+  "notes": "Mimi nhớ thông tin theo ngữ cảnh khi xem ảnh và màn hình, tự chọn camera sau để xem đồ vật, ẩn mã OTP trong thông báo. Thêm điểm tin mỗi ngày, ghi chú và danh sách mua sắm bằng giọng nói, cùng nhắc việc linh hoạt.",
+  "releasedAt": "2026-12-27T23:50:01+07:00",
+  "changelog": "Mimi nhớ thông tin theo ngữ cảnh khi xem ảnh và màn hình, tự chọn camera sau để xem đồ vật, ẩn mã OTP trong thông báo. Thêm điểm tin mỗi ngày, ghi chú và danh sách mua sắm bằng giọng nói, cùng nhắc việc linh hoạt."
 }
