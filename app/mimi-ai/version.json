@@ -1,11 +1,11 @@
 {
-  "versionCode": 116,
-  "versionName": "1.1.114",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=116",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=116",
-  "sha256": "739e32d67a759e31f5fdaeb59566f7c85f54398f878e2decaa8a37822e6a23b8",
-  "size": 4972266,
-  "notes": "Bỏ bong bóng sóng âm, thay bằng vầng sáng mờ ảo: xanh lá khi nghe và trả lời, vàng khi ngủ, đỏ khi ngủ lúc pin yếu; không phát sáng khi thức và tắt micro.",
-  "releasedAt": "2026-12-27T19:16:15+07:00",
-  "changelog": "Bỏ bong bóng sóng âm, thay bằng vầng sáng mờ ảo: xanh lá khi nghe và trả lời, vàng khi ngủ, đỏ khi ngủ lúc pin yếu; không phát sáng khi thức và tắt micro."
+  "versionCode": 117,
+  "versionName": "1.1.115",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=117",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=117",
+  "sha256": "659414851590e66967dd6bc2b8c60f633385b4cc09aff3693ecf8ea28f33aaf3",
+  "size": 4972270,
+  "notes": "Vầng sáng xanh lá rõ hơn với sóng sáng mềm lan ra ngoài khi Mimi nghe và trả lời; vầng sáng vàng hoặc đỏ khi ngủ cũng rõ hơn.",
+  "releasedAt": "2026-12-27T21:59:54+07:00",
+  "changelog": "Vầng sáng xanh lá rõ hơn với sóng sáng mềm lan ra ngoài khi Mimi nghe và trả lời; vầng sáng vàng hoặc đỏ khi ngủ cũng rõ hơn."
 }
