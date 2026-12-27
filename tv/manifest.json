@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 17,
-    "versionName": "1.2.14",
+    "versionCode": 18,
+    "versionName": "1.2.15",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "7cc89a8999d06137a57d9b35c0da5f9b210a956b34f67b854b02329fd354b572",
-    "changelog": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng.",
-    "size": 6356655,
-    "notes": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng."
+    "sha256": "827c5cf56286ca08904111146ed8d2cf0064c1ce93d5743a1ae616802e3a4c8c",
+    "changelog": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo.",
+    "size": 6363532,
+    "notes": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo."
   },
   "vnMovies": {
-    "versionCode": 17,
-    "versionName": "1.2.14",
+    "versionCode": 18,
+    "versionName": "1.2.15",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "7cc89a8999d06137a57d9b35c0da5f9b210a956b34f67b854b02329fd354b572",
-    "changelog": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng.",
-    "size": 6356655,
-    "notes": "Bản cập nhật tự cài ngầm, tự bấm nút Cập nhật/Upgrade trên hộp thoại cài đặt và không hỏi ông bà. Cài FPT Play nhận đúng kết quả thành công của TV. Bước dọn dẹp gỡ các ứng dụng bên thứ ba còn sót, giữ TV GIA ĐÌNH, SmartTube, FPT Play, Tailscale, RustDesk và Projectivy, đồng thời xóa bộ nhớ đệm để giải phóng dung lượng."
+    "sha256": "827c5cf56286ca08904111146ed8d2cf0064c1ce93d5743a1ae616802e3a4c8c",
+    "changelog": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo.",
+    "size": 6363532,
+    "notes": "Nút XEM PHIM mở kho phim thuyết minh miễn phí qua SmartTube: phim bộ, hành động, cổ trang kiếm hiệp, phim Việt Nam, phim lẻ, và FPT Play. Lệnh mở xem phim cũng mở kho phim này; mở FPT Play vẫn mở FPT Play. Trong FPT Play, TV tự chọn tab Phim bộ khi vừa mở và tự bấm Bỏ qua quảng cáo."
   }
 }
