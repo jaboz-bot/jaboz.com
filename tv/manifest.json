@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 20,
-    "versionName": "1.2.17",
+    "versionCode": 21,
+    "versionName": "1.2.18",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "2e10495ef698987e8432e63b7aa54722f960126611721447cba3d170af069e81",
-    "changelog": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV.",
-    "size": 6370590,
-    "notes": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV."
+    "sha256": "68c4f956f52ba90b5d22f3711f0ce0e4f548adca32656e8a6f93f289864bd3f6",
+    "changelog": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17.",
+    "size": 6370603,
+    "notes": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17."
   },
   "vnMovies": {
-    "versionCode": 20,
-    "versionName": "1.2.17",
+    "versionCode": 21,
+    "versionName": "1.2.18",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "2e10495ef698987e8432e63b7aa54722f960126611721447cba3d170af069e81",
-    "changelog": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV.",
-    "size": 6370590,
-    "notes": "Thêm hàng Phim miễn phí FPT Play trên màn hình chính: 58 phim miễn phí không kim cương VIP, không cần đăng nhập, bấm là mở thẳng phim trong FPT Play. Danh sách phim tự cập nhật từ mạng. Thu gọn bố cục để màn hình chính vừa một màn hình TV."
+    "sha256": "68c4f956f52ba90b5d22f3711f0ce0e4f548adca32656e8a6f93f289864bd3f6",
+    "changelog": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17.",
+    "size": 6370603,
+    "notes": "Bản cài đặt trên điện thoại: khi chạy bước 7 «Cài Tailscale & RustDesk» sẽ ẩn biểu tượng nổi tròn trắng của RustDesk ở mép trái màn hình TV, vẫn giữ nguyên điều khiển và chia sẻ màn hình từ xa. App TV GIA ĐÌNH giữ nguyên như 1.2.17."
   }
 }
