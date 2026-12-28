@@ -1,11 +1,11 @@
 {
-  "versionCode": 137,
-  "versionName": "1.1.135",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=137",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=137",
-  "sha256": "6f2092198494cf23327010d659914efd1304c6a95e48a59a85859934bfb7dc29",
-  "size": 5202346,
-  "notes": "Bản 1.1.135: chuyển Gia đình & Trẻ em vào tab Mimi → Hồ sơ Mimi (kèm nút Quản lý hồ sơ ngay menu góc trên), thêm chọn Gmail 1 chạm chuẩn Google Play cho nhóm Thử nghiệm khép kín, và gửi thống kê tương tác thời gian thực về trang Admin.",
-  "releasedAt": "2026-12-28T19:01:00+07:00",
-  "changelog": "Bản 1.1.135: chuyển Gia đình & Trẻ em vào tab Mimi → Hồ sơ Mimi (kèm nút Quản lý hồ sơ ngay menu góc trên), thêm chọn Gmail 1 chạm chuẩn Google Play cho nhóm Thử nghiệm khép kín, và gửi thống kê tương tác thời gian thực về trang Admin."
+  "versionCode": 138,
+  "versionName": "1.1.136",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=138",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=138",
+  "sha256": "47a34fecd123426c407c2de1b3b59c4ffaf53c933cb398ec51b5f35858bf1596",
+  "size": 5202342,
+  "notes": "Bản 1.1.136: sửa triệt để lỗi Mimi bị cụt câu sau khi chào/tạm biệt — giữ nguyên bộ đệm âm thanh khi máy chủ đóng kết nối sớm, theo dõi thời lượng phát thực tế + độ trễ xả loa/Bluetooth, hỗ trợ câu tạm biệt nhiều câu liên tiếp, tắt tự ngắt lời trên loa ngoài lúc chào tạm biệt và tách rõ lời chào 'Chào Mimi' khỏi danh sách tạm biệt.",
+  "releasedAt": "2026-12-28T19:40:00+07:00",
+  "changelog": "Bản 1.1.136: sửa triệt để lỗi Mimi bị cụt câu sau khi chào/tạm biệt — giữ nguyên bộ đệm âm thanh khi máy chủ đóng kết nối sớm, theo dõi thời lượng phát thực tế + độ trễ xả loa/Bluetooth, hỗ trợ câu tạm biệt nhiều câu liên tiếp, tắt tự ngắt lời trên loa ngoài lúc chào tạm biệt và tách rõ lời chào 'Chào Mimi' khỏi danh sách tạm biệt."
 }
