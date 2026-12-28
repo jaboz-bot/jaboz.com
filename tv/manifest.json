@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 26,
-    "versionName": "1.2.23",
+    "versionCode": 27,
+    "versionName": "1.2.24",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "77260f564e3808cc23dc98c6ec0cfe386058f46d205919bf25ce7a33757fd18f",
-    "changelog": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22.",
-    "size": 6394772,
-    "notes": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22."
+    "sha256": "464320a2e9bc170d6913a3a497e7a3965211d8f6bb4fc80f1f9a429d40114b84",
+    "changelog": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk.",
+    "size": 6402291,
+    "notes": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk."
   },
   "vnMovies": {
-    "versionCode": 26,
-    "versionName": "1.2.23",
+    "versionCode": 27,
+    "versionName": "1.2.24",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "77260f564e3808cc23dc98c6ec0cfe386058f46d205919bf25ce7a33757fd18f",
-    "changelog": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22.",
-    "size": 6394772,
-    "notes": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22."
+    "sha256": "464320a2e9bc170d6913a3a497e7a3965211d8f6bb4fc80f1f9a429d40114b84",
+    "changelog": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk.",
+    "size": 6402291,
+    "notes": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk."
   }
 }
