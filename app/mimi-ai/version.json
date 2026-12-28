@@ -1,11 +1,11 @@
 {
-  "versionCode": 133,
-  "versionName": "1.1.131",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=133",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=133",
-  "sha256": "57c8d4ebc3ce5c33294529cca318dd981186a453703bcf5edd01990150c99fd4",
-  "size": 5185954,
-  "notes": "Tối ưu phản hồi giọng nói nhạy hơn (chờ im lặng 0,6 giây, bỏ phạt trễ +1 giây), gộp các câu hỏi dồn dập trả lời gộp một lần gọn gàng và tối ưu tốc độ tra cứu trực tiếp.",
-  "releasedAt": "2026-12-28T16:20:00+07:00",
-  "changelog": "Tối ưu phản hồi giọng nói nhạy hơn (chờ im lặng 0,6 giây, bỏ phạt trễ +1 giây), gộp các câu hỏi dồn dập trả lời gộp một lần gọn gàng và tối ưu tốc độ tra cứu trực tiếp."
+  "versionCode": 134,
+  "versionName": "1.1.132",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=134",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=134",
+  "sha256": "5241a0e8af5afe642f3ea5602764002ee11cc644d43808648b6ea35ef4e224b1",
+  "size": 5185958,
+  "notes": "Hotfix 1.1.132: sửa triệt để lỗi rung giật liên tục và kẹt lắng nghe bằng cách chặn micro 260 ms sau rung phản hồi, bỏ rung thừa giữa lượt, giữ phản hồi nhanh 0,6 giây và gộp câu hỏi dồn an toàn.",
+  "releasedAt": "2026-12-28T16:40:00+07:00",
+  "changelog": "Hotfix 1.1.132: sửa triệt để lỗi rung giật liên tục và kẹt lắng nghe bằng cách chặn micro 260 ms sau rung phản hồi, bỏ rung thừa giữa lượt, giữ phản hồi nhanh 0,6 giây và gộp câu hỏi dồn an toàn."
 }
