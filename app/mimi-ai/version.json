@@ -1,10 +1,10 @@
 {
   "versionCode": 140,
   "versionName": "1.1.138",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=139",
+  "apk": "Mimi-AI-1.1.138.apk",
   "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.138.apk",
   "sha256": "d7ccc5cd490db94ab3c2b5ab296b8e4893b0bdb06103e6e197f93a0044ffd098",
-  "size": 5202346,
+  "size": 5202342,
   "notes": "Bỏ giới hạn 1 người khi kết bạn qua QR (hỗ trợ ghép đôi nhiều bạn bè Mimi), thêm mục Tên thật chủ nhân (bắt buộc) trong Hồ sơ (tự gọi theo tên riêng nếu bỏ trống cách gọi), và nâng cấp cơ chế Mimi nhận diện, phân giải trùng tên hoặc đọc rõ danh sách tên thật khi truyền tin cho từ 2 người trở lên.",
   "releasedAt": "2026-12-28T19:57:00+07:00",
   "changelog": "Bỏ giới hạn 1 người khi kết bạn qua QR (hỗ trợ ghép đôi nhiều bạn bè Mimi), thêm mục Tên thật chủ nhân (bắt buộc) trong Hồ sơ (tự gọi theo tên riêng nếu bỏ trống cách gọi), và nâng cấp cơ chế Mimi nhận diện, phân giải trùng tên hoặc đọc rõ danh sách tên thật khi truyền tin cho từ 2 người trở lên."
