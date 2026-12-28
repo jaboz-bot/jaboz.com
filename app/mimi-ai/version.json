@@ -1,11 +1,11 @@
 {
-  "versionCode": 132,
-  "versionName": "1.1.130",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=132",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=132",
-  "sha256": "6ccb4b42bd9e20296393648e1e8c71a861fdf7230259f8194c8bc60448ad5fda",
-  "size": 5185958,
-  "notes": "Mimi xưng hô và trò chuyện đúng theo hồ sơ của bé và gia đình. Thêm tiếng Trung (中文), cho phép tự thêm ngôn ngữ và hiển thị đầy đủ các nút chọn.",
-  "releasedAt": "2026-12-28T13:36:24+07:00",
-  "changelog": "Mimi xưng hô và trò chuyện đúng theo hồ sơ của bé và gia đình. Thêm tiếng Trung (中文), cho phép tự thêm ngôn ngữ và hiển thị đầy đủ các nút chọn."
+  "versionCode": 133,
+  "versionName": "1.1.131",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=133",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=133",
+  "sha256": "57c8d4ebc3ce5c33294529cca318dd981186a453703bcf5edd01990150c99fd4",
+  "size": 5185954,
+  "notes": "Tối ưu phản hồi giọng nói nhạy hơn (chờ im lặng 0,6 giây, bỏ phạt trễ +1 giây), gộp các câu hỏi dồn dập trả lời gộp một lần gọn gàng và tối ưu tốc độ tra cứu trực tiếp.",
+  "releasedAt": "2026-12-28T16:20:00+07:00",
+  "changelog": "Tối ưu phản hồi giọng nói nhạy hơn (chờ im lặng 0,6 giây, bỏ phạt trễ +1 giây), gộp các câu hỏi dồn dập trả lời gộp một lần gọn gàng và tối ưu tốc độ tra cứu trực tiếp."
 }
