@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 23,
-    "versionName": "1.2.20",
+    "versionCode": 24,
+    "versionName": "1.2.21",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "99a537d2f2eb57dabd05aa79f9150a1154e126afd376a497906badd3936c5a7e",
-    "changelog": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp.",
-    "size": 6387912,
-    "notes": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp."
+    "sha256": "22d7f1ed28635a39da9a3e32dbf38438475ec6a031584777e0b11b7c8d5997da",
+    "changelog": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk.",
+    "size": 6391203,
+    "notes": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk."
   },
   "vnMovies": {
-    "versionCode": 23,
-    "versionName": "1.2.20",
+    "versionCode": 24,
+    "versionName": "1.2.21",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "99a537d2f2eb57dabd05aa79f9150a1154e126afd376a497906badd3936c5a7e",
-    "changelog": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp.",
-    "size": 6387912,
-    "notes": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp."
+    "sha256": "22d7f1ed28635a39da9a3e32dbf38438475ec6a031584777e0b11b7c8d5997da",
+    "changelog": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk.",
+    "size": 6391203,
+    "notes": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk."
   }
 }
