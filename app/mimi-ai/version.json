@@ -1,11 +1,11 @@
 {
-  "versionCode": 129,
-  "versionName": "1.1.127",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=129",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=129",
-  "sha256": "a906ce7fb77fa9307c08068b9e7ce41f9b1523a989ba66fa3a1c2e0c2a920411",
-  "size": 5136806,
-  "notes": "Mimi tự tìm tin tức và thông tin mới nhất trên Internet để trả lời bằng giọng nói; tra thời tiết toàn thế giới và tỷ giá tiền tệ.",
-  "releasedAt": "2026-12-28T12:33:03+07:00",
-  "changelog": "Mimi tự tìm tin tức và thông tin mới nhất trên Internet để trả lời bằng giọng nói; tra thời tiết toàn thế giới và tỷ giá tiền tệ."
+  "versionCode": 130,
+  "versionName": "1.1.128",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=130",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=130",
+  "sha256": "4440953800a3b3d6d36b232659f42fd2e373c058b8875ea6a10beb9cee84b7c3",
+  "size": 5153190,
+  "notes": "Mimi dễ ngắt lời để nghe bạn nói hơn và thực hiện các động tác linh vật theo giọng nói như xoay tròn, nhảy múa, bắn tim và dịch chuyển.",
+  "releasedAt": "2026-12-28T13:15:54+07:00",
+  "changelog": "Mimi dễ ngắt lời để nghe bạn nói hơn và thực hiện các động tác linh vật theo giọng nói như xoay tròn, nhảy múa, bắn tim và dịch chuyển."
 }
