@@ -131,16 +131,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ trò chuyện rảnh tay chạy nền, nhận diện camera và trí nhớ cá nhân hóa.",
-      "latestVersionCode": 143,
-      "latestVersionName": "1.1.141",
+      "latestVersionCode": 144,
+      "latestVersionName": "1.1.142",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.141.apk",
-      "sizeLabel": "5.0 MB",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.142.apk",
+      "sizeLabel": "5.1 MB",
       "updated": "2026-12-29",
       "requires": "Android 8.0+",
-      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=26",
+      "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=27",
       "screenshots": [],
-      "releaseNotes": "1.1.141: Bản Google Play: khi mở app, Mimi luôn hiển thị bản cập nhật mới — hộp thoại cập nhật chính thức của CH Play được nhắc lại ở lần mở app sau (không còn bị tắt vĩnh viễn sau 1 lần), và nếu CH Play trên máy còn lưu dữ liệu cũ thì hiện thanh \"Đã có Mimi AI mới — Cập nhật ngay\" mở trang CH Play chính thức; thêm nút \"Kiểm tra cập nhật (CH Play)\" trong app. Đổi nền biểu tượng app sang hồng tím tươi sáng, giữ nguyên hình Mimi.",
+      "releaseNotes": "1.1.142: Đổi biểu tượng app sang hình Mimi mới, xoá sạch 4 góc đen để nền hồng tím tràn hết khung. Giữ nguyên hình Mimi, mầm cây, tai nghe và các tia sáng.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Trợ lý giọng nói rảnh tay & nhận diện camera thông minh",
@@ -153,11 +153,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.141",
-      "versionCode": 143,
-      "sha256": "804ba5e84d9d0b02a17fa89ea91a4983049f662f928ae2b5cd98b6eed6f9d750",
-      "size": 5242398,
-      "notes": "Bản Google Play: khi mở app, Mimi luôn hiển thị bản cập nhật mới — hộp thoại cập nhật chính thức của CH Play được nhắc lại ở lần mở app sau (không còn bị tắt vĩnh viễn sau 1 lần), và nếu CH Play trên máy còn lưu dữ liệu cũ thì hiện thanh \"Đã có Mimi AI mới — Cập nhật ngay\" mở trang CH Play chính thức; thêm nút \"Kiểm tra cập nhật (CH Play)\" trong app. Đổi nền biểu tượng app sang hồng tím tươi sáng, giữ nguyên hình Mimi."
+      "version": "1.1.142",
+      "versionCode": 144,
+      "sha256": "0c0af7b289fa1eb962923a0b6bf2b2dbf8c563881c1aeeba8aa786e73ff90131",
+      "size": 5302790,
+      "notes": "Đổi biểu tượng app sang hình Mimi mới, xoá sạch 4 góc đen để nền hồng tím tràn hết khung. Giữ nguyên hình Mimi, mầm cây, tai nghe và các tia sáng."
     }
   ]
 }
