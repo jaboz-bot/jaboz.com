@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 22,
-    "versionName": "1.2.19",
+    "versionCode": 23,
+    "versionName": "1.2.20",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "82224ce5c2767b9b1d81fadba6e133126b32a3e0d830efad3224065f485ef1d7",
-    "changelog": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV.",
-    "size": 6372236,
-    "notes": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV."
+    "sha256": "99a537d2f2eb57dabd05aa79f9150a1154e126afd376a497906badd3936c5a7e",
+    "changelog": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp.",
+    "size": 6387912,
+    "notes": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp."
   },
   "vnMovies": {
-    "versionCode": 22,
-    "versionName": "1.2.19",
+    "versionCode": 23,
+    "versionName": "1.2.20",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "82224ce5c2767b9b1d81fadba6e133126b32a3e0d830efad3224065f485ef1d7",
-    "changelog": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV.",
-    "size": 6372236,
-    "notes": "Màn hình chính TV GIA ĐÌNH: bỏ ô FPT Play thừa ở hàng Ứng dụng & Tiện ích, 4 ô còn lại (YouTube, Tất cả kênh TV, Cài đặt TV, Quản trị) được nới rộng đều và hiện đủ chữ. Hàng Kênh truyền hình và hàng Phim miễn phí FPT Play luôn tự trở về đầu hàng (VTV1 / phim đầu tiên) khi chuyển sang hàng khác, khi bấm Home hoặc Back, hoặc khi quay lại màn hình chính. Hàng poster Phim miễn phí FPT Play vẫn giữ nguyên và FPT Play vẫn được giữ trên TV."
+    "sha256": "99a537d2f2eb57dabd05aa79f9150a1154e126afd376a497906badd3936c5a7e",
+    "changelog": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp.",
+    "size": 6387912,
+    "notes": "Khôi phục quyền cần thiết để RustDesk tự khởi động ổn định và tự đóng bảng thông tin ứng dụng khi RustDesk mở nhầm. Nếu trước đây đã chạy Bước 7 của bản 1.2.18 hoặc 1.2.19, hãy cập nhật app điện thoại và chạy lại Bước 7 một lần. Phim miễn phí FPT Play: ghim tối đa 8 phim xem gần đây ở đầu hàng với nhãn Đang xem, kể cả khi danh sách phim thay đổi. Bấm vào poster để tự động phát hoặc xem tiếp."
   }
 }
