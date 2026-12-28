@@ -333,7 +333,7 @@
         <div class="step-block">
           <p class="step-title">Bước 1: Xác nhận tham gia thử nghiệm</p>
           <a class="btn btn-green" id="optInBtn" href="https://play.google.com/apps/testing/com.jaboz.mimi" target="_blank" rel="noopener">Xác nhận tham gia thử nghiệm</a>
-          <p class="hint" id="optInHint">Trang Google Play sẽ mở bằng <b>Chrome</b> — đăng nhập đúng Gmail <span class="email" data-email></span> rồi bấm <b>“Trở thành người thử nghiệm”</b> (Become a tester).</p>
+          <p class="hint" id="optInHint">Trang Google Play sẽ mở bằng <b>Chrome</b> với đúng Gmail <span class="email" data-email></span> — bạn bấm <b>“Trở thành người thử nghiệm”</b> (Become a tester).<br/>Nếu vẫn thấy báo <b>“App not available”</b>, hãy chạm vào <b>ảnh đại diện tròn góc trên bên phải</b> rồi đổi sang đúng Gmail <span class="email" data-email></span>.</p>
           <button class="btn btn-copy" id="copyOptInBtn" type="button">Sao chép link</button>
           <p class="copy-status hidden" id="copyStatus" role="status"></p>
           <p class="link-show hidden" id="optInLinkShow"></p>
@@ -374,8 +374,13 @@
       var IN_APP_RE = /FBAN|FBAV|Instagram|Messenger|FB_IAB|Line|Zalo|TikTok|BytedanceWebview|\bwv\b/i;
       var IS_IN_APP = IN_APP_RE.test(UA);
 
-      function optInUrl() {
-        return CLOSED_TESTING_APPROVED ? CLOSED_OPTIN_URL : INTERNAL_OPTIN_URL;
+      function optInUrl(email) {
+        var base = CLOSED_TESTING_APPROVED ? CLOSED_OPTIN_URL : INTERNAL_OPTIN_URL;
+        var clean = String(email || "").trim().toLowerCase();
+        if (clean && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(clean)) {
+          return "https://accounts.google.com/AccountChooser?Email=" + encodeURIComponent(clean) + "&continue=" + encodeURIComponent(base);
+        }
+        return base;
       }
 
       // Android: open an https link inside Chrome (escapes Facebook/Messenger/Zalo/TikTok in-app browsers).
@@ -413,12 +418,12 @@
         banner.classList.remove("hidden");
       }
 
-      function applyDownloadLinks() {
+      function applyDownloadLinks(email) {
         var optInBtn = document.getElementById("optInBtn");
         var storeBtn = document.getElementById("storeBtn");
         var apkBtn = document.getElementById("apkBtn");
         var apkFallback = document.getElementById("apkFallback");
-        optInBtn.href = toChromeIntent(optInUrl());
+        optInBtn.href = toChromeIntent(optInUrl(email));
         storeBtn.href = toPlayAppIntent();
         apkBtn.href = DIRECT_APK_URL;
         // intent:// must stay in the same tab; a new tab breaks the hand-off on many Android browsers.
@@ -459,7 +464,7 @@
         var status = document.getElementById("copyStatus");
         var show = document.getElementById("optInLinkShow");
         btn.addEventListener("click", function () {
-          var url = optInUrl();
+          var url = optInUrl(currentEmail);
           copyText(url).then(function () {
             status.textContent = "Đã sao chép link! Mở Chrome, dán vào thanh địa chỉ rồi vào nhé.";
             status.classList.remove("bad", "hidden");
@@ -509,6 +514,7 @@
       function setEmailText(email) {
         var nodes = document.querySelectorAll("[data-email]");
         for (var i = 0; i < nodes.length; i++) nodes[i].textContent = email;
+        applyDownloadLinks(email);
       }
 
       function showFormError(msg) {
