@@ -131,16 +131,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ trò chuyện rảnh tay chạy nền, nhận diện camera và trí nhớ cá nhân hóa.",
-      "latestVersionCode": 138,
-      "latestVersionName": "1.1.136",
+      "latestVersionCode": 139,
+      "latestVersionName": "1.1.137",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.136.apk",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.137.apk",
       "sizeLabel": "5.0 MB",
       "updated": "2026-12-28",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=25",
       "screenshots": [],
-      "releaseNotes": "Bản 1.1.136: sửa triệt để lỗi Mimi bị cụt câu sau khi chào/tạm biệt — giữ nguyên bộ đệm âm thanh khi máy chủ đóng kết nối sớm, theo dõi thời lượng phát thực tế + độ trễ xả loa/Bluetooth, hỗ trợ câu tạm biệt nhiều câu liên tiếp, tắt tự ngắt lời trên loa ngoài lúc chào tạm biệt và tách rõ lời chào 'Chào Mimi' khỏi danh sách tạm biệt.",
+      "releaseNotes": "Bản 1.1.137: Tạm dừng ngay video trong app khi bấm nói chuyện, chuyển ngay phim/video mới theo yêu cầu và sửa trọn hoạt ảnh ngáp trước khi ngủ.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Trợ lý giọng nói rảnh tay & nhận diện camera thông minh",
@@ -157,7 +157,7 @@
       "versionCode": 139,
       "sha256": "8b8d95f894724f041918d1881e5654ab2beea3f13ab8e6e8e8072b3497c86564",
       "size": "4.96 MB",
-      "notes": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat."
+      "notes": "Tạm dừng ngay video trong app khi bấm nói chuyện, chuyển ngay phim/video mới theo yêu cầu và sửa trọn hoạt ảnh ngáp trước khi ngủ."
     }
   ]
 }
