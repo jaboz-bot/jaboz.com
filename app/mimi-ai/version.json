@@ -1,11 +1,11 @@
 {
-  "versionCode": 131,
-  "versionName": "1.1.129",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=131",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=131",
-  "sha256": "6081a16971fe559632868d1fefb38296f5c4e5058ab7bb57af572aeff6689123",
-  "size": 5169574,
-  "notes": "Khi bạn cần hoặc hỏi đến một tính năng đang tắt, Mimi mở đúng màn hình và làm sáng mục cần bật để bạn thao tác dễ dàng.",
-  "releasedAt": "2026-12-28T13:26:53+07:00",
-  "changelog": "Khi bạn cần hoặc hỏi đến một tính năng đang tắt, Mimi mở đúng màn hình và làm sáng mục cần bật để bạn thao tác dễ dàng."
+  "versionCode": 132,
+  "versionName": "1.1.130",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=132",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=132",
+  "sha256": "6ccb4b42bd9e20296393648e1e8c71a861fdf7230259f8194c8bc60448ad5fda",
+  "size": 5185958,
+  "notes": "Mimi xưng hô và trò chuyện đúng theo hồ sơ của bé và gia đình. Thêm tiếng Trung (中文), cho phép tự thêm ngôn ngữ và hiển thị đầy đủ các nút chọn.",
+  "releasedAt": "2026-12-28T13:36:24+07:00",
+  "changelog": "Mimi xưng hô và trò chuyện đúng theo hồ sơ của bé và gia đình. Thêm tiếng Trung (中文), cho phép tự thêm ngôn ngữ và hiển thị đầy đủ các nút chọn."
 }
