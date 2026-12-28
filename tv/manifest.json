@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 25,
-    "versionName": "1.2.22",
+    "versionCode": 26,
+    "versionName": "1.2.23",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "aa716e081952afd18e54c92c1c0349990d1c3a07f65619b557bb67e1edd42798",
-    "changelog": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên.",
-    "size": 6391800,
-    "notes": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên."
+    "sha256": "77260f564e3808cc23dc98c6ec0cfe386058f46d205919bf25ce7a33757fd18f",
+    "changelog": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22.",
+    "size": 6394772,
+    "notes": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22."
   },
   "vnMovies": {
-    "versionCode": 25,
-    "versionName": "1.2.22",
+    "versionCode": 26,
+    "versionName": "1.2.23",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "aa716e081952afd18e54c92c1c0349990d1c3a07f65619b557bb67e1edd42798",
-    "changelog": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên.",
-    "size": 6391800,
-    "notes": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên."
+    "sha256": "77260f564e3808cc23dc98c6ec0cfe386058f46d205919bf25ce7a33757fd18f",
+    "changelog": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22.",
+    "size": 6394772,
+    "notes": "Mở ngay TV GIA ĐÌNH khi TV thức dậy từ chế độ ngủ hoặc khởi động lại. Nếu giao diện tiếng Trung của Xiaomi xuất hiện sau đó, TV tự chuyển về TV GIA ĐÌNH. Giữ nguyên các tính năng FPT Play và RustDesk của bản 1.2.22."
   }
 }
