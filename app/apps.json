@@ -153,10 +153,10 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.135",
-      "versionCode": 137,
-      "sha256": "8183a86cc3e4be12b42f2f95b221efd7a7d28089566d341c270ed1f6f7c16f25",
-      "size": "5.0 MB",
+      "version": "1.1.137",
+      "versionCode": 139,
+      "sha256": "8b8d95f894724f041918d1881e5654ab2beea3f13ab8e6e8e8072b3497c86564",
+      "size": "4.96 MB",
       "notes": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat."
     }
   ]
