@@ -1,11 +1,11 @@
 {
-  "versionCode": 127,
-  "versionName": "1.1.125",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=127",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=127",
-  "sha256": "1fd968c8623b02aa7444a2c8541a75ccbfc2eef0095bc36f0eb6d1a23c4ddfa8",
+  "versionCode": 128,
+  "versionName": "1.1.126",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=128",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=128",
+  "sha256": "e3f294c9ce7a6264c37af877b6615bd5a8581d5f34fd748e897b2cce7e22a43f",
   "size": 5104038,
-  "notes": "Tự động dùng thử miễn phí 14 ngày ngay khi mở ứng dụng. Nhóm Thử nghiệm khép kín hiển thị nhãn \"Miễn phí\".",
-  "releasedAt": "2026-12-28T11:20:31+07:00",
-  "changelog": "Tự động dùng thử miễn phí 14 ngày ngay khi mở ứng dụng. Nhóm Thử nghiệm khép kín hiển thị nhãn \"Miễn phí\"."
+  "notes": "Cải thiện khi Mimi phản hồi chậm: hiển thị rõ trạng thái chờ trong ứng dụng, hạn chế trả lời lặp lại và xử lý mất kết nối nhanh hơn.",
+  "releasedAt": "2026-12-28T12:19:17+07:00",
+  "changelog": "Cải thiện khi Mimi phản hồi chậm: hiển thị rõ trạng thái chờ trong ứng dụng, hạn chế trả lời lặp lại và xử lý mất kết nối nhanh hơn."
 }
