@@ -1,11 +1,11 @@
 {
-  "versionCode": 134,
-  "versionName": "1.1.132",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=134",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=134",
-  "sha256": "5241a0e8af5afe642f3ea5602764002ee11cc644d43808648b6ea35ef4e224b1",
+  "versionCode": 135,
+  "versionName": "1.1.133",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=135",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=135",
+  "sha256": "37b3060a45f99c65097bdb0c6ef4ccae035f8a87c41c6c2ca1f4fbdaafd646e1",
   "size": 5185958,
-  "notes": "Hotfix 1.1.132: sửa triệt để lỗi rung giật liên tục và kẹt lắng nghe bằng cách chặn micro 260 ms sau rung phản hồi, bỏ rung thừa giữa lượt, giữ phản hồi nhanh 0,6 giây và gộp câu hỏi dồn an toàn.",
-  "releasedAt": "2026-12-28T16:40:00+07:00",
-  "changelog": "Hotfix 1.1.132: sửa triệt để lỗi rung giật liên tục và kẹt lắng nghe bằng cách chặn micro 260 ms sau rung phản hồi, bỏ rung thừa giữa lượt, giữ phản hồi nhanh 0,6 giây và gộp câu hỏi dồn an toàn."
+  "notes": "Bản 1.1.133: sửa ngắt lời trên loa ngoài (không cần Bluetooth), hết đứt câu cuối khi chào/nghỉ ngơi với khoảng đợi 1,5 giây trước khi ngủ, và thêm hành vi ngáp ngủ kèm âm thanh ngáp trước khi Mimi nhắm mắt.",
+  "releasedAt": "2026-12-28T17:28:39+07:00",
+  "changelog": "Bản 1.1.133: sửa ngắt lời trên loa ngoài (không cần Bluetooth), hết đứt câu cuối khi chào/nghỉ ngơi với khoảng đợi 1,5 giây trước khi ngủ, và thêm hành vi ngáp ngủ kèm âm thanh ngáp trước khi Mimi nhắm mắt."
 }
