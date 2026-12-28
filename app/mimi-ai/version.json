@@ -1,11 +1,11 @@
 {
-  "versionCode": 135,
-  "versionName": "1.1.133",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=135",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=135",
-  "sha256": "37b3060a45f99c65097bdb0c6ef4ccae035f8a87c41c6c2ca1f4fbdaafd646e1",
+  "versionCode": 136,
+  "versionName": "1.1.134",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=136",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=136",
+  "sha256": "6b60770bf7ff5b63aa0ffc4179bd3c0476ec16d296193e6798e88f7d09b5fb62",
   "size": 5185958,
-  "notes": "Bản 1.1.133: sửa ngắt lời trên loa ngoài (không cần Bluetooth), hết đứt câu cuối khi chào/nghỉ ngơi với khoảng đợi 1,5 giây trước khi ngủ, và thêm hành vi ngáp ngủ kèm âm thanh ngáp trước khi Mimi nhắm mắt.",
-  "releasedAt": "2026-12-28T17:28:39+07:00",
-  "changelog": "Bản 1.1.133: sửa ngắt lời trên loa ngoài (không cần Bluetooth), hết đứt câu cuối khi chào/nghỉ ngơi với khoảng đợi 1,5 giây trước khi ngủ, và thêm hành vi ngáp ngủ kèm âm thanh ngáp trước khi Mimi nhắm mắt."
+  "notes": "Bản 1.1.134: nhắc sạc pin dễ thương khi dưới 15% (chống spam, hoãn khi tắt màn hình/đang bận), sửa triệt để ngắt lời trên loa ngoài không cần Bluetooth, và truyền tin 2 Mimi chỉ báo khi mở máy kèm giờ gửi chính xác.",
+  "releasedAt": "2026-12-28T17:49:59+07:00",
+  "changelog": "Bản 1.1.134: nhắc sạc pin dễ thương khi dưới 15% (chống spam, hoãn khi tắt màn hình/đang bận), sửa triệt để ngắt lời trên loa ngoài không cần Bluetooth, và truyền tin 2 Mimi chỉ báo khi mở máy kèm giờ gửi chính xác."
 }
