@@ -1,11 +1,11 @@
 {
-  "versionCode": 141,
-  "versionName": "1.1.139",
-  "apk": "Mimi-AI-1.1.139.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.139.apk",
-  "sha256": "aab8b699611c043c4a20cc1af0da659606fb07d4dcbbcaf1b6e25d34f03806db",
-  "size": 5222814,
-  "notes": "Khi chủ nhân chưa khai báo hồ sơ, Mimi mới sinh khéo léo nhắc nhẹ trong lúc trò chuyện, hỗ trợ mở thẳng mục Huấn luyện & Xưng hô trong app hoặc hỏi trực tiếp tên & cách gọi rồi tự động điền và lưu vào hồ sơ ngay lập tức (kèm đồng bộ NameSync và bảo vệ hồ sơ Trẻ em).",
-  "releasedAt": "2026-12-28T23:12:00+07:00",
-  "changelog": "Khi chủ nhân chưa khai báo hồ sơ, Mimi mới sinh khéo léo nhắc nhẹ trong lúc trò chuyện, hỗ trợ mở thẳng mục Huấn luyện & Xưng hô trong app hoặc hỏi trực tiếp tên & cách gọi rồi tự động điền và lưu vào hồ sơ ngay lập tức (kèm đồng bộ NameSync và bảo vệ hồ sơ Trẻ em)."
+  "versionCode": 142,
+  "versionName": "1.1.140",
+  "apk": "Mimi-AI-1.1.140.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.140.apk",
+  "sha256": "1e635a97082a2f75497ab81a759620cc9c7f2bdfb1f1eac39ecd1de8e6042441",
+  "size": 5222810,
+  "notes": "Tối ưu nhận diện giọng nói tiếng Việt mượt hơn trên cả loa ngoài và tai nghe Bluetooth: chống tụt độ nhạy mic giữa câu, lọc nhiễu nền nhẹ trong phòng yên tĩnh và giữ tròn âm cuối, lọc thẻ âm thanh/nhiễu ASR không phải lời nói, và tăng khả năng tự hiểu đồng âm/lệch dấu theo ngữ cảnh.",
+  "releasedAt": "2026-12-29T03:18:00+07:00",
+  "changelog": "Tối ưu nhận diện giọng nói tiếng Việt mượt hơn trên cả loa ngoài và tai nghe Bluetooth: chống tụt độ nhạy mic giữa câu, lọc nhiễu nền nhẹ trong phòng yên tĩnh và giữ tròn âm cuối, lọc thẻ âm thanh/nhiễu ASR không phải lời nói, và tăng khả năng tự hiểu đồng âm/lệch dấu theo ngữ cảnh."
 }

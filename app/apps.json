@@ -131,16 +131,16 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ trò chuyện rảnh tay chạy nền, nhận diện camera và trí nhớ cá nhân hóa.",
-      "latestVersionCode": 141,
-      "latestVersionName": "1.1.139",
+      "latestVersionCode": 142,
+      "latestVersionName": "1.1.140",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.139.apk",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.140.apk",
       "sizeLabel": "5.0 MB",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/mimi-ai/icon.png?v=25",
       "screenshots": [],
-      "releaseNotes": "1.1.139: Khi chủ nhân chưa khai báo hồ sơ, Mimi mới sinh khéo léo nhắc nhẹ trong lúc trò chuyện, hỗ trợ mở thẳng mục Huấn luyện & Xưng hô trong app hoặc hỏi trực tiếp tên & cách gọi rồi tự động điền và lưu vào hồ sơ ngay lập tức (kèm đồng bộ NameSync và bảo vệ hồ sơ Trẻ em).",
+      "releaseNotes": "1.1.140: Tối ưu nhận diện giọng nói tiếng Việt mượt hơn trên cả loa ngoài và tai nghe Bluetooth: chống tụt độ nhạy mic giữa câu, lọc nhiễu nền nhẹ trong phòng yên tĩnh và giữ tròn âm cuối, lọc thẻ âm thanh/nhiễu ASR không phải lời nói, và tăng khả năng tự hiểu đồng âm/lệch dấu theo ngữ cảnh.",
       "details": [
         "Trợ lý giọng nói AI, tiếng Việt mượt và dễ dùng",
         "Trợ lý giọng nói rảnh tay & nhận diện camera thông minh",
@@ -153,11 +153,11 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Mimi AI</b> và cho phép quyền <b>Micro</b> cùng <b>Camera</b> khi máy hỏi.</li><li>Đăng nhập tài khoản Google ngay trong app để kích hoạt và trò chuyện rảnh tay.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Mimi AI khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "me.xiaozhi.phone",
-      "version": "1.1.139",
-      "versionCode": 141,
-      "sha256": "aab8b699611c043c4a20cc1af0da659606fb07d4dcbbcaf1b6e25d34f03806db",
-      "size": 5222814,
-      "notes": "Khi chủ nhân chưa khai báo hồ sơ, Mimi mới sinh khéo léo nhắc nhẹ trong lúc trò chuyện, hỗ trợ mở thẳng mục Huấn luyện & Xưng hô trong app hoặc hỏi trực tiếp tên & cách gọi rồi tự động điền và lưu vào hồ sơ ngay lập tức (kèm đồng bộ NameSync và bảo vệ hồ sơ Trẻ em)."
+      "version": "1.1.140",
+      "versionCode": 142,
+      "sha256": "1e635a97082a2f75497ab81a759620cc9c7f2bdfb1f1eac39ecd1de8e6042441",
+      "size": 5222810,
+      "notes": "Tối ưu nhận diện giọng nói tiếng Việt mượt hơn trên cả loa ngoài và tai nghe Bluetooth: chống tụt độ nhạy mic giữa câu, lọc nhiễu nền nhẹ trong phòng yên tĩnh và giữ tròn âm cuối, lọc thẻ âm thanh/nhiễu ASR không phải lời nói, và tăng khả năng tự hiểu đồng âm/lệch dấu theo ngữ cảnh."
     }
   ]
 }
