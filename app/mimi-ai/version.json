@@ -1,11 +1,11 @@
 {
   "versionCode": 137,
   "versionName": "1.1.135",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=136",
-  "apkUrl": "https://github.com/jaboz-bot/mimi-ai/releases/download/v1.1.135/Mimi-AI-1.1.135.apk",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=137",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=137",
   "sha256": "6f2092198494cf23327010d659914efd1304c6a95e48a59a85859934bfb7dc29",
   "size": 5202346,
-  "notes": "Bản 1.1.134: nhắc sạc pin dễ thương khi dưới 15% (chống spam, hoãn khi tắt màn hình/đang bận), sửa triệt để ngắt lời trên loa ngoài không cần Bluetooth, và truyền tin 2 Mimi chỉ báo khi mở máy kèm giờ gửi chính xác.",
-  "releasedAt": "2026-12-28",
-  "changelog": "Bản 1.1.134: nhắc sạc pin dễ thương khi dưới 15% (chống spam, hoãn khi tắt màn hình/đang bận), sửa triệt để ngắt lời trên loa ngoài không cần Bluetooth, và truyền tin 2 Mimi chỉ báo khi mở máy kèm giờ gửi chính xác."
+  "notes": "Bản 1.1.135: chuyển Gia đình & Trẻ em vào tab Mimi → Hồ sơ Mimi (kèm nút Quản lý hồ sơ ngay menu góc trên), thêm chọn Gmail 1 chạm chuẩn Google Play cho nhóm Thử nghiệm khép kín, và gửi thống kê tương tác thời gian thực về trang Admin.",
+  "releasedAt": "2026-12-28T19:01:00+07:00",
+  "changelog": "Bản 1.1.135: chuyển Gia đình & Trẻ em vào tab Mimi → Hồ sơ Mimi (kèm nút Quản lý hồ sơ ngay menu góc trên), thêm chọn Gmail 1 chạm chuẩn Google Play cho nhóm Thử nghiệm khép kín, và gửi thống kê tương tác thời gian thực về trang Admin."
 }
