@@ -158,40 +158,6 @@
       "sha256": "8183a86cc3e4be12b42f2f95b221efd7a7d28089566d341c270ed1f6f7c16f25",
       "size": "5.0 MB",
       "notes": "Sửa lỗi phân tích ảnh (đọc đúng kết quả máy chủ trả về và báo lỗi rõ ràng khi máy chủ lỗi); xin quyền Bluetooth một lần trên Android 12+ để dùng micro tai nghe Bluetooth khi gọi Mimi; nhập giọng nói trong Chat dùng micro tai nghe Bluetooth khi có kết nối; bỏ lặp chữ khi nhập giọng nói liên tục trong Chat."
-    },
-    {
-      "id": "khai-nguyen",
-      "name": "Khai Nguyên",
-      "developer": "Jaboz",
-      "category": "Trò chơi",
-      "summary": "Game sinh tồn, khai phá vùng đất và xây dựng xã hội 2.5D Low-Poly thuần Việt cổ xưa.",
-      "description": "Khai Nguyên là game Android sinh tồn, khai phá vùng đất và xây dựng xã hội trong thế giới 2.5D Low-Poly mang bản sắc Việt Nam cổ xưa. Xoay camera 360°, chơi trực tuyến thời gian thực cùng người chơi khác.",
-      "latestVersionCode": 2,
-      "latestVersionName": "0.1.1",
-      "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Khai-Nguyen-0.1.1.apk",
-      "sizeLabel": "5.2 MB",
-      "updated": "2026-12-21",
-      "requires": "Android 8.0+",
-      "icon": "https://jaboz.com/app/khai-nguyen/icon.png",
-      "screenshots": [
-        "https://jaboz.com/app/khai-nguyen/map-style-reference.jpg",
-        "https://jaboz.com/app/khai-nguyen/characters-style-reference.jpg"
-      ],
-      "releaseNotes": "0.1.1: Làm lại toàn bộ đồ họa 2.5D Low-Poly thuần Việt ở chế độ dọc 9:16 với ánh sáng bóng đổ mềm, sông xanh ngọc bờ đá, ruộng lúa sợi mảnh, mái tranh lợp rơm, đủ 5 nhân vật thuần Việt (tân thủ, nông dân nón lá, thương nhân áo chàm, thủ vệ giáp mây, hành giả áo tơi) và cơ chế tự động cập nhật ngầm.",
-      "details": [
-        "Chế độ màn hình dọc 9:16 tối ưu chơi thoải mái trên điện thoại",
-        "Đồ họa 2.5D Low-Poly thuần Việt có ánh sáng nắng ấm, bóng đổ mềm: sông xanh ngọc, cầu gỗ cong, đò gỗ, ruộng lúa, cây đa rễ phụ, cây dừa, lũy tre, cây gạo, nhà tranh mái thẳng",
-        "Đủ 5 nhân vật thuần Việt: Tân thủ nguyên thủy, Nông dân nón lá, Thương nhân áo chàm, Thủ vệ giáp mây, Hành giả áo tơi",
-        "Xoay camera 360° và chụm 2 ngón phóng to, thu nhỏ; lớp sương mỏng sát đất vùng chưa khai phá",
-        "Chơi trực tuyến thời gian thực, sinh tồn Đói/Khát/Thể lực, xây dựng lưu vĩnh viễn",
-        "Tự động cập nhật ngầm tài nguyên game mới nhất không làm gián đoạn trải nghiệm",
-        "Bản tải cố định luôn là bản mới nhất: https://jaboz.com/app/Khai-Nguyen.apk",
-        "Trang giới thiệu: https://jaboz.com/app/khai-nguyen/"
-      ],
-      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Nếu máy hỏi, cho phép <b>Cài ứng dụng không xác định</b> cho trình duyệt đang dùng.</li><li>Mở <b>Khai Nguyên</b>, đăng nhập nhanh và đặt tên nhân vật để vào làng.</li><li>Cần kết nối mạng internet để chơi cùng người khác.</li></ol>",
-      "pinned": false,
-      "packageName": "com.jaboz.khainguyen"
     }
   ]
 }
