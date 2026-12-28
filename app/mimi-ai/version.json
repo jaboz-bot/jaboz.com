@@ -1,11 +1,11 @@
 {
-  "versionCode": 126,
-  "versionName": "1.1.124",
-  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=126",
-  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=126",
-  "sha256": "3bc02eeb0c80121bc778208467013a9509d0459bf63cd55b05c6d510e48d3216",
+  "versionCode": 127,
+  "versionName": "1.1.125",
+  "apk": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=127",
+  "apkUrl": "https://jaboz.com/app/mimi-ai/Mimi-AI.apk?v=127",
+  "sha256": "1fd968c8623b02aa7444a2c8541a75ccbfc2eef0095bc36f0eb6d1a23c4ddfa8",
   "size": 5104038,
-  "notes": "Bản APK tải trực tiếp: đăng ký Gmail và xác nhận làm Tester Google Play ngay trong ứng dụng. Mimi tự nhận biết khi bạn đã cài bản từ CH Play.",
-  "releasedAt": "2026-12-28T09:05:54+07:00",
-  "changelog": "Bản APK tải trực tiếp: đăng ký Gmail và xác nhận làm Tester Google Play ngay trong ứng dụng. Mimi tự nhận biết khi bạn đã cài bản từ CH Play."
+  "notes": "Tự động dùng thử miễn phí 14 ngày ngay khi mở ứng dụng. Nhóm Thử nghiệm khép kín hiển thị nhãn \"Miễn phí\".",
+  "releasedAt": "2026-12-28T11:20:31+07:00",
+  "changelog": "Tự động dùng thử miễn phí 14 ngày ngay khi mở ứng dụng. Nhóm Thử nghiệm khép kín hiển thị nhãn \"Miễn phí\"."
 }
