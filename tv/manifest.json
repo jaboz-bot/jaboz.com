@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 24,
-    "versionName": "1.2.21",
+    "versionCode": 25,
+    "versionName": "1.2.22",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "22d7f1ed28635a39da9a3e32dbf38438475ec6a031584777e0b11b7c8d5997da",
-    "changelog": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk.",
-    "size": 6391203,
-    "notes": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk."
+    "sha256": "aa716e081952afd18e54c92c1c0349990d1c3a07f65619b557bb67e1edd42798",
+    "changelog": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên.",
+    "size": 6391800,
+    "notes": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên."
   },
   "vnMovies": {
-    "versionCode": 24,
-    "versionName": "1.2.21",
+    "versionCode": 25,
+    "versionName": "1.2.22",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "22d7f1ed28635a39da9a3e32dbf38438475ec6a031584777e0b11b7c8d5997da",
-    "changelog": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk.",
-    "size": 6391203,
-    "notes": "Sửa nút Home: thoát FPT Play hoặc ứng dụng khác là trở về ngay TV GIA ĐÌNH, không còn chờ nhiều giây ở màn hình đăng nhập tài khoản Mi. Giữ nguyên Cài đặt TV và quyền hoạt động ổn định của RustDesk."
+    "sha256": "aa716e081952afd18e54c92c1c0349990d1c3a07f65619b557bb67e1edd42798",
+    "changelog": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên.",
+    "size": 6391800,
+    "notes": "Phim miễn phí FPT Play: nhãn \"Xem tiếp\" thay cho \"Đang xem\", chỉ ghim tối đa 3 phim xem gần nhất ở đầu hàng, và phim tự bỏ ghim sau 3 ngày nếu không xem tiếp để nhường chỗ cho phim mới. RustDesk chỉ chạy khi được mở thủ công từ Quản trị, không còn tự khởi động cùng TV; các quyền của RustDesk vẫn được giữ nguyên."
   }
 }
