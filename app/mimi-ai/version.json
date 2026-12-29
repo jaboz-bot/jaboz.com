@@ -1,12 +1,12 @@
 {
-  "versionCode": 147,
-  "versionName": "1.1.145",
-  "apk": "Mimi-AI-1.1.145.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.145.apk",
-  "sha256": "f19a75e50cecc6963672c763b751a413fbe2737ce2c1d6f1b9cf1b30e9cda574",
-  "size": 6647698,
-  "notes": "Thêm Gia sư Mimi (Anh, Trung, Hàn, Nhật + phiếu kết quả & tổng kết tuần), Mimi tạo phiếu theo yêu cầu (9:16 & 16:9, sửa nhất quán có hoàn tác, lưu PNG & xuất/in PDF) và Mimi tự học giai đoạn 1 trên máy. Máy mới cài tự động mở dùng thử Premium 14 ngày.",
-  "releasedAt": "2026-12-29T19:31:17+07:00",
-  "changelog": "Thêm Gia sư Mimi (Anh, Trung, Hàn, Nhật + phiếu kết quả & tổng kết tuần), Mimi tạo phiếu theo yêu cầu (9:16 & 16:9, sửa nhất quán có hoàn tác, lưu PNG & xuất/in PDF) và Mimi tự học giai đoạn 1 trên máy. Máy mới cài tự động mở dùng thử Premium 14 ngày.",
-  "publishedAtMs": 1798547477730
+  "versionCode": 148,
+  "versionName": "1.1.146",
+  "apk": "Mimi-AI-1.1.146.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.146.apk",
+  "sha256": "aa482bd758abf33f40245fd970d7ad5ff192530192552885aec9ce0351838784",
+  "size": 6664082,
+  "notes": "Phiếu mới không còn trống: chỉ cần chủ đề, Mimi tự dựng phiếu có khung, bảng kẻ dòng trống, checkbox và vùng ghi chú. Phiếu ít nội dung lấp đầy khung 9:16 và 16:9. Sửa logo Mimi trên phiếu, nút lưu/chia sẻ nằm trên thanh điều hướng.",
+  "releasedAt": "2026-12-29T20:26:23+07:00",
+  "changelog": "Phiếu mới không còn trống: chỉ cần chủ đề, Mimi tự dựng phiếu có khung, bảng kẻ dòng trống, checkbox và vùng ghi chú. Phiếu ít nội dung lấp đầy khung 9:16 và 16:9. Sửa logo Mimi trên phiếu, nút lưu/chia sẻ nằm trên thanh điều hướng.",
+  "publishedAtMs": 1798550783317
 }
