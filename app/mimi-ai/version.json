@@ -1,12 +1,12 @@
 {
-  "versionCode": 152,
-  "versionName": "1.1.150",
-  "apk": "Mimi-AI-1.1.150.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.150.apk",
-  "sha256": "c9e21e2ff24d1bac8e3176530b1bdf4d1e277df8793065f1f6fa03a64d69b7f7",
-  "size": 6778770,
-  "notes": "Sửa triệt để lỗi văng app khi tạo/xuất bảng biểu & hóa đơn; làm sạch tiêu đề phiếu và bổ sung mẫu Hóa đơn tiền điện EVN 6 bậc; bắt buộc xác nhận trước khi gửi tin bạn bè QR và trả lời thông báo (đọc lại + nút Hủy/Gửi, tự hủy sau 30s); bổ sung báo cáo lỗi tự động bảo vệ quyền riêng tư.",
-  "releasedAt": "2026-12-29T23:55:00+07:00",
-  "changelog": "Sửa triệt để lỗi văng app khi tạo/xuất bảng biểu & hóa đơn; làm sạch tiêu đề phiếu và bổ sung mẫu Hóa đơn tiền điện EVN 6 bậc; bắt buộc xác nhận trước khi gửi tin bạn bè QR và trả lời thông báo (đọc lại + nút Hủy/Gửi, tự hủy sau 30s); bổ sung báo cáo lỗi tự động bảo vệ quyền riêng tư.",
-  "publishedAtMs": 1798563191924
+  "versionCode": 153,
+  "versionName": "1.1.151",
+  "apk": "Mimi-AI-1.1.151.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.151.apk",
+  "sha256": "734befcc8141b60499729e8341b9551d6fbe25dbe0a79241dd35fbd28eeedb66",
+  "size": 5319302,
+  "notes": "Đơn giản hóa Trang chủ, thêm mục Thêm (điểm tin buổi sáng, tổng kết cuối ngày, tin tức, tỷ giá); gỡ gia sư và tạo phiếu nhưng vẫn giữ sổ từ vựng trẻ em; nhạc chỉ phát nền với nút tắt nhạc dễ dùng; một luồng trò chuyện giữ nguyên lịch sử và trí nhớ; sửa thẻ xác nhận Gửi nhé?.",
+  "releasedAt": "2026-12-30T00:40+07:00",
+  "changelog": "Đơn giản hóa Trang chủ, thêm mục Thêm (điểm tin buổi sáng, tổng kết cuối ngày, tin tức, tỷ giá); gỡ gia sư và tạo phiếu nhưng vẫn giữ sổ từ vựng trẻ em; nhạc chỉ phát nền với nút tắt nhạc dễ dùng; một luồng trò chuyện giữ nguyên lịch sử và trí nhớ; sửa thẻ xác nhận Gửi nhé?.",
+  "publishedAtMs": 1798566033147
 }
