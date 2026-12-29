@@ -1,12 +1,12 @@
 {
-  "versionCode": 156,
-  "versionName": "1.1.154",
-  "apk": "Mimi-AI-1.1.154.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.154.apk",
-  "sha256": "68421debd37bdd2f7440a2ef2702ad3e1d467be0ead451d86f16cd14534fb94e",
+  "versionCode": 157,
+  "versionName": "1.1.155",
+  "apk": "Mimi-AI-1.1.155.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.155.apk",
+  "sha256": "759e118b2d7ce957bde08eefe6fce6dd120bcc8523bf277c426dd5edfeae19e1",
   "size": 5405253,
-  "notes": "Tính năng mới: Mimi giữ nếp nhà — lịch âm Việt Nam offline (UTC+7), lưu ngày giỗ & sinh nhật theo hồ sơ, nhắc trước giỗ 7 ngày & 1 ngày, nhắc sáng mùng 1/rằm & đếm ngược Tết, báo cả nhà qua Mimi sang nhà hoặc chia sẻ dạng chữ (Messenger/KakaoTalk/SMS), và kho 60 lời chúc + 80 tục ngữ offline.",
-  "releasedAt": "2026-12-30T02:55+07:00",
-  "changelog": "Tính năng mới: Mimi giữ nếp nhà — lịch âm Việt Nam offline (UTC+7), lưu ngày giỗ & sinh nhật theo hồ sơ, nhắc trước giỗ 7 ngày & 1 ngày, nhắc sáng mùng 1/rằm & đếm ngược Tết, báo cả nhà qua Mimi sang nhà hoặc chia sẻ dạng chữ (Messenger/KakaoTalk/SMS), và kho 60 lời chúc + 80 tục ngữ offline.",
-  "publishedAtMs": 1798573993701
+  "notes": "Tính năng mới: Trang phục theo mùa cho Mimi — Áo dài Tết & Khăn đóng (23 tháng Chạp–Mùng 7), Mũ sinh nhật, Lồng đèn ông sao Trung Thu, Mũ Noel & Khăn quàng, Hoa 8/3 & 20/10; đồng bộ mọi tư thế kể cả bong bóng nổi, ló mép màn hình và Mimi khách. Có công tắc tắt/bật theo hồ sơ.",
+  "releasedAt": "2026-12-30T03:20+07:00",
+  "changelog": "Tính năng mới: Trang phục theo mùa cho Mimi — Áo dài Tết & Khăn đóng (23 tháng Chạp–Mùng 7), Mũ sinh nhật, Lồng đèn ông sao Trung Thu, Mũ Noel & Khăn quàng, Hoa 8/3 & 20/10; đồng bộ mọi tư thế kể cả bong bóng nổi, ló mép màn hình và Mimi khách. Có công tắc tắt/bật theo hồ sơ.",
+  "publishedAtMs": 1798575402613
 }
