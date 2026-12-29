@@ -1,12 +1,12 @@
 {
-  "versionCode": 145,
-  "versionName": "1.1.143",
-  "apk": "Mimi-AI-1.1.143.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.143.apk",
-  "sha256": "dc229eab3a3091a5068b0968b01758da38e420f95dff7849cc9980029f4b34a1",
-  "size": 5302790,
-  "notes": "Nhắc nhập Gmail ngay khi mở app (chọn 1 chạm hoặc nhập tay) cho máy chưa gắn Gmail; sửa chuỗi chào tạm biệt để Mimi đợi 1 giây mắt mở bình tĩnh rồi mới ngáp và ngủ hẳn.",
-  "releasedAt": "2026-12-29T12:53:37+07:00",
-  "changelog": "Nhắc nhập Gmail ngay khi mở app (chọn 1 chạm hoặc nhập tay) cho máy chưa gắn Gmail; sửa chuỗi chào tạm biệt để Mimi đợi 1 giây mắt mở bình tĩnh rồi mới ngáp và ngủ hẳn.",
-  "publishedAtMs": 1798523617847
+  "versionCode": 146,
+  "versionName": "1.1.144",
+  "apk": "Mimi-AI-1.1.144.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.144.apk",
+  "sha256": "b4a17b1f1ef7ca1e99ea740cba063935f85ce909bed7a367e0518abed715d947",
+  "size": 5302822,
+  "notes": "Kết bạn Mimi: thêm nút Lưu ảnh QR để lưu ảnh QR kết bạn vào thư viện gửi cho bạn bè, và nút Quét từ ảnh để chọn ảnh QR trong thư viện mà kết bạn; bỏ hai nút Sao chép mã và Dán mã mời cho gọn.",
+  "releasedAt": "2026-12-29T18:54:35+07:00",
+  "changelog": "Kết bạn Mimi: thêm nút Lưu ảnh QR để lưu ảnh QR kết bạn vào thư viện gửi cho bạn bè, và nút Quét từ ảnh để chọn ảnh QR trong thư viện mà kết bạn; bỏ hai nút Sao chép mã và Dán mã mời cho gọn.",
+  "publishedAtMs": 1798545275789
 }
