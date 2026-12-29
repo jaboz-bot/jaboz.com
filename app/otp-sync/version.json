@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.9",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=11",
-  "sha256": "6cdf0deda63c00b1740c9036cd700aa8593100d94557e96dd0a1d7f05a12d5a5",
-  "size": 3446641,
-  "notes": "1.1.9: Lọc đúng 1 SIM (mặc định số 0978624613 hoặc chọn SIM 1/SIM 2), bỏ danh sách ngân hàng Hàn Quốc, gộp gọn còn 1 công tắc duy nhất 'Chỉ gửi tin có mã OTP' (mặc định BẬT, chặn tin quảng cáo) và thiết kế lại giao diện Cài đặt dạng thẻ Material 3 gọn đẹp."
+  "versionCode": 12,
+  "versionName": "1.1.10",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=12",
+  "sha256": "451415bf560bdd1daaa03d340e551c81696fec3b42d9219fa5f7fc06d0e06469",
+  "size": 3463017,
+  "notes": "1.1.10: Tự kéo cấu hình mới nhất từ máy xem OTP ngay khi có SMS tới (kể cả khi dịch vụ nền bị tắt), tự bật lại dịch vụ nền sau khi tự cập nhật ngầm, tự gửi lại qua WorkManager nếu mạng chập chờn, lọc SIM an toàn khi không đọc được số SIM, và hiển thị trạng thái áp dụng cùng kết quả tin nhắn gần nhất trên máy xem OTP."
 }
