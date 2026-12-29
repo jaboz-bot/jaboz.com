@@ -131,10 +131,10 @@
       "category": "Ứng dụng",
       "summary": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng.",
       "description": "Trợ lý giọng nói AI thông minh, đơn giản dễ dùng. Hỗ trợ trò chuyện rảnh tay chạy nền, nhận diện camera và trí nhớ cá nhân hóa.",
-      "latestVersionCode": 148,
-      "latestVersionName": "1.1.146",
+      "latestVersionCode": 149,
+      "latestVersionName": "1.1.147",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.146.apk",
+      "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.147.apk",
       "sizeLabel": "6.4 MB",
       "updated": "2026-12-29",
       "requires": "Android 8.0+",
@@ -155,7 +155,7 @@
       "packageName": "me.xiaozhi.phone",
       "version": "1.1.142",
       "versionCode": 144,
-      "sha256": "0c0af7b289fa1eb962923a0b6bf2b2dbf8c563881c1aeeba8aa786e73ff90131",
+      "sha256": "c6aa0f7ba0412502d70a2d7eae41f3b9d292ea69da9b14c558db60edae6ac9f4",
       "size": 5302790,
       "notes": "Đổi biểu tượng app sang hình Mimi mới, xoá sạch 4 góc đen để nền hồng tím tràn hết khung. Giữ nguyên hình Mimi, mầm cây, tai nghe và các tia sáng."
     }
