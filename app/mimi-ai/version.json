@@ -1,12 +1,12 @@
 {
-  "versionCode": 144,
-  "versionName": "1.1.142",
-  "apk": "Mimi-AI-1.1.142.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.142.apk",
-  "sha256": "0c0af7b289fa1eb962923a0b6bf2b2dbf8c563881c1aeeba8aa786e73ff90131",
+  "versionCode": 145,
+  "versionName": "1.1.143",
+  "apk": "Mimi-AI-1.1.143.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.143.apk",
+  "sha256": "dc229eab3a3091a5068b0968b01758da38e420f95dff7849cc9980029f4b34a1",
   "size": 5302790,
-  "notes": "Đổi biểu tượng app sang hình Mimi mới, xoá sạch 4 góc đen để nền hồng tím tràn hết khung. Giữ nguyên hình Mimi, mầm cây, tai nghe và các tia sáng.",
-  "releasedAt": "2026-12-29T04:10:54+07:00",
-  "changelog": "Đổi biểu tượng app sang hình Mimi mới, xoá sạch 4 góc đen để nền hồng tím tràn hết khung. Giữ nguyên hình Mimi, mầm cây, tai nghe và các tia sáng.",
-  "publishedAtMs": 1798492254845
+  "notes": "Nhắc nhập Gmail ngay khi mở app (chọn 1 chạm hoặc nhập tay) cho máy chưa gắn Gmail; sửa chuỗi chào tạm biệt để Mimi đợi 1 giây mắt mở bình tĩnh rồi mới ngáp và ngủ hẳn.",
+  "releasedAt": "2026-12-29T12:53:37+07:00",
+  "changelog": "Nhắc nhập Gmail ngay khi mở app (chọn 1 chạm hoặc nhập tay) cho máy chưa gắn Gmail; sửa chuỗi chào tạm biệt để Mimi đợi 1 giây mắt mở bình tĩnh rồi mới ngáp và ngủ hẳn.",
+  "publishedAtMs": 1798523617847
 }
