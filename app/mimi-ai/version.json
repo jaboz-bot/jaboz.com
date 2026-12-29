@@ -3,7 +3,7 @@
   "versionName": "1.1.152",
   "apk": "Mimi-AI-1.1.152.apk",
   "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.152.apk",
-  "sha256": "4ee0b00464eaf069307955d3d37ebfeac6477e16254b1ee01b25c01edf570564",
+  "sha256": "5961e4a39959255795292fa497dd44580dcdc42067b73e53f01bf8bba159c4c7",
   "size": 5335590,
   "notes": "Khôi phục trình phát nhạc nổi và Kho nhạc Mimi như bản 1.1.150, có nút tắt nhạc trên trình phát. Gỡ nhạc nền, thông báo media và thanh Dừng nhạc của 1.1.151. Khi chỉ nói “Mimi phát nhạc”, Mimi phát theo bài đã nghe gần đây hoặc một bài ngẫu nhiên, không đọc danh sách trend. Chỉ xem nhạc mới/trend khi được hỏi thẳng.",
   "releasedAt": "2026-12-30T01:16+07:00",
