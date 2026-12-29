@@ -1,12 +1,12 @@
 {
-  "versionCode": 154,
-  "versionName": "1.1.152",
-  "apk": "Mimi-AI-1.1.152.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.152.apk",
-  "sha256": "5961e4a39959255795292fa497dd44580dcdc42067b73e53f01bf8bba159c4c7",
-  "size": 5335590,
-  "notes": "Khôi phục trình phát nhạc nổi và Kho nhạc Mimi như bản 1.1.150, có nút tắt nhạc trên trình phát. Gỡ nhạc nền, thông báo media và thanh Dừng nhạc của 1.1.151. Khi chỉ nói “Mimi phát nhạc”, Mimi phát theo bài đã nghe gần đây hoặc một bài ngẫu nhiên, không đọc danh sách trend. Chỉ xem nhạc mới/trend khi được hỏi thẳng.",
-  "releasedAt": "2026-12-30T01:16+07:00",
-  "changelog": "Khôi phục trình phát nhạc nổi và Kho nhạc Mimi như bản 1.1.150, có nút tắt nhạc trên trình phát. Gỡ nhạc nền, thông báo media và thanh Dừng nhạc của 1.1.151. Khi chỉ nói “Mimi phát nhạc”, Mimi phát theo bài đã nghe gần đây hoặc một bài ngẫu nhiên, không đọc danh sách trend. Chỉ xem nhạc mới/trend khi được hỏi thẳng.",
-  "publishedAtMs": 1798568123812
+  "versionCode": 155,
+  "versionName": "1.1.153",
+  "apk": "Mimi-AI-1.1.153.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.153.apk",
+  "sha256": "eabf6118d02cd18b4bfd2037493fc6b5b670ab66fa5c39f4bc8cdb92afab684b",
+  "size": 5352006,
+  "notes": "Tính năng mới: Mimi sang nhà — cử Mimi khách sang máy người thân đã ghép nối QR nhắc một việc ngắn (tối đa 90 giây), hỏi xin phép 1 lần bằng thẻ chữ lớn dễ đọc, đọc to 1 lần qua Android TTS khi mở màn hình & không DND, ẩn nội dung trên màn hình khóa, và hướng dẫn giữ kết nối nền cho Samsung/Xiaomi.",
+  "releasedAt": "2026-12-30T02:22+07:00",
+  "changelog": "Tính năng mới: Mimi sang nhà — cử Mimi khách sang máy người thân đã ghép nối QR nhắc một việc ngắn (tối đa 90 giây), hỏi xin phép 1 lần bằng thẻ chữ lớn dễ đọc, đọc to 1 lần qua Android TTS khi mở màn hình & không DND, ẩn nội dung trên màn hình khóa, và hướng dẫn giữ kết nối nền cho Samsung/Xiaomi.",
+  "publishedAtMs": 1798572111826
 }
