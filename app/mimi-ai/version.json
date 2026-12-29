@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "1.1.148",
-  "apk": "Mimi-AI-1.1.148.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.148.apk",
+  "versionCode": 151,
+  "versionName": "1.1.149",
+  "apk": "Mimi-AI-1.1.149.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.149.apk",
   "sha256": "7c42ca811afd98bcb592c2e97f39030e5eab8febf75201e4b98ec897e2087349",
   "size": 6664082,
   "notes": "Phiếu mới không còn trống: chỉ cần chủ đề, Mimi tự dựng phiếu có khung, bảng kẻ dòng trống, checkbox và vùng ghi chú. Phiếu ít nội dung lấp đầy khung 9:16 và 16:9. Sửa logo Mimi trên phiếu, nút lưu/chia sẻ nằm trên thanh điều hướng.",
