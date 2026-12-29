@@ -1,12 +1,12 @@
 {
-  "versionCode": 146,
-  "versionName": "1.1.144",
-  "apk": "Mimi-AI-1.1.144.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.144.apk",
-  "sha256": "b4a17b1f1ef7ca1e99ea740cba063935f85ce909bed7a367e0518abed715d947",
-  "size": 5302822,
-  "notes": "Kết bạn Mimi: thêm nút Lưu ảnh QR để lưu ảnh QR kết bạn vào thư viện gửi cho bạn bè, và nút Quét từ ảnh để chọn ảnh QR trong thư viện mà kết bạn; bỏ hai nút Sao chép mã và Dán mã mời cho gọn.",
-  "releasedAt": "2026-12-29T18:54:35+07:00",
-  "changelog": "Kết bạn Mimi: thêm nút Lưu ảnh QR để lưu ảnh QR kết bạn vào thư viện gửi cho bạn bè, và nút Quét từ ảnh để chọn ảnh QR trong thư viện mà kết bạn; bỏ hai nút Sao chép mã và Dán mã mời cho gọn.",
-  "publishedAtMs": 1798545275789
+  "versionCode": 147,
+  "versionName": "1.1.145",
+  "apk": "Mimi-AI-1.1.145.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.145.apk",
+  "sha256": "f19a75e50cecc6963672c763b751a413fbe2737ce2c1d6f1b9cf1b30e9cda574",
+  "size": 6647698,
+  "notes": "Thêm Gia sư Mimi (Anh, Trung, Hàn, Nhật + phiếu kết quả & tổng kết tuần), Mimi tạo phiếu theo yêu cầu (9:16 & 16:9, sửa nhất quán có hoàn tác, lưu PNG & xuất/in PDF) và Mimi tự học giai đoạn 1 trên máy. Máy mới cài tự động mở dùng thử Premium 14 ngày.",
+  "releasedAt": "2026-12-29T19:31:17+07:00",
+  "changelog": "Thêm Gia sư Mimi (Anh, Trung, Hàn, Nhật + phiếu kết quả & tổng kết tuần), Mimi tạo phiếu theo yêu cầu (9:16 & 16:9, sửa nhất quán có hoàn tác, lưu PNG & xuất/in PDF) và Mimi tự học giai đoạn 1 trên máy. Máy mới cài tự động mở dùng thử Premium 14 ngày.",
+  "publishedAtMs": 1798547477730
 }
