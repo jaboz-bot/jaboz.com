@@ -1,12 +1,12 @@
 {
-  "versionCode": 151,
-  "versionName": "1.1.149",
-  "apk": "Mimi-AI-1.1.149.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.149.apk",
-  "sha256": "f106e72de1cbb2a0301cdafe0cb7d2ff559f462cfc0ecc6a870ddee24add4ebd",
-  "size": 6762382,
-  "notes": "Sửa triệt để lỗi server in '% self.tutor.start...' ra chat/TTS; tự động xuất phiếu kết quả học & phiếu theo yêu cầu ngay trên app; nâng cấp lộ trình Gia sư Mimi chuẩn CEFR/HSK/TOPIK/JLPT; bỏ viền hồng dính trên các thẻ Tab Mimi.",
-  "releasedAt": "2026-12-29T22:57:00+07:00",
-  "changelog": "Sửa triệt để lỗi server in '% self.tutor.start...' ra chat/TTS; tự động xuất phiếu kết quả học & phiếu theo yêu cầu ngay trên app; nâng cấp lộ trình Gia sư Mimi chuẩn CEFR/HSK/TOPIK/JLPT; bỏ viền hồng dính trên các thẻ Tab Mimi.",
-  "publishedAtMs": 1798559791215
+  "versionCode": 152,
+  "versionName": "1.1.150",
+  "apk": "Mimi-AI-1.1.150.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.150.apk",
+  "sha256": "c9e21e2ff24d1bac8e3176530b1bdf4d1e277df8793065f1f6fa03a64d69b7f7",
+  "size": 6778770,
+  "notes": "Sửa triệt để lỗi văng app khi tạo/xuất bảng biểu & hóa đơn; làm sạch tiêu đề phiếu và bổ sung mẫu Hóa đơn tiền điện EVN 6 bậc; bắt buộc xác nhận trước khi gửi tin bạn bè QR và trả lời thông báo (đọc lại + nút Hủy/Gửi, tự hủy sau 30s); bổ sung báo cáo lỗi tự động bảo vệ quyền riêng tư.",
+  "releasedAt": "2026-12-29T23:55:00+07:00",
+  "changelog": "Sửa triệt để lỗi văng app khi tạo/xuất bảng biểu & hóa đơn; làm sạch tiêu đề phiếu và bổ sung mẫu Hóa đơn tiền điện EVN 6 bậc; bắt buộc xác nhận trước khi gửi tin bạn bè QR và trả lời thông báo (đọc lại + nút Hủy/Gửi, tự hủy sau 30s); bổ sung báo cáo lỗi tự động bảo vệ quyền riêng tư.",
+  "publishedAtMs": 1798563191924
 }
