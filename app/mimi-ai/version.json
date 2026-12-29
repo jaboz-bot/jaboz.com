@@ -3,10 +3,10 @@
   "versionName": "1.1.149",
   "apk": "Mimi-AI-1.1.149.apk",
   "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.149.apk",
-  "sha256": "7c42ca811afd98bcb592c2e97f39030e5eab8febf75201e4b98ec897e2087349",
-  "size": 6664082,
-  "notes": "Phiếu mới không còn trống: chỉ cần chủ đề, Mimi tự dựng phiếu có khung, bảng kẻ dòng trống, checkbox và vùng ghi chú. Phiếu ít nội dung lấp đầy khung 9:16 và 16:9. Sửa logo Mimi trên phiếu, nút lưu/chia sẻ nằm trên thanh điều hướng.",
-  "releasedAt": "2026-12-29T20:26:23+07:00",
-  "changelog": "Phiếu mới không còn trống: chỉ cần chủ đề, Mimi tự dựng phiếu có khung, bảng kẻ dòng trống, checkbox và vùng ghi chú. Phiếu ít nội dung lấp đầy khung 9:16 và 16:9. Sửa logo Mimi trên phiếu, nút lưu/chia sẻ nằm trên thanh điều hướng.",
-  "publishedAtMs": 1798550783317
+  "sha256": "f106e72de1cbb2a0301cdafe0cb7d2ff559f462cfc0ecc6a870ddee24add4ebd",
+  "size": 6762382,
+  "notes": "Sửa triệt để lỗi server in '% self.tutor.start...' ra chat/TTS; tự động xuất phiếu kết quả học & phiếu theo yêu cầu ngay trên app; nâng cấp lộ trình Gia sư Mimi chuẩn CEFR/HSK/TOPIK/JLPT; bỏ viền hồng dính trên các thẻ Tab Mimi.",
+  "releasedAt": "2026-12-29T22:57:00+07:00",
+  "changelog": "Sửa triệt để lỗi server in '% self.tutor.start...' ra chat/TTS; tự động xuất phiếu kết quả học & phiếu theo yêu cầu ngay trên app; nâng cấp lộ trình Gia sư Mimi chuẩn CEFR/HSK/TOPIK/JLPT; bỏ viền hồng dính trên các thẻ Tab Mimi.",
+  "publishedAtMs": 1798559791215
 }
