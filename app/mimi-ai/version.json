@@ -1,12 +1,12 @@
 {
-  "versionCode": 155,
-  "versionName": "1.1.153",
-  "apk": "Mimi-AI-1.1.153.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.153.apk",
-  "sha256": "eabf6118d02cd18b4bfd2037493fc6b5b670ab66fa5c39f4bc8cdb92afab684b",
-  "size": 5352006,
-  "notes": "Tính năng mới: Mimi sang nhà — cử Mimi khách sang máy người thân đã ghép nối QR nhắc một việc ngắn (tối đa 90 giây), hỏi xin phép 1 lần bằng thẻ chữ lớn dễ đọc, đọc to 1 lần qua Android TTS khi mở màn hình & không DND, ẩn nội dung trên màn hình khóa, và hướng dẫn giữ kết nối nền cho Samsung/Xiaomi.",
-  "releasedAt": "2026-12-30T02:22+07:00",
-  "changelog": "Tính năng mới: Mimi sang nhà — cử Mimi khách sang máy người thân đã ghép nối QR nhắc một việc ngắn (tối đa 90 giây), hỏi xin phép 1 lần bằng thẻ chữ lớn dễ đọc, đọc to 1 lần qua Android TTS khi mở màn hình & không DND, ẩn nội dung trên màn hình khóa, và hướng dẫn giữ kết nối nền cho Samsung/Xiaomi.",
-  "publishedAtMs": 1798572111826
+  "versionCode": 156,
+  "versionName": "1.1.154",
+  "apk": "Mimi-AI-1.1.154.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.154.apk",
+  "sha256": "68421debd37bdd2f7440a2ef2702ad3e1d467be0ead451d86f16cd14534fb94e",
+  "size": 5405253,
+  "notes": "Tính năng mới: Mimi giữ nếp nhà — lịch âm Việt Nam offline (UTC+7), lưu ngày giỗ & sinh nhật theo hồ sơ, nhắc trước giỗ 7 ngày & 1 ngày, nhắc sáng mùng 1/rằm & đếm ngược Tết, báo cả nhà qua Mimi sang nhà hoặc chia sẻ dạng chữ (Messenger/KakaoTalk/SMS), và kho 60 lời chúc + 80 tục ngữ offline.",
+  "releasedAt": "2026-12-30T02:55+07:00",
+  "changelog": "Tính năng mới: Mimi giữ nếp nhà — lịch âm Việt Nam offline (UTC+7), lưu ngày giỗ & sinh nhật theo hồ sơ, nhắc trước giỗ 7 ngày & 1 ngày, nhắc sáng mùng 1/rằm & đếm ngược Tết, báo cả nhà qua Mimi sang nhà hoặc chia sẻ dạng chữ (Messenger/KakaoTalk/SMS), và kho 60 lời chúc + 80 tục ngữ offline.",
+  "publishedAtMs": 1798573993701
 }
