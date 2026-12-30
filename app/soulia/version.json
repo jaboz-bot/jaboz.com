@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "apk": "Soulia-0.1.6.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.6.apk",
-  "sha256": "99485431287e78549e8eaafbbc42ea1325bad6acab06b3b9e634e9ba6cbf65ba",
-  "size": 11983347,
-  "notes": "0.1.6: Hai nhân vật CC0 mới, chọn Bạn nữ hoặc Bạn nam và tự đổi tên; chỉnh chân váy tự nhiên hơn; kiểm tra cập nhật khi mở app và khoảng 15 phút một lần.",
-  "releasedAt": "2026-12-30T11:52+07:00"
+  "versionCode": 8,
+  "versionName": "0.1.7",
+  "apk": "Soulia-0.1.7.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.7.apk",
+  "sha256": "e897cf8822bf400f86cc9645e92dc910972a38851c39800786420883c7dd88a7",
+  "size": 12646693,
+  "notes": "0.1.7: Chuyển động tự nhiên hơn (đi lại, đứng, ngồi, nằm, đọc sách, uống cà phê), giao diện gọn chỉ còn nút Cài đặt; nhận tín hiệu cập nhật qua FCM; tự khôi phục khi WebView gặp lỗi hiển thị.",
+  "releasedAt": "2026-12-30T13:42+07:00"
 }
