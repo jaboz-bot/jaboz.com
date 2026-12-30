@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
-  "apk": "Soulia-0.1.7.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.7.apk",
-  "sha256": "e897cf8822bf400f86cc9645e92dc910972a38851c39800786420883c7dd88a7",
-  "size": 12646693,
-  "notes": "0.1.7: Chuyển động tự nhiên hơn (đi lại, đứng, ngồi, nằm, đọc sách, uống cà phê), giao diện gọn chỉ còn nút Cài đặt; nhận tín hiệu cập nhật qua FCM; tự khôi phục khi WebView gặp lỗi hiển thị.",
-  "releasedAt": "2026-12-30T13:42+07:00"
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "apk": "Soulia-0.1.8.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.8.apk",
+  "sha256": "420cfee6c9cd525798adce187dd76b4fe0b1a04e7c36ff48b90e21a891802bce",
+  "size": 12648113,
+  "notes": "0.1.8: Giảm lỗi xuyên lớp giữa cơ thể, quần áo, đồ nội thất và đồ vật; nhân vật đi tránh đồ vật trong phòng; thêm quy trình chuyển đổi chuyển động Mixamo FBX.",
+  "releasedAt": "2026-12-30T14:30+07:00"
 }
