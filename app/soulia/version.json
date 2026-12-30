@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.9",
-  "apk": "Soulia-0.1.9.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.9.apk",
-  "sha256": "d81f2ba306eb29d672e802c9ebf0c0546c893f1e941396e7e2298482ab879395",
-  "size": 12667629,
-  "notes": "0.1.9: Chuyển động đứng yên và đi bộ từ Mixamo; va chạm với đồ nội thất; tự cầm và đặt cốc cà phê; sửa va chạm của tóc với gối khi nằm.",
-  "releasedAt": "2026-12-30T15:02+07:00"
+  "versionCode": 11,
+  "versionName": "0.1.10",
+  "apk": "Soulia-0.1.10.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.10.apk",
+  "sha256": "7a88014ef21355a863013c58f34fc7f08b2e758061a77119cb05cfd1934af422",
+  "size": 12699945,
+  "notes": "0.1.10: Sửa lỗi mất cánh tay khi đứng yên; giảm độ bóng; chỉnh tư thế ngồi ghế; thêm động tác leo lên giường; chỉ còn một cốc cà phê không quai.",
+  "releasedAt": "2026-12-30T15:29+07:00"
 }
