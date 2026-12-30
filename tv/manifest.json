@@ -1,29 +1,29 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 30,
-    "versionName": "1.2.27",
+    "versionCode": 31,
+    "versionName": "1.2.28",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "2cffb0f001387636abe3c7fb44f264ac27ddb31daebe16226da653449755f7c5",
-    "changelog": "Ứng dụng điện thoại tự kiểm tra, tải và cài bản cập nhật. Thêm nút Bật màn hình TV. Giao diện gọn hơn: chọn các bước cài đặt mở rộng khi cần, đưa tùy chọn chống tắt nền khi ngủ vào các bước cài đặt, đưa nhắc nhở lên ngay dưới nút Cài đặt 1 chạm và gộp danh sách kênh với khôi phục. Thêm nút Bật màn hình TV trong Nhắc nhở & điều khiển TV trên điện thoại. TV hiển thị thông báo ngắn ở giữa màn hình khi Admin thay đổi cài đặt, giới hạn âm lượng, hẹn giờ mở kênh hoặc tắt màn hình. Thông báo tự ẩn, có thể đóng bằng OK hoặc Quay lại. Giữ nguyên các nhắc nhở và lịch điều khiển hiện có.",
-    "size": 6537979,
-    "notes": "Ứng dụng điện thoại tự kiểm tra, tải và cài bản cập nhật. Thêm nút Bật màn hình TV. Giao diện gọn hơn: chọn các bước cài đặt mở rộng khi cần, đưa tùy chọn chống tắt nền khi ngủ vào các bước cài đặt, đưa nhắc nhở lên ngay dưới nút Cài đặt 1 chạm và gộp danh sách kênh với khôi phục. Thêm nút Bật màn hình TV trong Nhắc nhở & điều khiển TV trên điện thoại. TV hiển thị thông báo ngắn ở giữa màn hình khi Admin thay đổi cài đặt, giới hạn âm lượng, hẹn giờ mở kênh hoặc tắt màn hình. Thông báo tự ẩn, có thể đóng bằng OK hoặc Quay lại. Giữ nguyên các nhắc nhở và lịch điều khiển hiện có."
+    "sha256": "6cdbc710d2cc8ccb64a34935e7cbf94b0eb9abdec17dfd40acee4eccdbba6909",
+    "changelog": "Sửa tính năng bật màn hình TV Xiaomi từ điện thoại: thêm các cách bật dự phòng và kiểm tra trạng thái màn hình. Kiểm tra thêm khi tắt màn hình. Nút Nhắc nhở & điều khiển TV chuyển vào ngay dưới nút Cài đặt tự động (1-Click). Giữ nguyên nhắc nhở, giới hạn âm lượng và chống tắt nền khi ngủ.",
+    "size": 6539714,
+    "notes": "Sửa tính năng bật màn hình TV Xiaomi từ điện thoại: thêm các cách bật dự phòng và kiểm tra trạng thái màn hình. Kiểm tra thêm khi tắt màn hình. Nút Nhắc nhở & điều khiển TV chuyển vào ngay dưới nút Cài đặt tự động (1-Click). Giữ nguyên nhắc nhở, giới hạn âm lượng và chống tắt nền khi ngủ."
   },
   "vnMovies": {
-    "versionCode": 30,
-    "versionName": "1.2.27",
+    "versionCode": 31,
+    "versionName": "1.2.28",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "2cffb0f001387636abe3c7fb44f264ac27ddb31daebe16226da653449755f7c5",
-    "changelog": "Ứng dụng điện thoại tự kiểm tra, tải và cài bản cập nhật. Thêm nút Bật màn hình TV. Giao diện gọn hơn: chọn các bước cài đặt mở rộng khi cần, đưa tùy chọn chống tắt nền khi ngủ vào các bước cài đặt, đưa nhắc nhở lên ngay dưới nút Cài đặt 1 chạm và gộp danh sách kênh với khôi phục. Thêm nút Bật màn hình TV trong Nhắc nhở & điều khiển TV trên điện thoại. TV hiển thị thông báo ngắn ở giữa màn hình khi Admin thay đổi cài đặt, giới hạn âm lượng, hẹn giờ mở kênh hoặc tắt màn hình. Thông báo tự ẩn, có thể đóng bằng OK hoặc Quay lại. Giữ nguyên các nhắc nhở và lịch điều khiển hiện có.",
-    "size": 6537979,
-    "notes": "Ứng dụng điện thoại tự kiểm tra, tải và cài bản cập nhật. Thêm nút Bật màn hình TV. Giao diện gọn hơn: chọn các bước cài đặt mở rộng khi cần, đưa tùy chọn chống tắt nền khi ngủ vào các bước cài đặt, đưa nhắc nhở lên ngay dưới nút Cài đặt 1 chạm và gộp danh sách kênh với khôi phục. Thêm nút Bật màn hình TV trong Nhắc nhở & điều khiển TV trên điện thoại. TV hiển thị thông báo ngắn ở giữa màn hình khi Admin thay đổi cài đặt, giới hạn âm lượng, hẹn giờ mở kênh hoặc tắt màn hình. Thông báo tự ẩn, có thể đóng bằng OK hoặc Quay lại. Giữ nguyên các nhắc nhở và lịch điều khiển hiện có."
+    "sha256": "6cdbc710d2cc8ccb64a34935e7cbf94b0eb9abdec17dfd40acee4eccdbba6909",
+    "changelog": "Sửa tính năng bật màn hình TV Xiaomi từ điện thoại: thêm các cách bật dự phòng và kiểm tra trạng thái màn hình. Kiểm tra thêm khi tắt màn hình. Nút Nhắc nhở & điều khiển TV chuyển vào ngay dưới nút Cài đặt tự động (1-Click). Giữ nguyên nhắc nhở, giới hạn âm lượng và chống tắt nền khi ngủ.",
+    "size": 6539714,
+    "notes": "Sửa tính năng bật màn hình TV Xiaomi từ điện thoại: thêm các cách bật dự phòng và kiểm tra trạng thái màn hình. Kiểm tra thêm khi tắt màn hình. Nút Nhắc nhở & điều khiển TV chuyển vào ngay dưới nút Cài đặt tự động (1-Click). Giữ nguyên nhắc nhở, giới hạn âm lượng và chống tắt nền khi ngủ."
   },
   "phone": {
-    "versionCode": 30,
-    "versionName": "1.2.27",
+    "versionCode": 31,
+    "versionName": "1.2.28",
     "apkUrl": "https://jaboz.com/tv/XiaoMiTVSetup.apk",
-    "sha256": "e53c7d520f0903bf0a50400b8e4014ba0e853f914bfbbf25ee5b865c0a4d0c26",
-    "size": 6865621,
-    "changelog": "Ứng dụng điện thoại tự kiểm tra, tải và cài bản cập nhật. Thêm nút Bật màn hình TV. Giao diện gọn hơn: chọn các bước cài đặt mở rộng khi cần, đưa tùy chọn chống tắt nền khi ngủ vào các bước cài đặt, đưa nhắc nhở lên ngay dưới nút Cài đặt 1 chạm và gộp danh sách kênh với khôi phục."
+    "sha256": "2d6199de1728a3f86539bb888ccd88d115fb5de8321ee886e5ed7cf7a4db4b7d",
+    "size": 6874093,
+    "changelog": "Sửa tính năng bật màn hình TV Xiaomi từ điện thoại: thêm các cách bật dự phòng và kiểm tra trạng thái màn hình. Kiểm tra thêm khi tắt màn hình. Nút Nhắc nhở & điều khiển TV chuyển vào ngay dưới nút Cài đặt tự động (1-Click). Giữ nguyên nhắc nhở, giới hạn âm lượng và chống tắt nền khi ngủ."
   }
 }
