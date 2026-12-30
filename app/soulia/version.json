@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.12",
-  "apk": "Soulia-0.1.12.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.12.apk",
-  "sha256": "dd64fe0bac5282eeb15493e49a6509d062472dc95ced41afc84ad64811f8a450",
-  "size": 12699941,
-  "notes": "0.1.12: Bỏ bạn nữ ThreeDee 3D và lựa chọn mẫu nhân vật nữ; bạn nữ VRoid anime trở lại làm mặc định như v0.1.10.",
-  "releasedAt": "2026-12-30T21:32+07:00"
+  "versionCode": 14,
+  "versionName": "0.1.13",
+  "apk": "Soulia-0.1.13.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.13.apk",
+  "sha256": "001acfa58f8d4cb8cb693f47e16ec0d07174fbc90e61fd25feb9ed7508c36cb3",
+  "size": 12717617,
+  "notes": "0.1.13: Bạn nữ dùng dáng đứng yên Mixamo mới, khớp dáng trên Mixamo; bạn nam giữ nguyên.",
+  "releasedAt": "2026-12-30T22:41+07:00"
 }
