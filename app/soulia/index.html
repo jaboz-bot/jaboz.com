@@ -3,12 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Soulia - Jaboz</title>
-  <link rel="canonical" href="https://jaboz.com/app/">
-  <meta http-equiv="refresh" content="0; url=https://jaboz.com/app/">
-  <script>window.location.replace("https://jaboz.com/app/");</script>
+  <meta name="robots" content="noindex">
+  <title>Soulia</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; background: #14112b; color: #f6f2ff; }
+    main { text-align: center; padding: 32px 20px; }
+    img { width: 96px; height: 96px; border-radius: 22px; }
+    h1 { margin: 16px 0 4px; font-size: 28px; }
+    p { margin: 0 0 22px; color: #c9c2e6; }
+    a.btn { display: inline-block; padding: 13px 34px; border-radius: 14px; background: linear-gradient(135deg, #ff8db8, #8c7cf7); color: #fff; text-decoration: none; font-weight: 700; }
+  </style>
 </head>
 <body>
-  <p>Đang chuyển đến trang tải ứng dụng. <a href="https://jaboz.com/app/">Mở Jaboz để tải Soulia</a>.</p>
+  <main>
+    <img src="icon.png" alt="Soulia">
+    <h1>Soulia</h1>
+    <p id="ver">Phiên bản 0.1.15</p>
+    <a class="btn" id="dl" href="Soulia-0.1.15.apk">Tải về</a>
+  </main>
+  <script>
+    fetch('version.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (v) {
+      if (v.versionName) document.getElementById('ver').textContent = 'Phiên bản ' + v.versionName;
+      if (v.apk) document.getElementById('dl').href = v.apk;
+    }).catch(function () {});
+  </script>
 </body>
 </html>
