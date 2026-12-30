@@ -158,6 +158,34 @@
       "sha256": "7c42ca811afd98bcb592c2e97f39030e5eab8febf75201e4b98ec897e2087349",
       "size": 5302790,
       "notes": "Đổi biểu tượng app sang hình Mimi mới, xoá sạch 4 góc đen để nền hồng tím tràn hết khung. Giữ nguyên hình Mimi, mầm cây, tai nghe và các tia sáng."
+    },
+    {
+      "id": "soulia",
+      "name": "Soulia",
+      "developer": "Jaboz",
+      "category": "Ứng dụng",
+      "summary": "Nhân vật AI bạn đồng hành hình anime, sống trong điện thoại với nhịp sống và cảm xúc riêng.",
+      "description": "Soulia là nhân vật AI bạn đồng hành phong cách anime, có cử động và nhịp sống riêng, trí nhớ cảm xúc, cùng bong bóng nổi trên màn hình.",
+      "latestVersionCode": 6,
+      "latestVersionName": "0.1.5",
+      "minVersionCode": 1,
+      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.5.apk",
+      "sizeLabel": "12.5 MB",
+      "updated": "2026-12-30",
+      "requires": "Android 8.0+",
+      "icon": "https://jaboz.com/app/soulia/icon.png",
+      "screenshots": [],
+      "releaseNotes": "0.1.5: Tự cập nhật ngầm từ jaboz.com. Giữ nguyên nhân vật của v0.1.4.",
+      "details": [
+        "Nhân vật anime 3D với phòng ngủ, góc cà phê và ban công",
+        "Bong bóng nổi trên màn hình",
+        "Tự động cập nhật khi có bản mới"
+      ],
+      "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Soulia</b>.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Soulia khi máy hỏi.</li></ol>",
+      "pinned": false,
+      "packageName": "com.jaboz.soulia",
+      "sha256": "73492160f0e79f648b52c7e68fa6ddd671938742289a1564b630fa0f3a9d8561",
+      "size": 13070640
     }
   ]
 }
