@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
-  "apk": "Soulia-0.1.11.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.11.apk",
-  "sha256": "3114c4f8f09a308c40c9532289453c5763f130ce1f090255a0c0d394f5f36b46",
-  "size": 14163435,
-  "notes": "0.1.11: Thêm bạn nữ ThreeDee 3D làm mặc định; trong Cài đặt có thể đổi lại bạn nữ VRoid cũ; sửa tất trắng và viền tối quanh môi.",
-  "releasedAt": "2026-12-30T19:51+07:00"
+  "versionCode": 13,
+  "versionName": "0.1.12",
+  "apk": "Soulia-0.1.12.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.12.apk",
+  "sha256": "dd64fe0bac5282eeb15493e49a6509d062472dc95ced41afc84ad64811f8a450",
+  "size": 12699941,
+  "notes": "0.1.12: Bỏ bạn nữ ThreeDee 3D và lựa chọn mẫu nhân vật nữ; bạn nữ VRoid anime trở lại làm mặc định như v0.1.10.",
+  "releasedAt": "2026-12-30T21:32+07:00"
 }

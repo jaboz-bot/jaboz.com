@@ -166,16 +166,16 @@
       "category": "Ứng dụng",
       "summary": "Nhân vật AI bạn đồng hành hình anime, sống trong điện thoại với nhịp sống và cảm xúc riêng.",
       "description": "Soulia là nhân vật AI bạn đồng hành phong cách anime, có cử động và nhịp sống riêng, trí nhớ cảm xúc, cùng bong bóng nổi trên màn hình.",
-      "latestVersionCode": 12,
-      "latestVersionName": "0.1.11",
+      "latestVersionCode": 13,
+      "latestVersionName": "0.1.12",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.11.apk",
-      "sizeLabel": "14.2 MB",
+      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.12.apk",
+      "sizeLabel": "12.7 MB",
       "updated": "2026-12-30",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/soulia/icon.png",
       "screenshots": [],
-      "releaseNotes": "0.1.11: Thêm bạn nữ ThreeDee 3D làm mặc định; trong Cài đặt có thể đổi lại bạn nữ VRoid cũ; sửa tất trắng và viền tối quanh môi.",
+      "releaseNotes": "0.1.12: Bỏ bạn nữ ThreeDee 3D và lựa chọn mẫu nhân vật nữ; bạn nữ VRoid anime trở lại làm mặc định như v0.1.10.",
       "details": [
         "Nhân vật anime 3D với phòng ngủ, góc cà phê và ban công",
         "Bong bóng nổi trên màn hình",
@@ -184,8 +184,8 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Soulia</b>.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Soulia khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "com.jaboz.soulia",
-      "sha256": "3114c4f8f09a308c40c9532289453c5763f130ce1f090255a0c0d394f5f36b46",
-      "size": 14163435
+      "sha256": "dd64fe0bac5282eeb15493e49a6509d062472dc95ced41afc84ad64811f8a450",
+      "size": 12699941
     }
   ]
 }
