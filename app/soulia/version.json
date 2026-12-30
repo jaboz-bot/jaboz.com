@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.10",
-  "apk": "Soulia-0.1.10.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.10.apk",
-  "sha256": "7a88014ef21355a863013c58f34fc7f08b2e758061a77119cb05cfd1934af422",
-  "size": 12699945,
-  "notes": "0.1.10: Sửa lỗi mất cánh tay khi đứng yên; giảm độ bóng; chỉnh tư thế ngồi ghế; thêm động tác leo lên giường; chỉ còn một cốc cà phê không quai.",
-  "releasedAt": "2026-12-30T15:29+07:00"
+  "versionCode": 12,
+  "versionName": "0.1.11",
+  "apk": "Soulia-0.1.11.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.11.apk",
+  "sha256": "3114c4f8f09a308c40c9532289453c5763f130ce1f090255a0c0d394f5f36b46",
+  "size": 14163435,
+  "notes": "0.1.11: Thêm bạn nữ ThreeDee 3D làm mặc định; trong Cài đặt có thể đổi lại bạn nữ VRoid cũ; sửa tất trắng và viền tối quanh môi.",
+  "releasedAt": "2026-12-30T19:51+07:00"
 }
