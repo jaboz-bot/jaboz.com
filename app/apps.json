@@ -169,13 +169,13 @@
       "latestVersionCode": 14,
       "latestVersionName": "0.1.13",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.13.apk",
+      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.14.apk",
       "sizeLabel": "12.7 MB",
       "updated": "2026-12-30",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/soulia/icon.png",
       "screenshots": [],
-      "releaseNotes": "0.1.13: Bạn nữ dùng dáng đứng yên Mixamo mới, khớp dáng trên Mixamo; bạn nam giữ nguyên.",
+      "releaseNotes": "0.1.14: Thêm ô trò chuyện bằng chữ nối với trạm bộ não dùng chung jaboz-brain (Cloudflare), đổi cảm xúc & hành động theo câu trả lời.",
       "details": [
         "Nhân vật anime 3D với phòng ngủ, góc cà phê và ban công",
         "Bong bóng nổi trên màn hình",
@@ -184,8 +184,9 @@
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Soulia</b>.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Soulia khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "com.jaboz.soulia",
-      "sha256": "001acfa58f8d4cb8cb693f47e16ec0d07174fbc90e61fd25feb9ed7508c36cb3",
-      "size": 12717617
+      "sha256": "7aee5678cef05a646a3bcadcaf76351ba27180c8bb30ef46c06f81de7c0b81a9",
+      "size": 12720473,
+      "version": "0.1.14"
     }
   ]
 }
