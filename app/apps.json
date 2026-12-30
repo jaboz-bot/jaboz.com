@@ -166,23 +166,23 @@
       "category": "Ứng dụng",
       "summary": "",
       "description": "",
-      "latestVersionCode": 16,
-      "latestVersionName": "0.1.15",
+      "latestVersionCode": 17,
+      "latestVersionName": "0.1.16",
       "minVersionCode": 1,
-      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.15.apk",
+      "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.16.apk",
       "sizeLabel": "12.7 MB",
       "updated": "2026-12-30",
       "requires": "Android 8.0+",
       "icon": "https://jaboz.com/app/soulia/icon.png",
       "screenshots": [],
-      "releaseNotes": "Cập nhật 0.1.15",
+      "releaseNotes": "Cập nhật 0.1.16",
       "details": [],
       "installGuide": "<ol><li>Bấm <b>Tải về</b>, mở file APK vừa tải rồi bấm <b>Cài đặt</b>. Nếu Play Protect báo ứng dụng có hại, bấm <b>Chi tiết khác</b> → <b>Vẫn cài đặt</b>.</li><li>Mở <b>Soulia</b>.</li><li>Để tự cập nhật: bật <b>Cài ứng dụng không xác định</b> cho Soulia khi máy hỏi.</li></ol>",
       "pinned": false,
       "packageName": "com.jaboz.soulia",
-      "sha256": "a669935eb6ab91119f0cb25d962816eef042d0b7adbce4e84292bacdfb80c18b",
-      "size": 12720265,
-      "version": "0.1.15"
+      "sha256": "16acf7105a786ed2b660246c3bee635c72effb9ba30d998ef05bed3336eb7fad",
+      "size": 12728893,
+      "version": "0.1.16"
     }
   ]
 }
