@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 27,
-    "versionName": "1.2.24",
+    "versionCode": 28,
+    "versionName": "1.2.25",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "464320a2e9bc170d6913a3a497e7a3965211d8f6bb4fc80f1f9a429d40114b84",
-    "changelog": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk.",
-    "size": 6402291,
-    "notes": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk."
+    "sha256": "1e9cb1bd84edf4f67fd38302bee7fbd7235f1aa77ed8a66aa0fbce800cce5490",
+    "changelog": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk.",
+    "size": 6570497,
+    "notes": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk."
   },
   "vnMovies": {
-    "versionCode": 27,
-    "versionName": "1.2.24",
+    "versionCode": 28,
+    "versionName": "1.2.25",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "464320a2e9bc170d6913a3a497e7a3965211d8f6bb4fc80f1f9a429d40114b84",
-    "changelog": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk.",
-    "size": 6402291,
-    "notes": "TV GIA ĐÌNH liên tục kiểm tra khi màn hình bật và tự chuyển về nếu giao diện tiếng Trung của Xiaomi xuất hiện. Tự phát hiện khi TV thức dậy và kết nối lại dịch vụ nút Home nếu bị ngắt. Ứng dụng điện thoại có nút Chống tắt nền khi ngủ (Xiaomi). Giữ nguyên FPT Play và RustDesk."
+    "sha256": "1e9cb1bd84edf4f67fd38302bee7fbd7235f1aa77ed8a66aa0fbce800cce5490",
+    "changelog": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk.",
+    "size": 6570497,
+    "notes": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk."
   }
 }
