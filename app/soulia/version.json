@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "0.1.8",
-  "apk": "Soulia-0.1.8.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.8.apk",
-  "sha256": "420cfee6c9cd525798adce187dd76b4fe0b1a04e7c36ff48b90e21a891802bce",
-  "size": 12648113,
-  "notes": "0.1.8: Giảm lỗi xuyên lớp giữa cơ thể, quần áo, đồ nội thất và đồ vật; nhân vật đi tránh đồ vật trong phòng; thêm quy trình chuyển đổi chuyển động Mixamo FBX.",
-  "releasedAt": "2026-12-30T14:30+07:00"
+  "versionCode": 10,
+  "versionName": "0.1.9",
+  "apk": "Soulia-0.1.9.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.9.apk",
+  "sha256": "d81f2ba306eb29d672e802c9ebf0c0546c893f1e941396e7e2298482ab879395",
+  "size": 12667629,
+  "notes": "0.1.9: Chuyển động đứng yên và đi bộ từ Mixamo; va chạm với đồ nội thất; tự cầm và đặt cốc cà phê; sửa va chạm của tóc với gối khi nằm.",
+  "releasedAt": "2026-12-30T15:02+07:00"
 }
