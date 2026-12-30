@@ -1,12 +1,12 @@
 {
-  "versionCode": 157,
-  "versionName": "1.1.155",
-  "apk": "Mimi-AI-1.1.155.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.155.apk",
-  "sha256": "759e118b2d7ce957bde08eefe6fce6dd120bcc8523bf277c426dd5edfeae19e1",
-  "size": 5405253,
-  "notes": "Tính năng mới: Trang phục theo mùa cho Mimi — Áo dài Tết & Khăn đóng (23 tháng Chạp–Mùng 7), Mũ sinh nhật, Lồng đèn ông sao Trung Thu, Mũ Noel & Khăn quàng, Hoa 8/3 & 20/10; đồng bộ mọi tư thế kể cả bong bóng nổi, ló mép màn hình và Mimi khách. Có công tắc tắt/bật theo hồ sơ.",
-  "releasedAt": "2026-12-30T03:20+07:00",
-  "changelog": "Tính năng mới: Trang phục theo mùa cho Mimi — Áo dài Tết & Khăn đóng (23 tháng Chạp–Mùng 7), Mũ sinh nhật, Lồng đèn ông sao Trung Thu, Mũ Noel & Khăn quàng, Hoa 8/3 & 20/10; đồng bộ mọi tư thế kể cả bong bóng nổi, ló mép màn hình và Mimi khách. Có công tắc tắt/bật theo hồ sơ.",
-  "publishedAtMs": 1798575402613
+  "versionCode": 158,
+  "versionName": "1.1.156",
+  "apk": "Mimi-AI-1.1.156.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.156.apk",
+  "sha256": "5a29d8c1454b4e9152eabbcd17062d57f0126e1e69db817d6af4c2ca7344f7c5",
+  "size": 5438021,
+  "notes": "Mimi nghe liên tục hơn và hỏi thăm trước khi tạm biệt. Kể chuyện dài mạch lạc hơn, nói \"kể tiếp\" để nghe tiếp từ chỗ dừng. Nhắn tin bạn bè bằng giọng nói, không còn thẻ xác nhận. Hồ sơ không bắt buộc tên thật; Mimi hỏi tên gửi tin một lần. Thêm trang phục ngày lễ quanh năm, ngày thường và ngày giỗ Mimi giữ diện mạo bình thường.",
+  "releasedAt": "2026-12-30T22:49+07:00",
+  "changelog": "Mimi nghe liên tục hơn và hỏi thăm trước khi tạm biệt. Kể chuyện dài mạch lạc hơn, nói \"kể tiếp\" để nghe tiếp từ chỗ dừng. Nhắn tin bạn bè bằng giọng nói, không còn thẻ xác nhận. Hồ sơ không bắt buộc tên thật; Mimi hỏi tên gửi tin một lần. Thêm trang phục ngày lễ quanh năm, ngày thường và ngày giỗ Mimi giữ diện mạo bình thường.",
+  "publishedAtMs": 1798645777265
 }
