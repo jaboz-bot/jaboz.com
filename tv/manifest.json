@@ -1,21 +1,21 @@
 {
   "channelsUrl": "https://jaboz.com/tv/vn_channels.m3u",
   "vnTv": {
-    "versionCode": 28,
-    "versionName": "1.2.25",
+    "versionCode": 29,
+    "versionName": "1.2.26",
     "apkUrl": "https://jaboz.com/tv/vn-tv.apk",
-    "sha256": "1e9cb1bd84edf4f67fd38302bee7fbd7235f1aa77ed8a66aa0fbce800cce5490",
-    "changelog": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk.",
-    "size": 6570497,
-    "notes": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk."
+    "sha256": "e33fc9a84eeec118fcb69c7a793441220428a39873fee8d0de86df108e724d09",
+    "changelog": "Sửa thanh trên trang chủ: đồng hồ, ngày và nút cài đặt luôn nằm bên phải. Nhắc nhở kiểu báo thức: chọn chuông (chuông nhẹ, chuông, báo thức cổ điển, chuông chùa, chim hót hoặc không chuông), reo đến khi bấm OK, và có thể mở YouTube, một link YouTube hoặc một kênh truyền hình sau khi nhắc. Điều khiển từ điện thoại: giới hạn âm lượng, hẹn giờ tắt màn hình, nhắc nghỉ mắt và tự mở kênh theo giờ. Mục Nhắc nhở & điều khiển TV trên điện thoại có nút Thêm và danh sách các mục. Giữ nguyên nhắc nhở cũ, chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk.",
+    "size": 6531203,
+    "notes": "Sửa thanh trên trang chủ: đồng hồ, ngày và nút cài đặt luôn nằm bên phải. Nhắc nhở kiểu báo thức: chọn chuông (chuông nhẹ, chuông, báo thức cổ điển, chuông chùa, chim hót hoặc không chuông), reo đến khi bấm OK, và có thể mở YouTube, một link YouTube hoặc một kênh truyền hình sau khi nhắc. Điều khiển từ điện thoại: giới hạn âm lượng, hẹn giờ tắt màn hình, nhắc nghỉ mắt và tự mở kênh theo giờ. Mục Nhắc nhở & điều khiển TV trên điện thoại có nút Thêm và danh sách các mục. Giữ nguyên nhắc nhở cũ, chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk."
   },
   "vnMovies": {
-    "versionCode": 28,
-    "versionName": "1.2.25",
+    "versionCode": 29,
+    "versionName": "1.2.26",
     "apkUrl": "https://jaboz.com/tv/vn-movies.apk",
-    "sha256": "1e9cb1bd84edf4f67fd38302bee7fbd7235f1aa77ed8a66aa0fbce800cce5490",
-    "changelog": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk.",
-    "size": 6570497,
-    "notes": "Thêm tính năng Nhắc nhở hằng ngày: đến giờ TV hiện bảng nhắc nhở to giữa màn hình và phát chuông nhẹ. Đặt lịch nhắc từ ứng dụng trên điện thoại, mục Nhắc nhở trên TV. Giữ nguyên chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk."
+    "sha256": "e33fc9a84eeec118fcb69c7a793441220428a39873fee8d0de86df108e724d09",
+    "changelog": "Sửa thanh trên trang chủ: đồng hồ, ngày và nút cài đặt luôn nằm bên phải. Nhắc nhở kiểu báo thức: chọn chuông (chuông nhẹ, chuông, báo thức cổ điển, chuông chùa, chim hót hoặc không chuông), reo đến khi bấm OK, và có thể mở YouTube, một link YouTube hoặc một kênh truyền hình sau khi nhắc. Điều khiển từ điện thoại: giới hạn âm lượng, hẹn giờ tắt màn hình, nhắc nghỉ mắt và tự mở kênh theo giờ. Mục Nhắc nhở & điều khiển TV trên điện thoại có nút Thêm và danh sách các mục. Giữ nguyên nhắc nhở cũ, chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk.",
+    "size": 6531203,
+    "notes": "Sửa thanh trên trang chủ: đồng hồ, ngày và nút cài đặt luôn nằm bên phải. Nhắc nhở kiểu báo thức: chọn chuông (chuông nhẹ, chuông, báo thức cổ điển, chuông chùa, chim hót hoặc không chuông), reo đến khi bấm OK, và có thể mở YouTube, một link YouTube hoặc một kênh truyền hình sau khi nhắc. Điều khiển từ điện thoại: giới hạn âm lượng, hẹn giờ tắt màn hình, nhắc nghỉ mắt và tự mở kênh theo giờ. Mục Nhắc nhở & điều khiển TV trên điện thoại có nút Thêm và danh sách các mục. Giữ nguyên nhắc nhở cũ, chống quay về giao diện Xiaomi khi bật TV, FPT Play và RustDesk."
   }
 }
