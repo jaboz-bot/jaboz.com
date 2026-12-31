@@ -1,8 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "0.1.32",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.32.apk",
-  "sha256": "d73a5cc03da90fb4e597da6942545ea7be2d7f0f4c60f1fbe85b3fa21bf617bb",
-  "size": 2649060,
-  "notes": "Cập nhật 0.1.32"
+  "versionCode": 34,
+  "versionName": "0.1.33",
+  "apk": "Soulia-0.1.33.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.33.apk",
+  "sha256": "be0ef83089ed9afdec91e1b413a372b072454ec10ebbbff8aee7f66ebb2dd744",
+  "size": 2649324,
+  "notes": "Cập nhật 0.1.33"
 }
