@@ -1,12 +1,12 @@
 {
-  "versionCode": 158,
-  "versionName": "1.1.156",
-  "apk": "Mimi-AI-1.1.156.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.156.apk",
-  "sha256": "5a29d8c1454b4e9152eabbcd17062d57f0126e1e69db817d6af4c2ca7344f7c5",
+  "versionCode": 159,
+  "versionName": "1.1.157",
+  "apk": "Mimi-AI-1.1.157.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.157.apk",
+  "sha256": "1f080741af2afb0912ee37afca29398dbd32302a394a1057fe557b98f7488f34",
   "size": 5438021,
-  "notes": "Mimi nghe liên tục hơn và hỏi thăm trước khi tạm biệt. Kể chuyện dài mạch lạc hơn, nói \"kể tiếp\" để nghe tiếp từ chỗ dừng. Nhắn tin bạn bè bằng giọng nói, không còn thẻ xác nhận. Hồ sơ không bắt buộc tên thật; Mimi hỏi tên gửi tin một lần. Thêm trang phục ngày lễ quanh năm, ngày thường và ngày giỗ Mimi giữ diện mạo bình thường.",
-  "releasedAt": "2026-12-30T22:49+07:00",
-  "changelog": "Mimi nghe liên tục hơn và hỏi thăm trước khi tạm biệt. Kể chuyện dài mạch lạc hơn, nói \"kể tiếp\" để nghe tiếp từ chỗ dừng. Nhắn tin bạn bè bằng giọng nói, không còn thẻ xác nhận. Hồ sơ không bắt buộc tên thật; Mimi hỏi tên gửi tin một lần. Thêm trang phục ngày lễ quanh năm, ngày thường và ngày giỗ Mimi giữ diện mạo bình thường.",
-  "publishedAtMs": 1798645777265
+  "notes": "Khi kể chuyện, Mimi không tự nói tiếp trước khi bạn trả lời. Nếu Mimi hỏi, Mimi chờ bạn đáp: nói \"có\", \"ừ\" hoặc \"kể tiếp\" thì Mimi kể tiếp đúng câu chuyện đang dở; nói \"thôi\" hoặc \"không\" thì Mimi dừng lại. Mimi kể hết câu chuyện bạn yêu cầu và không tự chuyển sang chuyện khác.",
+  "releasedAt": "2026-12-31T11:45+07:00",
+  "changelog": "Khi kể chuyện, Mimi không tự nói tiếp trước khi bạn trả lời. Nếu Mimi hỏi, Mimi chờ bạn đáp: nói \"có\", \"ừ\" hoặc \"kể tiếp\" thì Mimi kể tiếp đúng câu chuyện đang dở; nói \"thôi\" hoặc \"không\" thì Mimi dừng lại. Mimi kể hết câu chuyện bạn yêu cầu và không tự chuyển sang chuyện khác.",
+  "publishedAtMs": 1798692294386
 }
