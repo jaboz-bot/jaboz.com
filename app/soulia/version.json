@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "0.1.28",
-  "apk": "Soulia-0.1.28.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.28.apk",
-  "sha256": "4f5ab9662446cb8747c3b1d9fab2b08d3e26d84d88f6b06532b8d29842717c6d",
-  "size": 2632316,
-  "notes": "Cập nhật 0.1.28",
-  "releasedAt": "2026-12-31T09:05+07:00"
+  "versionCode": 30,
+  "versionName": "0.1.29",
+  "apk": "Soulia-0.1.29.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.29.apk",
+  "sha256": "a1201461b53d262c4bca8ee3f961083854478bbe06ba6fb63b1253a455ac7d6d",
+  "size": 2639676,
+  "notes": "Cập nhật 0.1.29",
+  "releasedAt": "2026-12-31T16:57+07:00"
 }
