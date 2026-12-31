@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.12",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=14",
-  "sha256": "644c6c57cef28fc089a3cec2c3bf553168ec81fdb582daf148ea4cb9ffb40b58",
+  "versionCode": 15,
+  "versionName": "1.1.13",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=15",
+  "sha256": "5083f93bae05789d48354be16fac6601236e6f2a1ccebccaaf959aacdef9cce4",
   "size": 3479401,
-  "notes": "1.1.12: Màn Cài đặt máy nhận SMS hiện rõ từng khe SIM của máy nhận (nhà mạng + số điện thoại, khe trống ghi \"Trống\") và tin gần nhất của từng SIM (thời gian · người gửi · mã OTP hoặc đoạn đầu tin). Bỏ các dòng trùng cho gọn."
+  "notes": "1.1.13: Mỗi tin chuyển sang máy xem OTP ghi rõ tin đến SIM nào của máy nhận (ví dụ: Viettel · 31/12 15:13 · SIM 1 · 0912 345 267), ở ô mã lớn, danh sách 20 OTP gần nhất và thông báo OTP mới."
 }
