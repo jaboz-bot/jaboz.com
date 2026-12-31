@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.14",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=16",
-  "sha256": "3514f466a8649339b5f0b60d8c6ca2296c8845b71d2d321455e02a2972f1b78d",
-  "size": 3528593,
-  "notes": "1.1.14: Hiển thị pin & trạng thái sạc của máy nhận SMS trên máy xem OTP; thêm mục Nhắc pin bằng giọng nói (cài đặt từ xa ngưỡng pin, chu kỳ lặp lại kể cả khi đang sạc, nội dung câu nhắc hỗ trợ {pin}, nút Nghe thử và tùy chọn Máy này cũng đọc)."
+  "versionCode": 17,
+  "versionName": "1.1.15",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=17",
+  "sha256": "13d6e0eaba8a003d13d37ce46b76c7d8c57bef0833e31d4ffbf5f61b69c7736b",
+  "size": 3590341,
+  "notes": "1.1.15: Chỉnh từ xa âm lượng nhắc pin (mặc định 100%); dừng nhắc khi cắm sạc; chọn thời gian nhắc lại từ 1 đến 60 phút; bấm vào ô pin trên màn hình chính để mở cài đặt nhắc pin."
 }
