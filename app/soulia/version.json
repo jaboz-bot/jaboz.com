@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.22",
-  "apk": "Soulia-0.1.22.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.22.apk",
-  "sha256": "6fc38269b859e7fc3c616f285fccaca6347c9331ee2599038e7fb4154fb4cf15",
-  "size": 22756977,
-  "notes": "Sửa giọng tự nhiên không phát tiếng; luôn có giọng Android dự phòng; nhãn phiên bản đúng; thêm mục Cập nhật ứng dụng trong Cài đặt.",
-  "releasedAt": "2026-12-31T02:56+07:00"
+  "versionCode": 24,
+  "versionName": "0.1.23",
+  "apk": "Soulia-0.1.23.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.23.apk",
+  "sha256": "4fec04a58db47e04ff6a99c0c3da193109d0162829ff82c84905ca441de5af8f",
+  "size": 22760957,
+  "notes": "Cập nhật 0.1.23",
+  "releasedAt": "2026-12-31T09:18+07:00"
 }
