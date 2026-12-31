@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "0.1.25",
-  "apk": "Soulia-0.1.25.apk",
-  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.25.apk",
-  "sha256": "959eacd3a2f1f929ea050bb435b7ac45941362a896391eb7b36f2d264f97b69b",
-  "size": 22896473,
-  "notes": "Cập nhật 0.1.25",
-  "releasedAt": "2026-12-31T12:35+07:00"
+  "versionCode": 27,
+  "versionName": "0.1.26",
+  "apk": "Soulia-0.1.26.apk",
+  "apkUrl": "https://jaboz.com/app/soulia/Soulia-0.1.26.apk",
+  "sha256": "849e4a36a3775d69b3fc3eb7fc4c1a1eb228865e901360af02e8544a26ae1f40",
+  "size": 22898301,
+  "notes": "Cập nhật 0.1.26: sửa tư thế bàn tay và ngón tay cho mọi hành động.",
+  "releasedAt": "2026-12-31T14:38+07:00"
 }
