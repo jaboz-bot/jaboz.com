@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.10",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=12",
-  "sha256": "451415bf560bdd1daaa03d340e551c81696fec3b42d9219fa5f7fc06d0e06469",
-  "size": 3463017,
-  "notes": "1.1.10: Tự kéo cấu hình mới nhất từ máy xem OTP ngay khi có SMS tới (kể cả khi dịch vụ nền bị tắt), tự bật lại dịch vụ nền sau khi tự cập nhật ngầm, tự gửi lại qua WorkManager nếu mạng chập chờn, lọc SIM an toàn khi không đọc được số SIM, và hiển thị trạng thái áp dụng cùng kết quả tin nhắn gần nhất trên máy xem OTP."
+  "versionCode": 13,
+  "versionName": "1.1.11",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=13",
+  "sha256": "3376d7dbbbf8163378bf0267083468cf11b68f88620d41bdc470bdcc87e8d3b7",
+  "size": 3479401,
+  "notes": "1.1.11: Thêm chẩn đoán sức khỏe máy nhận SMS từ xa (quyền nhận/đọc SMS, pin, SIM đang hoạt động, thời gian & người gửi tin mới nhất trong hộp thư — không lưu nội dung tin), quét bù hộp thư đến định kỳ mỗi 15 phút để vớt tin bị lỡ broadcast, nút Gửi tin thử từ xa trên máy xem OTP (đo thời gian phản hồi và báo rõ bước lỗi), và ghi nhận đầy đủ cả trường hợp lỗi vào trạng thái máy nhận."
 }
