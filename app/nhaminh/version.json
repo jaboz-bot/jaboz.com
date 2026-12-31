@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apk": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=2",
-  "sha256": "f81676fb5f87a4995b3d2dd8e6860c6aa72d2b6c2107c33b6ab028d30b659822",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apk": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=3",
+  "sha256": "bcba4e3c372f45a914f27cb30298573ab49bf4bbea67da3aa23c1d8d38512d01",
   "size": 1965388,
-  "notes": "1.0.1: Logo mới."
+  "notes": "1.0.2: Lịch gọn hơn, màu tươi hơn."
 }
