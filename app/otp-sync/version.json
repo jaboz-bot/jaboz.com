@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.13",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=15",
-  "sha256": "5083f93bae05789d48354be16fac6601236e6f2a1ccebccaaf959aacdef9cce4",
-  "size": 3479401,
-  "notes": "1.1.13: Mỗi tin chuyển sang máy xem OTP ghi rõ tin đến SIM nào của máy nhận (ví dụ: Viettel · 31/12 15:13 · SIM 1 · 0912 345 267), ở ô mã lớn, danh sách 20 OTP gần nhất và thông báo OTP mới."
+  "versionCode": 16,
+  "versionName": "1.1.14",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=16",
+  "sha256": "3514f466a8649339b5f0b60d8c6ca2296c8845b71d2d321455e02a2972f1b78d",
+  "size": 3528593,
+  "notes": "1.1.14: Hiển thị pin & trạng thái sạc của máy nhận SMS trên máy xem OTP; thêm mục Nhắc pin bằng giọng nói (cài đặt từ xa ngưỡng pin, chu kỳ lặp lại kể cả khi đang sạc, nội dung câu nhắc hỗ trợ {pin}, nút Nghe thử và tùy chọn Máy này cũng đọc)."
 }
