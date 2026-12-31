@@ -52,15 +52,9 @@ test("overlay keeps the catalog download when the manifest apk is not this app",
 test("other store entries are not switched onto their own version files", () => {
   const catalog = JSON.parse(fs.readFileSync(new URL("../app/apps.json", import.meta.url), "utf8"));
   const byId = Object.fromEntries(catalog.apps.map((app) => [app.id, app]));
-  assert.equal(byId["vo-can"].versionUrl, undefined);
-  assert.equal(byId["vo-can"].latestVersionName, "2.0");
-  assert.equal(byId["vo-can"].latestVersionCode, 6);
-  assert.equal(byId["vo-can"].apkUrl, "https://jaboz.com/app/vo-can/Vo-Can.apk");
-  assert.equal(versionText(byId["vo-can"]), "2.0");
-  assert.equal(byId["jaboz-manager"].versionUrl, undefined);
-  assert.equal(byId["jaboz-manager"].latestVersionName, "1.0.3");
-  assert.equal(byId["jaboz-manager"].apkUrl, "https://jaboz.com/app/jaboz-manager/Jaboz-Manager.apk?v=4");
-  assert.equal(versionText(byId["jaboz-manager"]), "1.0.3");
+  assert.equal(byId["vo-can"], undefined);
+  assert.equal(byId["jaboz-manager"], undefined);
+  for (const app of catalog.apps) assert.equal(app.versionUrl, undefined);
   assert.equal(byId["you-and-me"], undefined);
   assert.equal(isCatalogVersionUrl("./you-and-me/version.json"), true);
   assert.equal(isCatalogVersionUrl("https://example.invalid/version.json"), false);
