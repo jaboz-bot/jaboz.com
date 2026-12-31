@@ -190,6 +190,36 @@
       "apk": "Soulia-0.1.31.apk",
       "notes": "Cập nhật 0.1.31",
       "releasedAt": "2026-12-31T13:08+07:00"
+    },
+    {
+      "id": "nhaminh",
+      "name": "Nhà Mình",
+      "developer": "Jaboz",
+      "category": "Ứng dụng",
+      "summary": "",
+      "description": "",
+      "latestVersionCode": 1,
+      "latestVersionName": "1.0.0",
+      "minVersionCode": 1,
+      "apkUrl": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=1",
+      "sizeLabel": "1.2 MB",
+      "updated": "2026-12-31",
+      "requires": "Android 7.0+",
+      "icon": "https://jaboz.com/app/nhaminh/icon.png",
+      "screenshots": [],
+      "releaseNotes": "Phiên bản 1.0.0",
+      "details": [],
+      "installGuide": "<ol><li>Bấm <b>Tải về</b> và mở file APK vừa tải.</li><li>Nếu máy hỏi, cho phép trình duyệt cài ứng dụng từ nguồn không xác định.</li><li>Bấm <b>Cài đặt</b>, sau đó mở <b>Nhà Mình</b> và cấp các quyền được yêu cầu.</li></ol>",
+      "pinned": false,
+      "packageName": "com.jaboz.nhaminh",
+      "sha256": "3e30df72f2a89f78a4364a1e25009536300392bc4e1ffb5e97daf3105a956d68",
+      "size": 1183256,
+      "version": "1.0.0",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "apk": "Nha-Minh.apk",
+      "notes": "Phiên bản 1.0.0",
+      "releasedAt": "2026-12-31T22:50+07:00"
     }
   ]
 }
