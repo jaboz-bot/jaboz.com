@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.11",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=13",
-  "sha256": "3376d7dbbbf8163378bf0267083468cf11b68f88620d41bdc470bdcc87e8d3b7",
+  "versionCode": 14,
+  "versionName": "1.1.12",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=14",
+  "sha256": "644c6c57cef28fc089a3cec2c3bf553168ec81fdb582daf148ea4cb9ffb40b58",
   "size": 3479401,
-  "notes": "1.1.11: Thêm chẩn đoán sức khỏe máy nhận SMS từ xa (quyền nhận/đọc SMS, pin, SIM đang hoạt động, thời gian & người gửi tin mới nhất trong hộp thư — không lưu nội dung tin), quét bù hộp thư đến định kỳ mỗi 15 phút để vớt tin bị lỡ broadcast, nút Gửi tin thử từ xa trên máy xem OTP (đo thời gian phản hồi và báo rõ bước lỗi), và ghi nhận đầy đủ cả trường hợp lỗi vào trạng thái máy nhận."
+  "notes": "1.1.12: Màn Cài đặt máy nhận SMS hiện rõ từng khe SIM của máy nhận (nhà mạng + số điện thoại, khe trống ghi \"Trống\") và tin gần nhất của từng SIM (thời gian · người gửi · mã OTP hoặc đoạn đầu tin). Bỏ các dòng trùng cho gọn."
 }
