@@ -1,12 +1,12 @@
 {
-  "versionCode": 159,
-  "versionName": "1.1.157",
-  "apk": "Mimi-AI-1.1.157.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.157.apk",
-  "sha256": "1f080741af2afb0912ee37afca29398dbd32302a394a1057fe557b98f7488f34",
+  "versionCode": 160,
+  "versionName": "1.1.158",
+  "apk": "Mimi-AI-1.1.158.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.158.apk",
+  "sha256": "f9871ba902a2b1bfa61f4919b72b5eb07a56bc21ee0ecd0c123acadea905d108",
   "size": 5438021,
-  "notes": "Khi kể chuyện, Mimi không tự nói tiếp trước khi bạn trả lời. Nếu Mimi hỏi, Mimi chờ bạn đáp: nói \"có\", \"ừ\" hoặc \"kể tiếp\" thì Mimi kể tiếp đúng câu chuyện đang dở; nói \"thôi\" hoặc \"không\" thì Mimi dừng lại. Mimi kể hết câu chuyện bạn yêu cầu và không tự chuyển sang chuyện khác.",
-  "releasedAt": "2026-12-31T11:45+07:00",
-  "changelog": "Khi kể chuyện, Mimi không tự nói tiếp trước khi bạn trả lời. Nếu Mimi hỏi, Mimi chờ bạn đáp: nói \"có\", \"ừ\" hoặc \"kể tiếp\" thì Mimi kể tiếp đúng câu chuyện đang dở; nói \"thôi\" hoặc \"không\" thì Mimi dừng lại. Mimi kể hết câu chuyện bạn yêu cầu và không tự chuyển sang chuyện khác.",
-  "publishedAtMs": 1798692294386
+  "notes": "Tin nhắn gõ không còn bị kẹt khi máy chủ chưa kết nối được: Mimi thử lại và gửi khi kết nối được. Nếu máy vẫn có mạng, Mimi không báo nhầm là đang ngoại tuyến. Trang phục ngày lễ được vẽ nhẹ hơn để Mimi bớt giật trên máy yếu.",
+  "releasedAt": "2027-01-01T11:10+07:00",
+  "changelog": "Tin nhắn gõ không còn bị kẹt khi máy chủ chưa kết nối được: Mimi thử lại và gửi khi kết nối được. Nếu máy vẫn có mạng, Mimi không báo nhầm là đang ngoại tuyến. Trang phục ngày lễ được vẽ nhẹ hơn để Mimi bớt giật trên máy yếu.",
+  "publishedAtMs": 1798776516704
 }
