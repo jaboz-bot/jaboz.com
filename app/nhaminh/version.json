@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apk": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=10",
-  "sha256": "f2742f7c399641e37b87569c30f19c8a86cda339aa9c080d9f62a5f4df385353",
-  "size": 4505583,
-  "notes": "1.0.9: Nhắc cập nhật rõ hơn."
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "apk": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=11",
+  "sha256": "ccbf1455b742fa12af3a4ac8893d1914ceea031fb7c8157994f1ce340962b9fc",
+  "size": 4505587,
+  "notes": "1.0.10: Giao diện Cài đặt gọn hơn."
 }
