@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apk": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=8",
-  "sha256": "2b0691a1d851cf4b010b871377cf15c2ed66ba07c350c73c7a175717af575a28",
-  "size": 4487047,
-  "notes": "1.0.7: Kết nối, tìm máy và dọn dẹp từ xa."
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apk": "https://jaboz.com/app/nhaminh/Nha-Minh.apk?v=9",
+  "sha256": "8ec913611eb8165c025d32baf98c2f1a3fdce115cfdf8d952d0792a7542eb3a5",
+  "size": 4487043,
+  "notes": "1.0.8: Sửa lỗi tạo mã kết nối."
 }
