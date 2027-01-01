@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.16",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=18",
-  "sha256": "d5880051cae51f37e199345d5f5159d278d92cfb61e2b79875ef967a0e8e8963",
-  "size": 3606889,
-  "notes": "1.1.16: Giữ Wi‑Fi của máy nhận luôn thức khi tắt màn hình; lưu Wi‑Fi nhà để tự kết nối lại; nhắc bằng giọng nói khi mất Wi‑Fi quá lâu; máy xem xem được trạng thái mạng của máy nhận."
+  "versionCode": 19,
+  "versionName": "1.1.17",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=19",
+  "sha256": "55a0fc59067a42556ec3c6c448aab95cc06ae5038b5e22d741d44241e360356d",
+  "size": 3623277,
+  "notes": "1.1.17: Chỉ nhắc khi máy nhận mất cả Wi‑Fi lẫn mạng di động; tự bật lại Wi‑Fi trên Android 9 trở xuống; máy xem thấy phiên bản Android của máy nhận; sửa lỗi đồng bộ trạng thái mạng."
 }
