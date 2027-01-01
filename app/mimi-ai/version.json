@@ -1,12 +1,12 @@
 {
-  "versionCode": 161,
-  "versionName": "1.1.159",
-  "apk": "Mimi-AI-1.1.159.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.159.apk",
-  "sha256": "e01601085b439340e0fb368e4d176e11265c2803caf7a7bdc16c7e1ce46fcc56",
-  "size": 5421637,
-  "notes": "Bỏ toàn bộ trang phục theo mùa để Mimi vẽ lại như trước và chạy mượt hơn. Bong bóng nổi mặc định tắt; công tắc chỉ hiện bật khi bong bóng thật sự được bật. Khi chưa bật, trang chủ có thẻ Bật bong bóng Mimi.",
-  "releasedAt": "2027-01-01T12:30+07:00",
-  "changelog": "Bỏ toàn bộ trang phục theo mùa để Mimi vẽ lại như trước và chạy mượt hơn. Bong bóng nổi mặc định tắt; công tắc chỉ hiện bật khi bong bóng thật sự được bật. Khi chưa bật, trang chủ có thẻ Bật bong bóng Mimi.",
-  "publishedAtMs": 1798781405937
+  "versionCode": 162,
+  "versionName": "1.1.160",
+  "apk": "Mimi-AI-1.1.160.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.160.apk",
+  "sha256": "8084d75d9352a9190608bd8709a76e978f181ecb4ea02f54e13a673de0a6e5bd",
+  "size": 5766728,
+  "notes": "Tự động sao lưu lịch sử trò chuyện, trí nhớ, nhắc hẹn, Hồ sơ Mimi, bạn bè và hồ sơ gia đình lên máy chủ theo Gmail cho mọi người dùng, bảo vệ bằng Đăng nhập Google. Xóa app cài lại và đăng nhập đúng Gmail là dữ liệu tự khôi phục đầy đủ.",
+  "releasedAt": "2027-01-01T13:04+07:00",
+  "changelog": "Tự động sao lưu lịch sử trò chuyện, trí nhớ, nhắc hẹn, Hồ sơ Mimi, bạn bè và hồ sơ gia đình lên máy chủ theo Gmail cho mọi người dùng, bảo vệ bằng Đăng nhập Google. Xóa app cài lại và đăng nhập đúng Gmail là dữ liệu tự khôi phục đầy đủ.",
+  "publishedAtMs": 1798783455179
 }
