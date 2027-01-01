@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1.15",
-  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=17",
-  "sha256": "13d6e0eaba8a003d13d37ce46b76c7d8c57bef0833e31d4ffbf5f61b69c7736b",
-  "size": 3590341,
-  "notes": "1.1.15: Chỉnh từ xa âm lượng nhắc pin (mặc định 100%); dừng nhắc khi cắm sạc; chọn thời gian nhắc lại từ 1 đến 60 phút; bấm vào ô pin trên màn hình chính để mở cài đặt nhắc pin."
+  "versionCode": 18,
+  "versionName": "1.1.16",
+  "apk": "https://jaboz.com/app/otp-sync/OTP-Sync.apk?v=18",
+  "sha256": "d5880051cae51f37e199345d5f5159d278d92cfb61e2b79875ef967a0e8e8963",
+  "size": 3606889,
+  "notes": "1.1.16: Giữ Wi‑Fi của máy nhận luôn thức khi tắt màn hình; lưu Wi‑Fi nhà để tự kết nối lại; nhắc bằng giọng nói khi mất Wi‑Fi quá lâu; máy xem xem được trạng thái mạng của máy nhận."
 }
