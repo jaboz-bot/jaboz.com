@@ -1,12 +1,12 @@
 {
-  "versionCode": 164,
-  "versionName": "1.1.162",
-  "apk": "Mimi-AI-1.1.162.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.162.apk",
-  "sha256": "91bb43323fd9b109f8a500d08689c401a7a570e5789dbc409a79300c47092df6",
-  "size": 5766732,
-  "notes": "Sửa chính tả và cách phát âm tiếng Việt: chữ được chuẩn hoá dấu trước khi hiện và trước khi đọc, Mimi đọc đúng hơn ngày tháng, phân số, tỷ số, số điện thoại, số âm, độ C và các đơn vị km/kg/cm. Nghe rõ hơn khi dùng tai nghe Bluetooth. Không còn bị sập khi gặp lỗi mã hoá âm thanh.",
-  "releasedAt": "2027-01-02T23:14+07:00",
-  "changelog": "Sửa chính tả và cách phát âm tiếng Việt: chữ được chuẩn hoá dấu trước khi hiện và trước khi đọc, Mimi đọc đúng hơn ngày tháng, phân số, tỷ số, số điện thoại, số âm, độ C và các đơn vị km/kg/cm. Nghe rõ hơn khi dùng tai nghe Bluetooth. Không còn bị sập khi gặp lỗi mã hoá âm thanh.",
-  "publishedAtMs": 1798906469308
+  "versionCode": 165,
+  "versionName": "1.1.163",
+  "apk": "Mimi-AI-1.1.163.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.163.apk",
+  "sha256": "a7fdcd94f895813a2b102bbb8c97cbf20cff803d8d8b143b28982925531536e9",
+  "size": 5766728,
+  "notes": "Cải thiện thu âm qua tai nghe Bluetooth và loa ngoài: chờ tai nghe Bluetooth sẵn sàng trước khi thu để không mất chữ đầu câu, tự chuyển về micro điện thoại khi chậm/mất kết nối và luôn nhả Bluetooth khi dừng hoặc có cuộc gọi; bật khử tiếng vọng trên loa ngoài để giọng Mimi không lọt lại vào micro khi nói chen.",
+  "releasedAt": "2027-01-02T16:53+07:00",
+  "changelog": "Cải thiện thu âm qua tai nghe Bluetooth và loa ngoài: chờ tai nghe Bluetooth sẵn sàng trước khi thu để không mất chữ đầu câu, tự chuyển về micro điện thoại khi chậm/mất kết nối và luôn nhả Bluetooth khi dừng hoặc có cuộc gọi; bật khử tiếng vọng trên loa ngoài để giọng Mimi không lọt lại vào micro khi nói chen.",
+  "publishedAtMs": 1798908784868
 }
