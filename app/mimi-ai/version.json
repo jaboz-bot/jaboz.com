@@ -1,12 +1,12 @@
 {
-  "versionCode": 162,
-  "versionName": "1.1.160",
-  "apk": "Mimi-AI-1.1.160.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.160.apk",
-  "sha256": "8084d75d9352a9190608bd8709a76e978f181ecb4ea02f54e13a673de0a6e5bd",
+  "versionCode": 163,
+  "versionName": "1.1.161",
+  "apk": "Mimi-AI-1.1.161.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.161.apk",
+  "sha256": "adaf16e99b44f739ca5da46591e0a52ec6f0340129b0c2b8ade3237d8a58045a",
   "size": 5766728,
-  "notes": "Tự động sao lưu lịch sử trò chuyện, trí nhớ, nhắc hẹn, Hồ sơ Mimi, bạn bè và hồ sơ gia đình lên máy chủ theo Gmail cho mọi người dùng, bảo vệ bằng Đăng nhập Google. Xóa app cài lại và đăng nhập đúng Gmail là dữ liệu tự khôi phục đầy đủ.",
-  "releasedAt": "2027-01-01T13:04+07:00",
-  "changelog": "Tự động sao lưu lịch sử trò chuyện, trí nhớ, nhắc hẹn, Hồ sơ Mimi, bạn bè và hồ sơ gia đình lên máy chủ theo Gmail cho mọi người dùng, bảo vệ bằng Đăng nhập Google. Xóa app cài lại và đăng nhập đúng Gmail là dữ liệu tự khôi phục đầy đủ.",
-  "publishedAtMs": 1798783455179
+  "notes": "Sửa lỗi bong bóng Mimi biến mất khi chạm vào trong lúc đang gọi điện hoặc gọi Messenger. Khi đang có cuộc gọi, Mimi vẫn hiện trên màn hình và báo nhẹ rằng chưa nghe được, gọi xong chạm lại Mimi nhé.",
+  "releasedAt": "2027-01-02T21:56+07:00",
+  "changelog": "Sửa lỗi bong bóng Mimi biến mất khi chạm vào trong lúc đang gọi điện hoặc gọi Messenger. Khi đang có cuộc gọi, Mimi vẫn hiện trên màn hình và báo nhẹ rằng chưa nghe được, gọi xong chạm lại Mimi nhé.",
+  "publishedAtMs": 1798901814376
 }
