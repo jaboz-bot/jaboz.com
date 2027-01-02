@@ -1,12 +1,12 @@
 {
-  "versionCode": 163,
-  "versionName": "1.1.161",
-  "apk": "Mimi-AI-1.1.161.apk",
-  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.161.apk",
-  "sha256": "adaf16e99b44f739ca5da46591e0a52ec6f0340129b0c2b8ade3237d8a58045a",
-  "size": 5766728,
-  "notes": "Sửa lỗi bong bóng Mimi biến mất khi chạm vào trong lúc đang gọi điện hoặc gọi Messenger. Khi đang có cuộc gọi, Mimi vẫn hiện trên màn hình và báo nhẹ rằng chưa nghe được, gọi xong chạm lại Mimi nhé.",
-  "releasedAt": "2027-01-02T21:56+07:00",
-  "changelog": "Sửa lỗi bong bóng Mimi biến mất khi chạm vào trong lúc đang gọi điện hoặc gọi Messenger. Khi đang có cuộc gọi, Mimi vẫn hiện trên màn hình và báo nhẹ rằng chưa nghe được, gọi xong chạm lại Mimi nhé.",
-  "publishedAtMs": 1798901814376
+  "versionCode": 164,
+  "versionName": "1.1.162",
+  "apk": "Mimi-AI-1.1.162.apk",
+  "apkUrl": "https://jaboz.com/app/Mimi-AI-1.1.162.apk",
+  "sha256": "91bb43323fd9b109f8a500d08689c401a7a570e5789dbc409a79300c47092df6",
+  "size": 5766732,
+  "notes": "Sửa chính tả và cách phát âm tiếng Việt: chữ được chuẩn hoá dấu trước khi hiện và trước khi đọc, Mimi đọc đúng hơn ngày tháng, phân số, tỷ số, số điện thoại, số âm, độ C và các đơn vị km/kg/cm. Nghe rõ hơn khi dùng tai nghe Bluetooth. Không còn bị sập khi gặp lỗi mã hoá âm thanh.",
+  "releasedAt": "2027-01-02T23:14+07:00",
+  "changelog": "Sửa chính tả và cách phát âm tiếng Việt: chữ được chuẩn hoá dấu trước khi hiện và trước khi đọc, Mimi đọc đúng hơn ngày tháng, phân số, tỷ số, số điện thoại, số âm, độ C và các đơn vị km/kg/cm. Nghe rõ hơn khi dùng tai nghe Bluetooth. Không còn bị sập khi gặp lỗi mã hoá âm thanh.",
+  "publishedAtMs": 1798906469308
 }
